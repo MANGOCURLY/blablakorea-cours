@@ -1,0 +1,18 @@
+# 실제 주소: cours.blablakorea.fr (CNAME 파일과 함께)
+url: https://cours.blablakorea.fr
+baseurl: ""
+title: Blabla Korea
+form_endpoint: ""
+collections:
+  articles_fr:
+    output: true
+    permalink: /notre-blog/:name/
+defaults:
+  - scope:
+      path: ""
+      type: articles_fr
+    values:
+      lang: fr
+      layout: article
+exclude:
+  - README.md
