@@ -29,7 +29,7 @@ fr:
     email: "E-mail"
     message: "Message"
     send: "Envoyer"
-    email_address: "contact@blablakorea.com"
+    email_address: "cours@blablakorea.com"
 en:
   nav:
     - label: "Your teacher"
@@ -61,5 +61,5 @@ en:
     email: "Email"
     message: "Message"
     send: "Send"
-    email_address: "contact@blablakorea.com"
+    email_address: "cours@blablakorea.com"
 linkedin: "https://www.linkedin.com/company/blabla-korea/"
