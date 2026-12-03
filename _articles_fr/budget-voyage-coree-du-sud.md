@@ -46,6 +46,6 @@ description: "C'est souvent la première question qu'on nous pose : \"C'est cher
 </li>
 </ul>
 <h3>Vous voulez un budget personnalisé ?</h3>
-<p>Ces chiffres sont des fourchettes. Votre voyage, lui, est unique — avec vos dates, vos villes, vos envies, et parfois des postes auxquels on ne pense pas (assurance, data mobile, shopping coréen...).</p>
+<p>Ces chiffres sont des fourchettes. Votre voyage, lui, est unique - avec vos dates, vos villes, vos envies, et parfois des postes auxquels on ne pense pas (assurance, data mobile, shopping coréen...).</p>
 <p>On propose un <strong>appel gratuit de 30 minutes</strong> pour vous aider à construire un budget réaliste, poste par poste, et répondre à toutes vos questions avant de vous lancer.</p>
 <p><a href="#contact"><strong>Réserver notre appel gratuit</strong></a><strong> </strong>ou contactez nous directement par mail à <span class="sqsrte-text-color--accent"><strong>contact.blablakorea@gmail.com</strong></span></p>

@@ -4,6 +4,7 @@
   <label>{{ f.name | escape }}<input name="name" autocomplete="name" required maxlength="150"></label>
   <label>{{ f.email | escape }}<input name="email" type="email" autocomplete="email" required maxlength="254"></label>
   <label>{{ f.message | escape }}<textarea name="message" required maxlength="6000" rows="6"></textarea></label>
+  <input type="hidden" name="site" value="cours"><input type="hidden" name="lang" value="{{ include.lang }}">
   <div class="hp" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div>
   <button class="btn btn-primary" type="submit">{{ f.send | escape }}</button>
 </form>
