@@ -54,7 +54,7 @@ content:
     fields:
       - { name: title, label: "검색·탭 제목", type: string }
       - { name: description, label: "검색 설명", type: text }
-      - { name: body, label: "본문 (HTML — 글자만 고치고 꺾쇠 < > 안은 건드리지 마세요)", type: text }
+      - { name: body, label: "본문 (HTML: 글자만 고치고 꺾쇠 < > 안은 건드리지 마세요)", type: text }
   - name: pages_en
     label: "영어 · 페이지"
     type: collection
@@ -62,7 +62,7 @@ content:
     fields:
       - { name: title, label: "검색·탭 제목", type: string }
       - { name: description, label: "검색 설명", type: text }
-      - { name: body, label: "본문 (HTML — 글자만 고치고 꺾쇠 < > 안은 건드리지 마세요)", type: text }
+      - { name: body, label: "본문 (HTML: 글자만 고치고 꺾쇠 < > 안은 건드리지 마세요)", type: text }
   - name: articles_fr
     label: "불어 · 블로그 글"
     type: collection

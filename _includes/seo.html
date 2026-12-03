@@ -1,7 +1,7 @@
 {%- assign page_title = page.title | default: "Blabla Korea" -%}
 {%- assign desc = page.description | default: "" | strip_html | strip_newlines | truncate: 300 -%}
 {%- assign canonical = page.url | absolute_url -%}
-<title>{{ page_title | escape }}{% unless page_title contains "Blabla Korea" %} — Blabla Korea{% endunless %}</title>
+<title>{{ page_title | escape }}{% unless page_title contains "Blabla Korea" %} | Blabla Korea{% endunless %}</title>
 {% if desc != "" %}<meta name="description" content="{{ desc | escape }}">{% endif %}
 <link rel="canonical" href="{{ canonical }}">
 {%- if page.collection == nil and page.key -%}
