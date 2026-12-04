@@ -206,3 +206,7 @@ body .fe-block-yui_3_17_2_1_1784646065481_2113{grid-row:2/3}
 .article h2{font-size:calc(18px + min(1.68vw,33.6px))}
 .article h3,.article h4{font-size:calc(18px + min(.8vw,14px))}
 @media(max-width:767px){.article{width:88%}}
+/* 자유 HTML 구역 + 관리 화면 서식용 class */
+.free-html{max-width:1500px;margin:0 auto;padding:clamp(2rem,4vw,4rem) 4vw}
+.ta-center{text-align:center}.ta-left{text-align:left}.ta-right{text-align:right}.ta-justify{text-align:justify}
+.pink,.accent{color:var(--accent)}.wine{color:var(--black)}.white{color:#fff}.grey{color:var(--dark)}

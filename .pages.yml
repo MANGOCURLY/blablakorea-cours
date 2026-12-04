@@ -54,7 +54,9 @@ content:
     fields:
       - { name: title, label: "검색·탭 제목", type: string }
       - { name: description, label: "검색 설명", type: text }
-      - { name: body, label: "본문 (HTML: 글자만 고치고 꺾쇠 < > 안은 건드리지 마세요)", type: text }
+      - { name: body, label: "본문 (HTML 코드)", type: code, options: { format: html } }
+      - { name: free_1, label: "자유 HTML 1 (본문 아래, 비우면 안 보임)", type: code, options: { format: html } }
+      - { name: free_2, label: "자유 HTML 2 (본문 아래, 비우면 안 보임)", type: code, options: { format: html } }
   - name: pages_en
     label: "영어 · 페이지"
     type: collection
@@ -62,7 +64,9 @@ content:
     fields:
       - { name: title, label: "검색·탭 제목", type: string }
       - { name: description, label: "검색 설명", type: text }
-      - { name: body, label: "본문 (HTML: 글자만 고치고 꺾쇠 < > 안은 건드리지 마세요)", type: text }
+      - { name: body, label: "본문 (HTML 코드)", type: code, options: { format: html } }
+      - { name: free_1, label: "자유 HTML 1 (본문 아래, 비우면 안 보임)", type: code, options: { format: html } }
+      - { name: free_2, label: "자유 HTML 2 (본문 아래, 비우면 안 보임)", type: code, options: { format: html } }
   - name: articles_fr
     label: "불어 · 블로그 글"
     type: collection
@@ -73,4 +77,4 @@ content:
       - { name: date, label: "게시일", type: date, required: true }
       - { name: image, label: "대표 사진", type: image }
       - { name: description, label: "검색 설명", type: text }
-      - { name: body, label: "본문", type: rich-text }
+      - { name: body, label: "본문", type: rich-text, options: { format: html } }

@@ -12,6 +12,7 @@
 {% include header.html %}
 <main>
 {{ content }}
+{% if page.free_1 and page.free_1 != "" %}<section class="free-html">{{ page.free_1 }}</section>{% endif %}{% if page.free_2 and page.free_2 != "" %}<section class="free-html">{{ page.free_2 }}</section>{% endif %}
 </main>
 {% include footer.html %}
 </body>
