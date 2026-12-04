@@ -59,6 +59,12 @@ content:
       - { name: body, label: "본문 (HTML 코드)", type: code, options: { format: html } }
       - { name: free_1, label: "자유 HTML 1 (본문 아래, 비우면 안 보임)", type: code, options: { format: html } }
       - { name: free_2, label: "자유 HTML 2 (본문 아래, 비우면 안 보임)", type: code, options: { format: html } }
+      - { name: layout, type: string, hidden: true }
+      - { name: lang, type: string, hidden: true }
+      - { name: key, type: string, hidden: true }
+      - { name: permalink, type: string, hidden: true }
+      - { name: target, type: string, hidden: true }
+      - { name: sitemap, type: boolean, hidden: true }
   - name: pages_en
     label: "영어 · 페이지"
     type: collection
@@ -71,6 +77,12 @@ content:
       - { name: body, label: "본문 (HTML 코드)", type: code, options: { format: html } }
       - { name: free_1, label: "자유 HTML 1 (본문 아래, 비우면 안 보임)", type: code, options: { format: html } }
       - { name: free_2, label: "자유 HTML 2 (본문 아래, 비우면 안 보임)", type: code, options: { format: html } }
+      - { name: layout, type: string, hidden: true }
+      - { name: lang, type: string, hidden: true }
+      - { name: key, type: string, hidden: true }
+      - { name: permalink, type: string, hidden: true }
+      - { name: target, type: string, hidden: true }
+      - { name: sitemap, type: boolean, hidden: true }
   - name: articles_fr
     label: "불어 · 블로그 글"
     type: collection
