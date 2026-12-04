@@ -197,3 +197,12 @@ body .fe-block-yui_3_17_2_1_1787230485874_59432{grid-row:9/10}
 body .fe-6a5f8a90d0ac1d216474f1a6{grid-template-rows:none!important;grid-auto-rows:auto}
 body .fe-block-yui_3_17_2_1_1784646065481_1753{grid-row:1/2}
 body .fe-block-yui_3_17_2_1_1784646065481_2113{grid-row:2/3}
+
+/* 2026-12-04 블로그 글 폭: B2B 사이트 글과 같은 비율로 넓힘 */
+.article{width:69%;max-width:1500px;padding:clamp(2rem,4vw,4rem) 0 5rem}
+.article .hero{max-height:75vh;object-fit:cover}
+.article{font-size:calc(18px + min(.36vw,7.2px));line-height:1.6}
+.article h1{font-size:calc(18px + min(2.52vw,50.4px));line-height:1.2}
+.article h2{font-size:calc(18px + min(1.68vw,33.6px))}
+.article h3,.article h4{font-size:calc(18px + min(.8vw,14px))}
+@media(max-width:767px){.article{width:88%}}
