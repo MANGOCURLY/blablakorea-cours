@@ -170,3 +170,30 @@ body .fe-block-481676c01a4879dfdfd2{grid-row-start:9}
 .site-header>.nav{flex-wrap:nowrap;white-space:nowrap}
 .site-header>.nav{gap:.4em .8em}
 @media(max-width:767px){body .fe-block-7d4d55fc0217bb60d9e0{grid-column:2/10}}
+
+/* 2026-12-04 빈 공간 정리: 수업 요금표 카드 높이·버튼 줄 맞춤, 교수법 단락 아래 여백 */
+body .fe-6a3e5787a8c14803bfee5bfb{grid-template-rows:none!important;grid-auto-rows:auto;row-gap:14px}
+body .fe-block-43efde8d8be73431021e{grid-row:1/2}
+body .fe-block-yui_3_17_2_1_1784136619244_6286{grid-row:2/3}
+body .fe-block-0a042a1b68aec441725d{grid-row:3/4}
+body .fe-block-yui_3_17_2_1_1784136715670_6240{grid-row:4/5}
+body .fe-block-e6ed51a436f5d51476a1{grid-row:5/6}
+body .fe-block-c48f684a631158325113{grid-row:6/7}
+body .fe-block-c247572439f9b85027c6{grid-row:7/8}
+body .fe-block-yui_3_17_2_1_1787230485874_16606{grid-row:8/9;margin-top:1.5rem}
+body .fe-block-yui_3_17_2_1_1787230485874_59432{grid-row:9/10}
+@media(min-width:768px){
+ body .fe-block-yui_3_17_2_1_1784136619244_6286,body .fe-block-yui_3_17_2_1_1784136715670_6240,body .fe-block-c48f684a631158325113{grid-row:2/3}
+ body .fe-block-0a042a1b68aec441725d,body .fe-block-e6ed51a436f5d51476a1,body .fe-block-c247572439f9b85027c6{grid-row:3/4}
+ body .fe-block-yui_3_17_2_1_1784136619244_6286{grid-column:2/10}
+ body .fe-block-yui_3_17_2_1_1784136715670_6240{grid-column:10/18}
+ body .fe-block-c48f684a631158325113{grid-column:18/26}
+ body .fe-block-0a042a1b68aec441725d{grid-column:3/9}
+ body .fe-block-e6ed51a436f5d51476a1{grid-column:11/17}
+ body .fe-block-c247572439f9b85027c6{grid-column:19/25}
+ body .fe-block-yui_3_17_2_1_1787230485874_16606{grid-row:4/5}
+ body .fe-block-yui_3_17_2_1_1787230485874_59432{grid-row:5/6}
+}
+body .fe-6a5f8a90d0ac1d216474f1a6{grid-template-rows:none!important;grid-auto-rows:auto}
+body .fe-block-yui_3_17_2_1_1784646065481_1753{grid-row:1/2}
+body .fe-block-yui_3_17_2_1_1784646065481_2113{grid-row:2/3}
