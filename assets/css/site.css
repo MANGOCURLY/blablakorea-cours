@@ -36,7 +36,7 @@ blockquote{margin:0;font-size:var(--p-large);line-height:1.5}
 .nav .lang a[aria-current]{text-decoration:underline;text-underline-offset:.2em}
 .nav .cta{background:var(--accent);color:#fff;border-radius:15px;padding:.55em 1.2em}.nav .cta:hover{background:var(--black);color:#fff}
 .menu-toggle{display:none}
-@media(max-width:1180px){
+@media(max-width:1400px){
   .menu-toggle{display:block;position:relative}
   .menu-toggle summary{list-style:none;cursor:pointer;font-size:1.8rem;line-height:1;color:var(--black);padding:.2em .3em}
   .menu-toggle summary::-webkit-details-marker{display:none}
@@ -154,3 +154,19 @@ blockquote{margin:0;font-size:var(--p-large);line-height:1.5}
   .site-header{padding:1.1rem 6vw}
 }
 .fe-block>.sqs-block:has(.blk-accordion){background:transparent!important}
+
+/* 2026-12-04 화면 폭별 겹침 수정 */
+/* 홈: 소개 글이 사진·제목 아래에서 시작 */
+body .fe-block-481676c01a4879dfdfd2{grid-row-start:9}
+@media(min-width:768px){body .fe-block-481676c01a4879dfdfd2{grid-row-start:8}}
+/* 후기: 캡처 이미지가 잘리지 않게 */
+.fe-6a4138491c60ee745e4a6552 .fe-block:not(.fe-block-yui_3_17_2_1_1782657629215_12040) .blk-image img{object-fit:contain}
+/* 선생님 소개: 두 글 단락 겹침 */
+@media(min-width:768px){body .fe-block-yui_3_17_2_1_1784647595167_2493{grid-row-start:18}}
+/* 법적 고지: 첫 줄 제목과 내용 겹침 */
+@media(min-width:768px){body .fe-block-a5cd6ae43ad1cd3c850a{grid-column-start:14}}
+/* 메뉴: 한 줄 유지 */
+.nav .lang{white-space:nowrap}
+.site-header>.nav{flex-wrap:nowrap;white-space:nowrap}
+.site-header>.nav{gap:.4em .8em}
+@media(max-width:767px){body .fe-block-7d4d55fc0217bb60d9e0{grid-column:2/10}}
