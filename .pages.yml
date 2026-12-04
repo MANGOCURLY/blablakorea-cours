@@ -51,6 +51,8 @@ content:
     label: "불어 · 페이지"
     type: collection
     path: pages/fr
+    extension: html
+    format: yaml-frontmatter
     fields:
       - { name: title, label: "검색·탭 제목", type: string }
       - { name: description, label: "검색 설명", type: text }
@@ -61,6 +63,8 @@ content:
     label: "영어 · 페이지"
     type: collection
     path: pages/en
+    extension: html
+    format: yaml-frontmatter
     fields:
       - { name: title, label: "검색·탭 제목", type: string }
       - { name: description, label: "검색 설명", type: text }
