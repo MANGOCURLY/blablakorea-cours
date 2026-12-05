@@ -3,62 +3,62 @@ media:
   output: /assets/images
 content:
   - name: site
-    label: "공통 · 메뉴와 꼬리말"
+    label: "Commun · Menu et pied de page"
     type: file
     path: _data/site.yml
     fields:
       - name: fr
-        label: "불어"
+        label: "Français"
         type: object
         fields:
           - name: nav
-            label: "메뉴"
+            label: "Menu"
             type: object
             list: true
             fields:
-              - { name: label, label: "메뉴 이름", type: string }
-              - { name: url, label: "주소", type: string }
-          - { name: contact_label, label: "문의 버튼 글자", type: string }
+              - { name: label, label: "Nom dans le menu", type: string }
+              - { name: url, label: "Adresse", type: string }
+          - { name: contact_label, label: "Texte du bouton contact", type: string }
           - name: footer
-            label: "꼬리말 링크"
+            label: "Liens du pied de page"
             type: object
             list: true
             fields:
-              - { name: label, label: "이름", type: string }
-              - { name: url, label: "주소", type: string }
-          - { name: blog_title, label: "블로그 제목", type: string }
+              - { name: label, label: "Nom", type: string }
+              - { name: url, label: "Adresse", type: string }
+          - { name: blog_title, label: "Titre du blog", type: string }
       - name: en
-        label: "영어"
+        label: "English"
         type: object
         fields:
           - name: nav
-            label: "메뉴"
+            label: "Menu"
             type: object
             list: true
             fields:
-              - { name: label, label: "메뉴 이름", type: string }
-              - { name: url, label: "주소", type: string }
-          - { name: contact_label, label: "문의 버튼 글자", type: string }
+              - { name: label, label: "Nom dans le menu", type: string }
+              - { name: url, label: "Adresse", type: string }
+          - { name: contact_label, label: "Texte du bouton contact", type: string }
           - name: footer
-            label: "꼬리말 링크"
+            label: "Liens du pied de page"
             type: object
             list: true
             fields:
-              - { name: label, label: "이름", type: string }
-              - { name: url, label: "주소", type: string }
-          - { name: blog_title, label: "블로그 제목", type: string }
+              - { name: label, label: "Nom", type: string }
+              - { name: url, label: "Adresse", type: string }
+          - { name: blog_title, label: "Titre du blog", type: string }
   - name: pages_fr
-    label: "불어 · 페이지"
+    label: "FR · Pages"
     type: collection
     path: pages/fr
     extension: html
     format: yaml-frontmatter
     fields:
-      - { name: title, label: "검색·탭 제목", type: string }
-      - { name: description, label: "검색 설명", type: text }
-      - { name: body, label: "본문 (HTML 코드)", type: code, options: { format: html } }
-      - { name: free_1, label: "자유 HTML 1 (본문 아래, 비우면 안 보임)", type: code, options: { format: html } }
-      - { name: free_2, label: "자유 HTML 2 (본문 아래, 비우면 안 보임)", type: code, options: { format: html } }
+      - { name: title, label: "Titre Google et onglet", type: string }
+      - { name: description, label: "Description Google", type: text }
+      - { name: body, label: "Contenu de la page (code HTML)", type: code, options: { format: html } }
+      - { name: free_1, label: "HTML libre 1 (sous le contenu, vide = rien ne s’affiche)", type: code, options: { format: html } }
+      - { name: free_2, label: "HTML libre 2 (sous le contenu, vide = rien ne s’affiche)", type: code, options: { format: html } }
       - { name: layout, type: string, hidden: true }
       - { name: lang, type: string, hidden: true }
       - { name: key, type: string, hidden: true }
@@ -66,17 +66,17 @@ content:
       - { name: target, type: string, hidden: true }
       - { name: sitemap, type: boolean, hidden: true }
   - name: pages_en
-    label: "영어 · 페이지"
+    label: "EN · Pages"
     type: collection
     path: pages/en
     extension: html
     format: yaml-frontmatter
     fields:
-      - { name: title, label: "검색·탭 제목", type: string }
-      - { name: description, label: "검색 설명", type: text }
-      - { name: body, label: "본문 (HTML 코드)", type: code, options: { format: html } }
-      - { name: free_1, label: "자유 HTML 1 (본문 아래, 비우면 안 보임)", type: code, options: { format: html } }
-      - { name: free_2, label: "자유 HTML 2 (본문 아래, 비우면 안 보임)", type: code, options: { format: html } }
+      - { name: title, label: "Titre Google et onglet", type: string }
+      - { name: description, label: "Description Google", type: text }
+      - { name: body, label: "Contenu de la page (code HTML)", type: code, options: { format: html } }
+      - { name: free_1, label: "HTML libre 1 (sous le contenu, vide = rien ne s’affiche)", type: code, options: { format: html } }
+      - { name: free_2, label: "HTML libre 2 (sous le contenu, vide = rien ne s’affiche)", type: code, options: { format: html } }
       - { name: layout, type: string, hidden: true }
       - { name: lang, type: string, hidden: true }
       - { name: key, type: string, hidden: true }
@@ -84,13 +84,13 @@ content:
       - { name: target, type: string, hidden: true }
       - { name: sitemap, type: boolean, hidden: true }
   - name: articles_fr
-    label: "불어 · 블로그 글"
+    label: "FR · Articles du blog"
     type: collection
     path: _articles_fr
     filename: "{primary}.md"
     fields:
-      - { name: title, label: "글 제목", type: string, required: true }
-      - { name: date, label: "게시일", type: date, required: true }
-      - { name: image, label: "대표 사진", type: image }
-      - { name: description, label: "검색 설명", type: text }
-      - { name: body, label: "본문", type: rich-text, options: { format: html } }
+      - { name: title, label: "Titre de l'article", type: string, required: true }
+      - { name: date, label: "Date de publication", type: date, required: true }
+      - { name: image, label: "Photo principale", type: image }
+      - { name: description, label: "Description Google", type: text }
+      - { name: body, label: "Contenu", type: rich-text, options: { format: html } }
