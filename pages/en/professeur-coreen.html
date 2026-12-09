@@ -1,1146 +1,236 @@
 ---
+title: Jonghyuk, a native Korean teacher
+description: >-
+  Meet Jonghyuk, a native Korean teacher from Daegu. His teaching method focuses
+  on conversation and speaking practice to help each student gain the confidence
+  needed to speak Korean.
 layout: default
 lang: en
 key: professeur-coreen
-title: "Jonghyuk, a native Korean teacher"
-description: "Meet Jonghyuk, a native Korean teacher from Daegu. His teaching method focuses on conversation and speaking practice to help each student gain the confidence needed to speak Korean."
 permalink: /en/professeur-coreen/
+sitemap: false
 ---
 <style>
-.fe-6a5f45931b597869e4d511d5 {
-  --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px);
-  --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 );
-  display: grid;
-  position: relative;
-  grid-area: 1/1/-1/-1;
-  grid-template-rows: repeat(4,minmax(24px, auto));
-  grid-template-columns:
-    minmax(var(--grid-gutter), 1fr)
-    repeat(8, minmax(0, var(--cell-max-width)))
-    minmax(var(--grid-gutter), 1fr);
-  row-gap: 11.0px;
-  column-gap: 11.0px;
-  overflow-x: hidden;
-  overflow-x: clip;
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap');
+.bkc{--rose:#A25379;--bordeaux:#3D0022;--gris:#39343D;--pale:#F7EAF0;--trait:#E8D3DE;font-family:'Poppins',sans-serif;color:var(--gris);font-size:16px;line-height:1.7;}
+.bkc *{box-sizing:border-box;}
+.bkc h1,.bkc h2,.bkc h3{font-family:'Libre Baskerville',serif;color:var(--bordeaux);font-weight:400;line-height:1.3;}
+:where(.bkc) :where(h1,h2,h3){margin:0;}
+:where(.bkc) :where(p){margin:0;}
+.bkc a{color:inherit;}
+.bkc-wrap{max-width:1140px;margin:0 auto;padding:0 24px;}
+.bkc-section{padding:88px 0;}
+.bkc-pale{background:var(--pale);}
+.bkc-eyebrow{font-size:0.78rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--rose);font-weight:500;margin:0 0 14px;}
+.bkc-btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:500;font-size:0.95rem;text-decoration:none;transition:all .2s ease;}
+.bkc-btn-plein{background:var(--rose);color:#fff !important;border:1.5px solid var(--rose);}
+.bkc-btn-plein:hover{background:var(--bordeaux);border-color:var(--bordeaux);}
+.bkc-btn-vide{background:transparent;color:var(--bordeaux) !important;border:1.5px solid var(--bordeaux);}
+.bkc-btn-vide:hover{background:var(--bordeaux);color:#fff !important;}
+.bkc-btns{display:flex;flex-wrap:wrap;gap:12px;}
+.bkc-centre{text-align:center;max-width:680px;margin:0 auto 52px;}
+.bkc-centre h2{font-size:clamp(1.7rem,3vw,2.3rem);line-height:1.25;}
+
+/* Introduction */
+.bkc-hero{padding:56px 0 88px;}
+.bkc-hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center;}
+.bkc-hero h1{font-size:clamp(2.2rem,4.4vw,3.4rem);line-height:1.15;margin:0 0 22px;}
+.bkc-hero h1 em{color:var(--rose);font-style:italic;}
+.bkc .bkc-hero-texte{font-size:1.05rem;margin:0 0 16px;max-width:520px;}
+.bkc-hero .bkc-btns{margin-top:30px;}
+.bkc-hero-photo img{width:100%;aspect-ratio:4/3.1;object-fit:cover;border-radius:24px;display:block;}
+.bkc-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:64px;}
+.bkc-stat{border:1.5px solid var(--trait);border-radius:20px;padding:24px 26px;}
+.bkc-stat strong{display:block;font-family:'Libre Baskerville',serif;font-weight:400;font-size:2.1rem;color:var(--rose);line-height:1.1;margin-bottom:6px;}
+.bkc-stat span{font-size:0.92rem;}
+
+/* Journey */
+.bkc-parcours{display:grid;grid-template-columns:1.15fr 0.85fr;gap:56px;align-items:start;}
+.bkc-etapes{position:relative;padding-left:34px;}
+.bkc-etapes::before{content:"";position:absolute;left:7px;top:10px;bottom:10px;width:1.5px;background:var(--trait);}
+.bkc-etape{position:relative;background:#fff;border-radius:20px;padding:26px 28px;margin-bottom:20px;}
+.bkc-etape:last-child{margin-bottom:0;}
+.bkc-etape::before{content:"";position:absolute;left:-33px;top:30px;width:14px;height:14px;border-radius:50%;background:var(--rose);border:3px solid var(--pale);}
+.bkc-etape h3{font-size:1.2rem;margin:0 0 10px;}
+.bkc .bkc-etape .bkc-eyebrow{margin:0 0 6px;font-size:0.72rem;}
+.bkc-etape p{font-size:0.95rem;}
+.bkc-etape p+p{margin-top:10px;}
+.bkc-mosaique{display:grid;gap:18px;}
+.bkc-mosaique img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:20px;display:block;}
+.bkc-mosaique img:nth-child(2){width:86%;margin-left:14%;}
+.bkc-citation{text-align:center;max-width:760px;margin:64px auto 0;}
+.bkc-citation p{font-family:'Libre Baskerville',serif;font-style:italic;font-size:clamp(1.5rem,2.8vw,2.1rem);color:var(--bordeaux);line-height:1.35;}
+.bkc-citation span{display:block;margin-top:12px;font-size:0.85rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--rose);}
+
+/* Teaching */
+.bkc-peda{display:grid;grid-template-columns:1.2fr 0.8fr;gap:56px;align-items:center;}
+.bkc-peda h2{font-size:clamp(1.7rem,3vw,2.3rem);line-height:1.25;margin:0 0 22px;}
+.bkc-peda p+p{margin-top:14px;}
+.bkc-peda strong{color:var(--rose);font-weight:500;}
+.bkc-cle{background:var(--bordeaux);border-radius:24px;padding:40px 36px;}
+.bkc-cle p{font-family:'Libre Baskerville',serif;font-size:1.35rem;line-height:1.45;color:#fff;}
+.bkc-trois-mini{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px;}
+.bkc-mini{background:var(--pale);border-radius:18px;padding:24px;}
+.bkc-mini h3{font-size:1.05rem;margin:0 0 8px;}
+.bkc-mini p{font-size:0.92rem;}
+
+/* In short */
+.bkc-final{background:var(--bordeaux);border-radius:28px;padding:64px 40px;text-align:center;color:#F7EAF0;}
+.bkc .bkc-final h2{color:#fff;font-size:clamp(1.8rem,3.2vw,2.5rem);margin:0 0 14px;}
+.bkc .bkc-final p{max-width:560px;margin:0 auto 30px;}
+.bkc-final .bkc-btns{justify-content:center;}
+.bkc-final .bkc-btn-vide{color:#fff !important;border-color:rgba(255,255,255,0.6);}
+.bkc-final .bkc-btn-vide:hover{background:#fff;color:var(--bordeaux) !important;}
+.bkc-final .bkc-btn-plein:hover{background:#fff;color:var(--bordeaux) !important;border-color:#fff;}
+.bkc-preply{display:inline-block;margin-top:26px;color:#F7EAF0 !important;font-size:0.92rem;}
+
+/* Contact */
+.bkc-contact{display:grid;grid-template-columns:0.9fr 1.1fr;gap:48px;align-items:start;}
+.bkc-contact h2{font-size:clamp(1.7rem,3vw,2.3rem);margin:0 0 18px;}
+.bkc-contact p+p{margin-top:14px;}
+.bkc-contact strong{color:var(--rose);font-weight:500;}
+.bkc-form{background:#fff;border-radius:24px;padding:32px;}
+
+@media (max-width:860px){
+  .bkc-section{padding:64px 0;}
+  .bkc-hero{padding:28px 0 64px;}
+  .bkc-hero-grid,.bkc-stats,.bkc-parcours,.bkc-peda,.bkc-trois-mini,.bkc-contact{grid-template-columns:1fr;gap:28px;}
+  .bkc-stats{gap:14px;margin-top:40px;}
+  .bkc-hero-photo{order:-1;}
+  .bkc-mosaique img:nth-child(2){width:100%;margin-left:0;}
+  .bkc-final{padding:48px 24px;border-radius:20px;}
+  .bkc-form{padding:22px;}
+  .bkc-btns .bkc-btn{flex:1 1 100%;text-align:center;}
 }
-@media (min-width: 768px) {
-  .background-width--inset .fe-6a5f45931b597869e4d511d5 {
-    --inset-padding: calc(var(--sqs-site-gutter) * 2);
-  }
-  .fe-6a5f45931b597869e4d511d5 {
-    --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px);
-    --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (24 - 1)) ) / 24 );
-    --inset-padding: 0vw;
-    --row-height-scaling-factor: 0.0215;
-    --container-width: min(var(--sqs-site-max-width, 1500px), calc(100vw - var(--sqs-site-gutter, 4vw) * 2 - var(--inset-padding) ));
-    grid-template-rows: repeat(6,minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto));
-    grid-template-columns:
-      minmax(var(--grid-gutter), 1fr)
-      repeat(24, minmax(0, var(--cell-max-width)))
-      minmax(var(--grid-gutter), 1fr);
-  }
-}
-  .fe-block-yui_3_17_2_1_1784628584551_434 {
-    grid-area: 1/2/3/10;
-    z-index: 1;
-    @media (max-width: 767px) {
-    }
-  }
-  .fe-block-yui_3_17_2_1_1784628584551_434 .sqs-block {
-    justify-content: flex-start;
-  }
-  .fe-block-yui_3_17_2_1_1784628584551_434 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-  @media (min-width: 768px) {
-    .fe-block-yui_3_17_2_1_1784628584551_434 {
-      grid-area: 1/2/5/14;
-      z-index: 2;
-    }
-    .fe-block-yui_3_17_2_1_1784628584551_434 .sqs-block {
-      justify-content: flex-start;
-    }
-    .fe-block-yui_3_17_2_1_1784628584551_434 .sqs-block-alignment-wrapper {
-      align-items: flex-start;
-    }
-  }
-  .fe-block-yui_3_17_2_1_1784628584551_839 {
-    grid-area: 3/2/5/10;
-    z-index: 2;
-    @media (max-width: 767px) {
-    }
-  }
-  .fe-block-yui_3_17_2_1_1784628584551_839 .sqs-block {
-    justify-content: flex-start;
-  }
-  .fe-block-yui_3_17_2_1_1784628584551_839 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-  @media (min-width: 768px) {
-    .fe-block-yui_3_17_2_1_1784628584551_839 {
-      grid-area: 1/15/7/25;
-      z-index: 3;
-    }
-    .fe-block-yui_3_17_2_1_1784628584551_839 .sqs-block {
-      justify-content: flex-start;
-    }
-    .fe-block-yui_3_17_2_1_1784628584551_839 .sqs-block-alignment-wrapper {
-      align-items: flex-start;
-    }
-  }
-#block-yui_3_17_2_1_1784628584551_434 {
-    --stroke-style: none;--stroke-thickness: 2px;
-      --tweak-text-block-stroke-color: hsla(var(--black-hsl), 1)
-;
-  }
-  #block-yui_3_17_2_1_1784628584551_434 .sqs-html-content {
-    --tweak-text-block-padding: 6% 6% 6% 6%;
-  --tweak-text-block-padding: initial;
-}
-  .fe-block-yui_3_17_2_1_1784628584551_434 {
-      mix-blend-mode: var(--tweak-text-block-blend
-  );
-      border-radius: var(--tweak-text-block-radius);
-  }
-.fe-block-yui_3_17_2_1_1784628584551_434 {
-      --tweak-text-block-radius: 0px 0px 0px 0px;
-    }
-  .fe-block-yui_3_17_2_1_1784628584551_434 {
-      --tweak-text-block-blend
-  : normal;
-    }
-  .fe-block-yui_3_17_2_1_1784628584551_434 {
-    --blur-value: blur(15px);}
-    @media screen and (max-width: 767px) {
-#block-yui_3_17_2_1_1784628584551_434 {
-            }
-        }
-    @media screen and (max-width: 767px) {
-          #block-yui_3_17_2_1_1784628584551_434 .sqs-html-content {
-            }
-        }
-  @media screen and (max-width: 767px) {
-        }
-#block-yui_3_17_2_1_1784628584551_839 {
-    --stroke-style: none;--stroke-thickness: 2px;
-      --tweak-text-block-stroke-color: hsla(var(--black-hsl), 1)
-;
-  }
-  #block-yui_3_17_2_1_1784628584551_839 .sqs-html-content {
-    --tweak-text-block-padding: 6% 6% 6% 6%;
-  --tweak-text-block-padding: initial;
-}
-  .fe-block-yui_3_17_2_1_1784628584551_839 {
-      mix-blend-mode: var(--tweak-text-block-blend
-  );
-      border-radius: var(--tweak-text-block-radius);
-  }
-.fe-block-yui_3_17_2_1_1784628584551_839 {
-      --tweak-text-block-radius: 0px 0px 0px 0px;
-    }
-  .fe-block-yui_3_17_2_1_1784628584551_839 {
-      --tweak-text-block-blend
-  : normal;
-    }
-  .fe-block-yui_3_17_2_1_1784628584551_839 {
-    --blur-value: blur(15px);}
-    @media screen and (max-width: 767px) {
-#block-yui_3_17_2_1_1784628584551_839 {
-            }
-        }
-    @media screen and (max-width: 767px) {
-          #block-yui_3_17_2_1_1784628584551_839 .sqs-html-content {
-            }
-        }
-  @media screen and (max-width: 767px) {
-        }
-.fe-6a5f4579e443af28e9143515 {
-  --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px);
-  --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 );
-  display: grid;
-  position: relative;
-  grid-area: 1/1/-1/-1;
-  grid-template-rows: repeat(53,minmax(24px, auto));
-  grid-template-columns:
-    minmax(var(--grid-gutter), 1fr)
-    repeat(8, minmax(0, var(--cell-max-width)))
-    minmax(var(--grid-gutter), 1fr);
-  row-gap: 11.0px;
-  column-gap: 11.0px;
-  overflow-x: hidden;
-  overflow-x: clip;
-}
-@media (min-width: 768px) {
-  .background-width--inset .fe-6a5f4579e443af28e9143515 {
-    --inset-padding: calc(var(--sqs-site-gutter) * 2);
-  }
-  .fe-6a5f4579e443af28e9143515 {
-    --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px);
-    --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (24 - 1)) ) / 24 );
-    --inset-padding: 0vw;
-    --row-height-scaling-factor: 0.0215;
-    --container-width: min(var(--sqs-site-max-width, 1500px), calc(100vw - var(--sqs-site-gutter, 4vw) * 2 - var(--inset-padding) ));
-    grid-template-rows: repeat(30,minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto));
-    grid-template-columns:
-      minmax(var(--grid-gutter), 1fr)
-      repeat(24, minmax(0, var(--cell-max-width)))
-      minmax(var(--grid-gutter), 1fr);
-  }
-}
-  .fe-block-yui_3_17_2_1_1784638028458_968 {
-    grid-area: 6/2/19/10;
-    z-index: 2;
-    @media (max-width: 767px) {
-    }
-  }
-  .fe-block-yui_3_17_2_1_1784638028458_968 .sqs-block {
-    justify-content: flex-start;
-  }
-  .fe-block-yui_3_17_2_1_1784638028458_968 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-  @media (min-width: 768px) {
-    .fe-block-yui_3_17_2_1_1784638028458_968 {
-      grid-area: 6/2/18/15;
-      z-index: 2;
-    }
-    .fe-block-yui_3_17_2_1_1784638028458_968 .sqs-block {
-      justify-content: flex-start;
-    }
-    .fe-block-yui_3_17_2_1_1784638028458_968 .sqs-block-alignment-wrapper {
-      align-items: flex-start;
-    }
-  }
-  .fe-block-yui_3_17_2_1_1784628584551_3013 {
-    grid-area: 1/2/7/10;
-    z-index: 1;
-    @media (max-width: 767px) {
-    }
-  }
-  .fe-block-yui_3_17_2_1_1784628584551_3013 .sqs-block {
-    justify-content: flex-start;
-  }
-  .fe-block-yui_3_17_2_1_1784628584551_3013 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-  @media (min-width: 768px) {
-    .fe-block-yui_3_17_2_1_1784628584551_3013 {
-      grid-area: 1/2/6/14;
-      z-index: 1;
-    }
-    .fe-block-yui_3_17_2_1_1784628584551_3013 .sqs-block {
-      justify-content: flex-start;
-    }
-    .fe-block-yui_3_17_2_1_1784628584551_3013 .sqs-block-alignment-wrapper {
-      align-items: flex-start;
-    }
-  }
-  .fe-block-1da794f1e7ad09e56342 {
-    grid-area: 19/2/25/10;
-    z-index: 5;
-    @media (max-width: 767px) {
-    }
-  }
-  .fe-block-1da794f1e7ad09e56342 .sqs-block {
-    justify-content: center;
-  }
-  .fe-block-1da794f1e7ad09e56342 .sqs-block-alignment-wrapper {
-    align-items: center;
-  }
-  @media (min-width: 768px) {
-    .fe-block-1da794f1e7ad09e56342 {
-      grid-area: 1/16/10/26;
-      z-index: 5;
-    }
-    .fe-block-1da794f1e7ad09e56342 .sqs-block {
-      justify-content: center;
-    }
-    .fe-block-1da794f1e7ad09e56342 .sqs-block-alignment-wrapper {
-      align-items: center;
-    }
-  }
-  .fe-block-1455f783ceac6042964b {
-    grid-area: 25/2/31/10;
-    z-index: 6;
-    @media (max-width: 767px) {
-    }
-  }
-  .fe-block-1455f783ceac6042964b .sqs-block {
-    justify-content: center;
-  }
-  .fe-block-1455f783ceac6042964b .sqs-block-alignment-wrapper {
-    align-items: center;
-  }
-  @media (min-width: 768px) {
-    .fe-block-1455f783ceac6042964b {
-      grid-area: 10/16/21/26;
-      z-index: 6;
-    }
-    .fe-block-1455f783ceac6042964b .sqs-block {
-      justify-content: center;
-    }
-    .fe-block-1455f783ceac6042964b .sqs-block-alignment-wrapper {
-      align-items: center;
-    }
-  }
-  .fe-block-yui_3_17_2_1_1784647595167_2493 {
-    grid-area: 31/2/48/10;
-    z-index: 9;
-    @media (max-width: 767px) {
-    }
-  }
-  .fe-block-yui_3_17_2_1_1784647595167_2493 .sqs-block {
-    justify-content: flex-start;
-  }
-  .fe-block-yui_3_17_2_1_1784647595167_2493 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-  @media (min-width: 768px) {
-    .fe-block-yui_3_17_2_1_1784647595167_2493 {
-      grid-area: 17/2/31/15;
-      z-index: 9;
-    }
-    .fe-block-yui_3_17_2_1_1784647595167_2493 .sqs-block {
-      justify-content: flex-start;
-    }
-    .fe-block-yui_3_17_2_1_1784647595167_2493 .sqs-block-alignment-wrapper {
-      align-items: flex-start;
-    }
-  }
-  .fe-block-yui_3_17_2_1_1784646065481_3840 {
-    grid-area: 48/2/54/10;
-    z-index: 7;
-    @media (max-width: 767px) {
-    }
-  }
-  .fe-block-yui_3_17_2_1_1784646065481_3840 .sqs-block {
-    justify-content: center;
-  }
-  .fe-block-yui_3_17_2_1_1784646065481_3840 .sqs-block-alignment-wrapper {
-    align-items: center;
-  }
-  @media (min-width: 768px) {
-    .fe-block-yui_3_17_2_1_1784646065481_3840 {
-      grid-area: 21/16/31/26;
-      z-index: 7;
-    }
-    .fe-block-yui_3_17_2_1_1784646065481_3840 .sqs-block {
-      justify-content: center;
-    }
-    .fe-block-yui_3_17_2_1_1784646065481_3840 .sqs-block-alignment-wrapper {
-      align-items: center;
-    }
-  }
-#block-yui_3_17_2_1_1784638028458_968 {
-    --stroke-style: none;--stroke-thickness: 2px;
-      --tweak-text-block-stroke-color: hsla(var(--black-hsl), 1)
-;
-  }
-  #block-yui_3_17_2_1_1784638028458_968 .sqs-html-content {
-    --tweak-text-block-padding: 6% 6% 6% 6%;
-  --tweak-text-block-padding: initial;
-}
-  .fe-block-yui_3_17_2_1_1784638028458_968 {
-      mix-blend-mode: var(--tweak-text-block-blend
-  );
-      border-radius: var(--tweak-text-block-radius);
-  }
-.fe-block-yui_3_17_2_1_1784638028458_968 {
-      --tweak-text-block-radius: 0px 0px 0px 0px;
-    }
-  .fe-block-yui_3_17_2_1_1784638028458_968 {
-      --tweak-text-block-blend
-  : normal;
-    }
-  .fe-block-yui_3_17_2_1_1784638028458_968 {
-    --blur-value: blur(15px);}
-    @media screen and (max-width: 767px) {
-#block-yui_3_17_2_1_1784638028458_968 {
-            }
-        }
-    @media screen and (max-width: 767px) {
-          #block-yui_3_17_2_1_1784638028458_968 .sqs-html-content {
-            }
-        }
-  @media screen and (max-width: 767px) {
-        }
-#block-yui_3_17_2_1_1784628584551_3013 {
-    --stroke-style: none;--stroke-thickness: 2px;
-      --tweak-text-block-stroke-color: hsla(var(--black-hsl), 1)
-;
-  }
-  #block-yui_3_17_2_1_1784628584551_3013 .sqs-html-content {
-    --tweak-text-block-padding: 6% 6% 6% 6%;
-  --tweak-text-block-padding: initial;
-}
-  .fe-block-yui_3_17_2_1_1784628584551_3013 {
-      mix-blend-mode: var(--tweak-text-block-blend
-  );
-      border-radius: var(--tweak-text-block-radius);
-  }
-.fe-block-yui_3_17_2_1_1784628584551_3013 {
-      --tweak-text-block-radius: 0px 0px 0px 0px;
-    }
-  .fe-block-yui_3_17_2_1_1784628584551_3013 {
-      --tweak-text-block-blend
-  : normal;
-    }
-  .fe-block-yui_3_17_2_1_1784628584551_3013 {
-    --blur-value: blur(15px);}
-    @media screen and (max-width: 767px) {
-#block-yui_3_17_2_1_1784628584551_3013 {
-            }
-        }
-    @media screen and (max-width: 767px) {
-          #block-yui_3_17_2_1_1784628584551_3013 .sqs-html-content {
-            }
-        }
-  @media screen and (max-width: 767px) {
-        }
-      #block-1da794f1e7ad09e56342 {
-        --image-component-focal-point: 50% 50%;
-  --image-component-object-fit: cover;
-  --image-component-overlay-opacity: 0;
-  --image-component-overlay-blend-mode: normal;
-  --image-component-native-aspect-ratio: 1920/1080;
-      }
-      #block-1da794f1e7ad09e56342 .fluid-image-container.visitor-mode {
-  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;
-      }
-      #block-1da794f1e7ad09e56342 .js-content-mode-element-wrapper {
-        position: relative;
-        width: 100%;
-        height: 100%;
-        display: none;
-      }
-      #block-1da794f1e7ad09e56342 .js-content-mode-element-system_desktop {
-        display: block;
-      }
-      #block-1455f783ceac6042964b {
-        --image-component-focal-point: 50% 50%;
-  --image-component-object-fit: cover;
-  --image-component-overlay-opacity: 0;
-  --image-component-overlay-blend-mode: normal;
-  --image-component-native-aspect-ratio: 1920/1080;
-      }
-      #block-1455f783ceac6042964b .fluid-image-container.visitor-mode {
-  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;
-      }
-      #block-1455f783ceac6042964b .js-content-mode-element-wrapper {
-        position: relative;
-        width: 100%;
-        height: 100%;
-        display: none;
-      }
-      #block-1455f783ceac6042964b .js-content-mode-element-system_desktop {
-        display: block;
-      }
-#block-yui_3_17_2_1_1784647595167_2493 {
-    --stroke-style: none;--stroke-thickness: 2px;
-      --tweak-text-block-stroke-color: hsla(var(--black-hsl), 1)
-;
-  }
-  #block-yui_3_17_2_1_1784647595167_2493 .sqs-html-content {
-    --tweak-text-block-padding: 6% 6% 6% 6%;
-  --tweak-text-block-padding: initial;
-}
-  .fe-block-yui_3_17_2_1_1784647595167_2493 {
-      mix-blend-mode: var(--tweak-text-block-blend
-  );
-      border-radius: var(--tweak-text-block-radius);
-  }
-.fe-block-yui_3_17_2_1_1784647595167_2493 {
-      --tweak-text-block-radius: 0px 0px 0px 0px;
-    }
-  .fe-block-yui_3_17_2_1_1784647595167_2493 {
-      --tweak-text-block-blend
-  : normal;
-    }
-  .fe-block-yui_3_17_2_1_1784647595167_2493 {
-    --blur-value: blur(15px);}
-    @media screen and (max-width: 767px) {
-#block-yui_3_17_2_1_1784647595167_2493 {
-            }
-        }
-    @media screen and (max-width: 767px) {
-          #block-yui_3_17_2_1_1784647595167_2493 .sqs-html-content {
-            }
-        }
-  @media screen and (max-width: 767px) {
-        }
-      #block-yui_3_17_2_1_1784646065481_3840 {
-        --image-component-focal-point: 50% 50%;
-  --image-component-object-fit: cover;
-  --image-component-overlay-opacity: 0;
-  --image-component-overlay-blend-mode: normal;
-  --image-component-native-aspect-ratio: 1600/1200;
-      }
-      #block-yui_3_17_2_1_1784646065481_3840 .fluid-image-container.visitor-mode {
-  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;
-      }
-      #block-yui_3_17_2_1_1784646065481_3840 .js-content-mode-element-wrapper {
-        position: relative;
-        width: 100%;
-        height: 100%;
-        display: none;
-      }
-      #block-yui_3_17_2_1_1784646065481_3840 .js-content-mode-element-system_desktop {
-        display: block;
-      }
-.fe-6a5f8a90d0ac1d216474f1a6 {
-  --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px);
-  --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 );
-  display: grid;
-  position: relative;
-  grid-area: 1/1/-1/-1;
-  grid-template-rows: repeat(4,minmax(24px, auto));
-  grid-template-columns:
-    minmax(var(--grid-gutter), 1fr)
-    repeat(8, minmax(0, var(--cell-max-width)))
-    minmax(var(--grid-gutter), 1fr);
-  row-gap: 11.0px;
-  column-gap: 11.0px;
-  overflow-x: hidden;
-  overflow-x: clip;
-}
-@media (min-width: 768px) {
-  .background-width--inset .fe-6a5f8a90d0ac1d216474f1a6 {
-    --inset-padding: calc(var(--sqs-site-gutter) * 2);
-  }
-  .fe-6a5f8a90d0ac1d216474f1a6 {
-    --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px);
-    --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (24 - 1)) ) / 24 );
-    --inset-padding: 0vw;
-    --row-height-scaling-factor: 0.0215;
-    --container-width: min(var(--sqs-site-max-width, 1500px), calc(100vw - var(--sqs-site-gutter, 4vw) * 2 - var(--inset-padding) ));
-    grid-template-rows: repeat(14,minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto));
-    grid-template-columns:
-      minmax(var(--grid-gutter), 1fr)
-      repeat(24, minmax(0, var(--cell-max-width)))
-      minmax(var(--grid-gutter), 1fr);
-  }
-}
-  .fe-block-yui_3_17_2_1_1784646065481_1753 {
-    grid-area: 1/2/3/10;
-    z-index: 1;
-    @media (max-width: 767px) {
-    }
-  }
-  .fe-block-yui_3_17_2_1_1784646065481_1753 .sqs-block {
-    justify-content: flex-start;
-  }
-  .fe-block-yui_3_17_2_1_1784646065481_1753 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-  @media (min-width: 768px) {
-    .fe-block-yui_3_17_2_1_1784646065481_1753 {
-      grid-area: 1/2/3/26;
-      z-index: 1;
-    }
-    .fe-block-yui_3_17_2_1_1784646065481_1753 .sqs-block {
-      justify-content: flex-start;
-    }
-    .fe-block-yui_3_17_2_1_1784646065481_1753 .sqs-block-alignment-wrapper {
-      align-items: flex-start;
-    }
-  }
-  .fe-block-yui_3_17_2_1_1784646065481_2113 {
-    grid-area: 3/2/5/10;
-    z-index: 2;
-    @media (max-width: 767px) {
-    }
-  }
-  .fe-block-yui_3_17_2_1_1784646065481_2113 .sqs-block {
-    justify-content: flex-start;
-  }
-  .fe-block-yui_3_17_2_1_1784646065481_2113 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-  @media (min-width: 768px) {
-    .fe-block-yui_3_17_2_1_1784646065481_2113 {
-      grid-area: 3/2/15/26;
-      z-index: 2;
-    }
-    .fe-block-yui_3_17_2_1_1784646065481_2113 .sqs-block {
-      justify-content: flex-start;
-    }
-    .fe-block-yui_3_17_2_1_1784646065481_2113 .sqs-block-alignment-wrapper {
-      align-items: flex-start;
-    }
-  }
-#block-yui_3_17_2_1_1784646065481_1753 {
-    --stroke-style: none;--stroke-thickness: 2px;
-      --tweak-text-block-stroke-color: hsla(var(--black-hsl), 1)
-;
-  }
-  #block-yui_3_17_2_1_1784646065481_1753 .sqs-html-content {
-    --tweak-text-block-padding: 6% 6% 6% 6%;
-  --tweak-text-block-padding: initial;
-}
-  .fe-block-yui_3_17_2_1_1784646065481_1753 {
-      mix-blend-mode: var(--tweak-text-block-blend
-  );
-      border-radius: var(--tweak-text-block-radius);
-  }
-.fe-block-yui_3_17_2_1_1784646065481_1753 {
-      --tweak-text-block-radius: 0px 0px 0px 0px;
-    }
-  .fe-block-yui_3_17_2_1_1784646065481_1753 {
-      --tweak-text-block-blend
-  : normal;
-    }
-  .fe-block-yui_3_17_2_1_1784646065481_1753 {
-    --blur-value: blur(15px);}
-    @media screen and (max-width: 767px) {
-#block-yui_3_17_2_1_1784646065481_1753 {
-            }
-        }
-    @media screen and (max-width: 767px) {
-          #block-yui_3_17_2_1_1784646065481_1753 .sqs-html-content {
-            }
-        }
-  @media screen and (max-width: 767px) {
-        }
-#block-yui_3_17_2_1_1784646065481_2113 {
-    --stroke-style: none;--stroke-thickness: 2px;
-      --tweak-text-block-stroke-color: hsla(var(--black-hsl), 1)
-;
-  }
-  #block-yui_3_17_2_1_1784646065481_2113 .sqs-html-content {
-    --tweak-text-block-padding: 6% 6% 6% 6%;
-  --tweak-text-block-padding: initial;
-}
-  .fe-block-yui_3_17_2_1_1784646065481_2113 {
-      mix-blend-mode: var(--tweak-text-block-blend
-  );
-      border-radius: var(--tweak-text-block-radius);
-  }
-.fe-block-yui_3_17_2_1_1784646065481_2113 {
-      --tweak-text-block-radius: 0px 0px 0px 0px;
-    }
-  .fe-block-yui_3_17_2_1_1784646065481_2113 {
-      --tweak-text-block-blend
-  : normal;
-    }
-  .fe-block-yui_3_17_2_1_1784646065481_2113 {
-    --blur-value: blur(15px);}
-    @media screen and (max-width: 767px) {
-#block-yui_3_17_2_1_1784646065481_2113 {
-            }
-        }
-    @media screen and (max-width: 767px) {
-          #block-yui_3_17_2_1_1784646065481_2113 .sqs-html-content {
-            }
-        }
-  @media screen and (max-width: 767px) {
-        }
-.fe-6a5f9028602f44312b5ffdfa {
-  --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px);
-  --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 );
-  display: grid;
-  position: relative;
-  grid-area: 1/1/-1/-1;
-  grid-template-rows: repeat(14,minmax(24px, auto));
-  grid-template-columns:
-    minmax(var(--grid-gutter), 1fr)
-    repeat(8, minmax(0, var(--cell-max-width)))
-    minmax(var(--grid-gutter), 1fr);
-  row-gap: 11.0px;
-  column-gap: 11.0px;
-  overflow-x: hidden;
-  overflow-x: clip;
-}
-@media (min-width: 768px) {
-  .background-width--inset .fe-6a5f9028602f44312b5ffdfa {
-    --inset-padding: calc(var(--sqs-site-gutter) * 2);
-  }
-  .fe-6a5f9028602f44312b5ffdfa {
-    --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px);
-    --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (24 - 1)) ) / 24 );
-    --inset-padding: 0vw;
-    --row-height-scaling-factor: 0.0215;
-    --container-width: min(var(--sqs-site-max-width, 1500px), calc(100vw - var(--sqs-site-gutter, 4vw) * 2 - var(--inset-padding) ));
-    grid-template-rows: repeat(11,minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto));
-    grid-template-columns:
-      minmax(var(--grid-gutter), 1fr)
-      repeat(24, minmax(0, var(--cell-max-width)))
-      minmax(var(--grid-gutter), 1fr);
-  }
-}
-  .fe-block-yui_3_17_2_1_1784647595167_3519 {
-    grid-area: 1/2/3/10;
-    z-index: 1;
-    @media (max-width: 767px) {
-    }
-  }
-  .fe-block-yui_3_17_2_1_1784647595167_3519 .sqs-block {
-    justify-content: flex-start;
-  }
-  .fe-block-yui_3_17_2_1_1784647595167_3519 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-  @media (min-width: 768px) {
-    .fe-block-yui_3_17_2_1_1784647595167_3519 {
-      grid-area: 1/2/3/7;
-      z-index: 1;
-    }
-    .fe-block-yui_3_17_2_1_1784647595167_3519 .sqs-block {
-      justify-content: flex-start;
-    }
-    .fe-block-yui_3_17_2_1_1784647595167_3519 .sqs-block-alignment-wrapper {
-      align-items: flex-start;
-    }
-  }
-  .fe-block-yui_3_17_2_1_1784647595167_5298 {
-    grid-area: 3/2/5/10;
-    z-index: 3;
-    @media (max-width: 767px) {
-    }
-  }
-  .fe-block-yui_3_17_2_1_1784647595167_5298 .sqs-block {
-    justify-content: flex-start;
-  }
-  .fe-block-yui_3_17_2_1_1784647595167_5298 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-  @media (min-width: 768px) {
-    .fe-block-yui_3_17_2_1_1784647595167_5298 {
-      grid-area: 3/2/6/18;
-      z-index: 3;
-    }
-    .fe-block-yui_3_17_2_1_1784647595167_5298 .sqs-block {
-      justify-content: flex-start;
-    }
-    .fe-block-yui_3_17_2_1_1784647595167_5298 .sqs-block-alignment-wrapper {
-      align-items: flex-start;
-    }
-  }
-  .fe-block-a638846185d00115a60c {
-    grid-area: 5/2/7/10;
-    z-index: 4;
-    @media (max-width: 767px) {
-    }
-  }
-  .fe-block-a638846185d00115a60c .sqs-block {
-    justify-content: flex-start;
-  }
-  .fe-block-a638846185d00115a60c .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-  @media (min-width: 768px) {
-    .fe-block-a638846185d00115a60c {
-      grid-area: 6/2/10/18;
-      z-index: 4;
-    }
-    .fe-block-a638846185d00115a60c .sqs-block {
-      justify-content: flex-start;
-    }
-    .fe-block-a638846185d00115a60c .sqs-block-alignment-wrapper {
-      align-items: flex-start;
-    }
-  }
-  .fe-block-yui_3_17_2_1_1784647595167_7272 {
-    grid-area: 7/2/9/10;
-    z-index: 4;
-    @media (max-width: 767px) {
-    }
-  }
-  .fe-block-yui_3_17_2_1_1784647595167_7272 .sqs-block {
-    justify-content: center;
-  }
-  .fe-block-yui_3_17_2_1_1784647595167_7272 .sqs-block-alignment-wrapper {
-    align-items: center;
-  }
-  @media (min-width: 768px) {
-    .fe-block-yui_3_17_2_1_1784647595167_7272 {
-      grid-area: 11/19/12/25;
-      z-index: 4;
-    }
-    .fe-block-yui_3_17_2_1_1784647595167_7272 .sqs-block {
-      justify-content: center;
-    }
-    .fe-block-yui_3_17_2_1_1784647595167_7272 .sqs-block-alignment-wrapper {
-      align-items: center;
-    }
-  }
-  .fe-block-yui_3_17_2_1_1784706141968_3720 {
-    grid-area: 9/2/15/10;
-    z-index: 5;
-    @media (max-width: 767px) {
-    }
-  }
-  .fe-block-yui_3_17_2_1_1784706141968_3720 .sqs-block {
-    justify-content: center;
-  }
-  .fe-block-yui_3_17_2_1_1784706141968_3720 .sqs-block-alignment-wrapper {
-    align-items: center;
-  }
-  @media (min-width: 768px) {
-    .fe-block-yui_3_17_2_1_1784706141968_3720 {
-      grid-area: 1/18/11/26;
-      z-index: 5;
-    }
-    .fe-block-yui_3_17_2_1_1784706141968_3720 .sqs-block {
-      justify-content: center;
-    }
-    .fe-block-yui_3_17_2_1_1784706141968_3720 .sqs-block-alignment-wrapper {
-      align-items: center;
-    }
-  }
-#block-yui_3_17_2_1_1784647595167_3519 {
-    --stroke-style: none;--stroke-thickness: 2px;
-      --tweak-text-block-stroke-color: hsla(var(--black-hsl), 1)
-;
-  }
-  #block-yui_3_17_2_1_1784647595167_3519 .sqs-html-content {
-    --tweak-text-block-padding: 6% 6% 6% 6%;
-  --tweak-text-block-padding: initial;
-}
-  .fe-block-yui_3_17_2_1_1784647595167_3519 {
-      mix-blend-mode: var(--tweak-text-block-blend
-  );
-      border-radius: var(--tweak-text-block-radius);
-  }
-.fe-block-yui_3_17_2_1_1784647595167_3519 {
-      --tweak-text-block-radius: 0px 0px 0px 0px;
-    }
-  .fe-block-yui_3_17_2_1_1784647595167_3519 {
-      --tweak-text-block-blend
-  : normal;
-    }
-  .fe-block-yui_3_17_2_1_1784647595167_3519 {
-    --blur-value: blur(15px);}
-    @media screen and (max-width: 767px) {
-#block-yui_3_17_2_1_1784647595167_3519 {
-            }
-        }
-    @media screen and (max-width: 767px) {
-          #block-yui_3_17_2_1_1784647595167_3519 .sqs-html-content {
-            }
-        }
-  @media screen and (max-width: 767px) {
-        }
-#block-yui_3_17_2_1_1784647595167_5298 {
-    --stroke-style: none;--stroke-thickness: 2px;
-      --tweak-text-block-stroke-color: hsla(var(--black-hsl), 1)
-;
-  }
-  #block-yui_3_17_2_1_1784647595167_5298 .sqs-html-content {
-    --tweak-text-block-padding: 6% 6% 6% 6%;
-  --tweak-text-block-padding: initial;
-}
-  .fe-block-yui_3_17_2_1_1784647595167_5298 {
-      mix-blend-mode: var(--tweak-text-block-blend
-  );
-      border-radius: var(--tweak-text-block-radius);
-  }
-.fe-block-yui_3_17_2_1_1784647595167_5298 {
-      --tweak-text-block-radius: 0px 0px 0px 0px;
-    }
-  .fe-block-yui_3_17_2_1_1784647595167_5298 {
-      --tweak-text-block-blend
-  : normal;
-    }
-  .fe-block-yui_3_17_2_1_1784647595167_5298 {
-    --blur-value: blur(15px);}
-    @media screen and (max-width: 767px) {
-#block-yui_3_17_2_1_1784647595167_5298 {
-            }
-        }
-    @media screen and (max-width: 767px) {
-          #block-yui_3_17_2_1_1784647595167_5298 .sqs-html-content {
-            }
-        }
-  @media screen and (max-width: 767px) {
-        }
-#block-a638846185d00115a60c {
-    --stroke-style: none;--stroke-thickness: 2px;
-      --tweak-text-block-stroke-color: hsla(var(--black-hsl), 1)
-;
-  }
-  #block-a638846185d00115a60c .sqs-html-content {
-    --tweak-text-block-padding: 6% 6% 6% 6%;
-  --tweak-text-block-padding: initial;
-}
-  .fe-block-a638846185d00115a60c {
-      mix-blend-mode: var(--tweak-text-block-blend
-  );
-      border-radius: var(--tweak-text-block-radius);
-  }
-.fe-block-a638846185d00115a60c {
-      --tweak-text-block-radius: 0px 0px 0px 0px;
-    }
-  .fe-block-a638846185d00115a60c {
-      --tweak-text-block-blend
-  : normal;
-    }
-  .fe-block-a638846185d00115a60c {
-    --blur-value: blur(15px);}
-    @media screen and (max-width: 767px) {
-#block-a638846185d00115a60c {
-            }
-        }
-    @media screen and (max-width: 767px) {
-          #block-a638846185d00115a60c .sqs-html-content {
-            }
-        }
-  @media screen and (max-width: 767px) {
-        }
-  #block-yui_3_17_2_1_1784647595167_7272 {
-    --sqs-block-content-flex: 1;
-  }
-      #block-yui_3_17_2_1_1784706141968_3720 {
-        --image-component-focal-point: 50% 50%;
-  --image-component-object-fit: contain;
-  --image-component-overlay-opacity: 0;
-  --image-component-overlay-blend-mode: normal;
-  --image-component-native-aspect-ratio: 1080/1080;
-      }
-      #block-yui_3_17_2_1_1784706141968_3720 .fluid-image-container.visitor-mode {
-  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;
-      }
-      #block-yui_3_17_2_1_1784706141968_3720 .js-content-mode-element-wrapper {
-        position: relative;
-        width: 100%;
-        height: 100%;
-        display: none;
-      }
-      #block-yui_3_17_2_1_1784706141968_3720 .js-content-mode-element-system_desktop {
-        display: block;
-      }
-.fe-6a6076477abcc552366bb8e5 {
-  --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px);
-  --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 );
-  display: grid;
-  position: relative;
-  grid-area: 1/1/-1/-1;
-  grid-template-rows: repeat(37,minmax(24px, auto));
-  grid-template-columns:
-    minmax(var(--grid-gutter), 1fr)
-    repeat(8, minmax(0, var(--cell-max-width)))
-    minmax(var(--grid-gutter), 1fr);
-  row-gap: 11.0px;
-  column-gap: 11.0px;
-  overflow-x: hidden;
-  overflow-x: clip;
-}
-@media (min-width: 768px) {
-  .background-width--inset .fe-6a6076477abcc552366bb8e5 {
-    --inset-padding: calc(var(--sqs-site-gutter) * 2);
-  }
-  .fe-6a6076477abcc552366bb8e5 {
-    --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px);
-    --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (24 - 1)) ) / 24 );
-    --inset-padding: 0vw;
-    --row-height-scaling-factor: 0.0215;
-    --container-width: min(var(--sqs-site-max-width, 1500px), calc(100vw - var(--sqs-site-gutter, 4vw) * 2 - var(--inset-padding) ));
-    grid-template-rows: repeat(20,minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto));
-    grid-template-columns:
-      minmax(var(--grid-gutter), 1fr)
-      repeat(24, minmax(0, var(--cell-max-width)))
-      minmax(var(--grid-gutter), 1fr);
-  }
-}
-  .fe-block-35eedea65ed2cfb9e4f0 {
-    grid-area: 2/2/3/10;
-    z-index: 0;
-    @media (max-width: 767px) {
-    }
-  }
-  .fe-block-35eedea65ed2cfb9e4f0 .sqs-block {
-    justify-content: flex-start;
-  }
-  .fe-block-35eedea65ed2cfb9e4f0 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-  @media (min-width: 768px) {
-    .fe-block-35eedea65ed2cfb9e4f0 {
-      grid-area: 1/2/4/12;
-      z-index: 0;
-    }
-    .fe-block-35eedea65ed2cfb9e4f0 .sqs-block {
-      justify-content: flex-start;
-    }
-    .fe-block-35eedea65ed2cfb9e4f0 .sqs-block-alignment-wrapper {
-      align-items: flex-start;
-    }
-  }
-  .fe-block-576c8bc68696ab51ce1c {
-    grid-area: 3/2/11/10;
-    z-index: 1;
-    @media (max-width: 767px) {
-    }
-  }
-  .fe-block-576c8bc68696ab51ce1c .sqs-block {
-    justify-content: flex-start;
-  }
-  .fe-block-576c8bc68696ab51ce1c .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-  @media (min-width: 768px) {
-    .fe-block-576c8bc68696ab51ce1c {
-      grid-area: 4/2/11/11;
-      z-index: 1;
-    }
-    .fe-block-576c8bc68696ab51ce1c .sqs-block {
-      justify-content: flex-start;
-    }
-    .fe-block-576c8bc68696ab51ce1c .sqs-block-alignment-wrapper {
-      align-items: flex-start;
-    }
-  }
-  .fe-block-9c774e5b77a618da3b7a {
-    grid-area: 12/2/37/10;
-    z-index: 2;
-    @media (max-width: 767px) {
-    }
-  }
-  .fe-block-9c774e5b77a618da3b7a .sqs-block {
-    justify-content: flex-start;
-  }
-  .fe-block-9c774e5b77a618da3b7a .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-  @media (min-width: 768px) {
-    .fe-block-9c774e5b77a618da3b7a {
-      grid-area: 1/14/20/26;
-      z-index: 2;
-    }
-    .fe-block-9c774e5b77a618da3b7a .sqs-block {
-      justify-content: flex-start;
-    }
-    .fe-block-9c774e5b77a618da3b7a .sqs-block-alignment-wrapper {
-      align-items: flex-start;
-    }
-  }
-#block-35eedea65ed2cfb9e4f0 {
-    --stroke-style: none;--stroke-thickness: 6px;
-  }
-  #block-35eedea65ed2cfb9e4f0 .sqs-html-content {
-    --tweak-text-block-padding: 6% 6% 6% 6%;
-  --tweak-text-block-padding: initial;
-}
-  .fe-block-35eedea65ed2cfb9e4f0 {
-      mix-blend-mode: var(--tweak-text-block-blend
-  );
-      border-radius: var(--tweak-text-block-radius);
-  }
-.fe-block-35eedea65ed2cfb9e4f0 {
-      --tweak-text-block-radius: 0px 0px 0px 0px;
-    }
-  .fe-block-35eedea65ed2cfb9e4f0 {
-      --tweak-text-block-blend
-  : normal;
-    }
-  .fe-block-35eedea65ed2cfb9e4f0 {
-    --blur-value: blur(15px);}
-    @media screen and (max-width: 767px) {
-#block-35eedea65ed2cfb9e4f0 {
-            }
-        }
-    @media screen and (max-width: 767px) {
-          #block-35eedea65ed2cfb9e4f0 .sqs-html-content {
-            }
-        }
-  @media screen and (max-width: 767px) {
-        }
-#block-576c8bc68696ab51ce1c {
-    --stroke-style: none;--stroke-thickness: 6px;
-  }
-  #block-576c8bc68696ab51ce1c .sqs-html-content {
-    --tweak-text-block-padding: 6% 6% 6% 6%;
-  --tweak-text-block-padding: initial;
-}
-  .fe-block-576c8bc68696ab51ce1c {
-      mix-blend-mode: var(--tweak-text-block-blend
-  );
-      border-radius: var(--tweak-text-block-radius);
-  }
-.fe-block-576c8bc68696ab51ce1c {
-      --tweak-text-block-radius: 0px 0px 0px 0px;
-    }
-  .fe-block-576c8bc68696ab51ce1c {
-      --tweak-text-block-blend
-  : normal;
-    }
-  .fe-block-576c8bc68696ab51ce1c {
-    --blur-value: blur(15px);}
-    @media screen and (max-width: 767px) {
-#block-576c8bc68696ab51ce1c {
-            }
-        }
-    @media screen and (max-width: 767px) {
-          #block-576c8bc68696ab51ce1c .sqs-html-content {
-            }
-        }
-  @media screen and (max-width: 767px) {
-        }
-#block-9c774e5b77a618da3b7a {
-    --stroke-style: none;--stroke-thickness: 6px;
-  }
-  #block-9c774e5b77a618da3b7a .form-wrapper {
-    --form-block-padding: 6% 6% 6% 6%;
-  --form-block-padding: initial;
-}
-  .fe-block-9c774e5b77a618da3b7a {
-      mix-blend-mode: var(--form-block-blend-mode
-    );
-      border-radius: var(--form-block-border-radius);
-  }
-.fe-block-9c774e5b77a618da3b7a {
-      --form-block-border-radius: 0px 0px 0px 0px;
-    }
-  .fe-block-9c774e5b77a618da3b7a {
-      --form-block-blend-mode
-    : normal;
-    }
-  .fe-block-9c774e5b77a618da3b7a {
-    --blur-value: blur(15px);}
-    @media screen and (max-width: 767px) {
-#block-9c774e5b77a618da3b7a {
-            }
-        }
-    @media screen and (max-width: 767px) {
-          #block-9c774e5b77a618da3b7a .form-wrapper {
-            }
-        }
-  @media screen and (max-width: 767px) {
-        }
-      #block-9c774e5b77a618da3b7a .form-wrapper {
-        display: grid;
-      }
-      #block-9c774e5b77a618da3b7a .lightbox-handle-wrapper {
-        display: none;
-      }
-      #block-9c774e5b77a618da3b7a .lightbox-handle-wrapper-system_desktop {
-        display: block;
-      }
 </style>
-<section class="sec theme-white-bold h-small"><div class="sec-content"><div class="fluid-engine fe-6a5f45931b597869e4d511d5">
-<div class="fe-block fe-block-yui_3_17_2_1_1784628584551_434"><div class="sqs-block" id="block-yui_3_17_2_1_1784628584551_434"><div class="blk-text sqs-html-content"><h1>Jonghyuk, </h1><h1>Your Korean teacher</h1></div></div></div>
-<div class="fe-block fe-block-yui_3_17_2_1_1784628584551_839"><div class="sqs-block" id="block-yui_3_17_2_1_1784628584551_839"><div class="blk-text sqs-html-content"><p style="text-align:justify">Hello, I'm Jonghyuk. I'm originally from Daegu and hold dual degrees from business schools in Korea and France. I've built my project around a single guiding principle: <span class="sqsrte-text-color--accent"><strong>connecting people and cultures</strong></span>. </p><p style="text-align:justify">I am convinced that a language is learned primarily through  <span class="sqsrte-text-color--accent"><strong>interaction </strong></span>and <span class="sqsrte-text-color--accent"><strong>speaking</strong></span>(even if it means making mistakes) rather than through rigid textbook phrases. </p></div></div></div>
-</div></div></section>
-<section class="sec theme-light h-small divider to-white"><div class="sec-content"><div class="fluid-engine fe-6a5f4579e443af28e9143515">
-<div class="fe-block fe-block-yui_3_17_2_1_1784638028458_968"><div class="sqs-block" id="block-yui_3_17_2_1_1784638028458_968"><div class="blk-text sqs-html-content"><p style="text-align:justify">Before teaching Korean, I was an English teacher in Daegu, my hometown. I taught English to young children at several preschools. My role was to teach the language to complete beginners and bring it to life (through games, songs, stories, and conversation, rather than through rules).</p><p style="text-align:justify">It’s an experience that has shaped my entire approach to teaching. When you’re working with children, you can’t hide behind a textbook: you have to capture their attention, make them want to participate, and <span class="sqsrte-text-color--accent"><strong>and turn every mistake into a normal step in the learning process</strong></span>. </p></div></div></div>
-<div class="fe-block fe-block-yui_3_17_2_1_1784628584551_3013"><div class="sqs-block" id="block-yui_3_17_2_1_1784628584551_3013"><div class="blk-text sqs-html-content"><h1>From Daegu to the world: my vision of teaching languages</h1></div></div></div>
-<div class="fe-block fe-block-1da794f1e7ad09e56342"><div class="sqs-block" id="block-1da794f1e7ad09e56342"><div class="blk-image fit-cover"><img src="{{ '/assets/images/Jonghyuk_DaeguBlablaKorea-001e9319.jpg' | relative_url }}" alt="A group of children and an adult posing together in a classroom, all with their faces covered in animal stickers; some are sitting on the floor and others are standing, making circular gestures above their heads." loading="lazy"></div></div></div>
-<div class="fe-block fe-block-1455f783ceac6042964b"><div class="sqs-block" id="block-1455f783ceac6042964b"><div class="blk-image fit-cover"><img src="{{ '/assets/images/Jonghyuk_Daegu1BlablaKorea-d05d1c4c.jpg' | relative_url }}" alt="A group of children in a classroom with a teacher, all wearing animal stickers on their faces." loading="lazy"></div></div></div>
-<div class="fe-block fe-block-yui_3_17_2_1_1784647595167_2493"><div class="sqs-block" id="block-yui_3_17_2_1_1784647595167_2493"><div class="blk-text sqs-html-content"><p style="text-align:justify">That’s where I really came to understand the importance of speaking up and having confidence when learning a language. Because, deep down, when we learn a new language, it inevitably takes us back a little to that time in our lives when speaking was a challenge. </p><p style="text-align:justify">Since then, I've taken the opposite approach: sharing my own language. I lead introductory workshops on Korean and Hangeul in elementary schools, where I help students learn their first words and the Korean writing system through fun and interactive activities. </p><p style="text-align:justify">Whether I’m teaching a language I’ve learned or passing on my own, in both cases I’m guided by the same conviction: <span class="sqsrte-text-color--accent"><strong>a language is lived before it is learned</strong></span>. And that is exactly what I put into practice today in my Korean classes.</p></div></div></div>
-<div class="fe-block fe-block-yui_3_17_2_1_1784646065481_3840"><div class="sqs-block" id="block-yui_3_17_2_1_1784646065481_3840"><div class="blk-image fit-cover"><img src="{{ '/assets/images/Marign--_Jonghyuk3-BlablaKorea-d4cc78d8.jpg' | relative_url }}" alt="A classroom presentation on Korean culture, with a teacher standing next to an interactive whiteboard displaying images and text, surrounded by students seated at their desks." loading="lazy"></div></div></div>
-</div></div><svg class="wave" viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,30 C110,30 180,8 300,8 C430,8 520,22 640,34 C760,46 830,52 900,46 C950,42 980,36 1000,32 L1000,61 L0,61 Z" fill="#ffffff"/><path d="M0,30 C110,30 180,8 300,8 C430,8 520,22 640,34 C760,46 830,52 900,46 C950,42 980,36 1000,32" fill="none" stroke="#a25379" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg></section>
-<section class="sec theme-white-bold h-small divider to-light"><div class="sec-content"><div class="fluid-engine fe-6a5f8a90d0ac1d216474f1a6">
-<div class="fe-block fe-block-yui_3_17_2_1_1784646065481_1753"><div class="sqs-block" id="block-yui_3_17_2_1_1784646065481_1753"><div class="blk-text sqs-html-content"><h1>My teaching philosophy: Have the courage to speak up, have the courage to make mistakes</h1></div></div></div>
-<div class="fe-block fe-block-yui_3_17_2_1_1784646065481_2113"><div class="sqs-block" id="block-yui_3_17_2_1_1784646065481_2113"><div class="blk-text sqs-html-content"><p style="text-align:justify">Learning a language : I haven’t just taught it; I’ve lived it. When I was learning French, I spent a long time trying to construct perfect sentences before daring to say them. The result: I kept quiet. The real turning point came the day I let go of that idea of perfection, when <span class="sqsrte-text-color--accent"><strong>I accepted that I could improvise, try things out, and make mistakes even when I wasn’t sure of myself</strong></span>. That’s when I really started to make progress.</p><p style="text-align:justify">It has become the core of my teaching philosophy. <span class="sqsrte-text-color--accent"><strong>Making mistakes isn’t just a hiccup along the way: it’s the most difficult step, but also the most essential one</strong></span>. As long as we wait until we’re sure and don't open our mouths, there’s no learning. After working with more than 80 learners, I’m convinced: those who progress the fastest aren’t the ones who make the fewest mistakes, but simply the ones who dare to speak up.</p><p style="text-align:justify">In my classes, everything revolves around <span class="sqsrte-text-color--accent"><strong>speaking and confidence.</strong></span> We practice, we speak aloud, and we work on the wording until it feels natural. <span class="sqsrte-text-color--accent"><strong>I create a space where mistakes are not only allowed but welcome</strong></span> because it’s by trying, over and over again, that we eventually end up speaking Korean that’s lively, spontaneous, and natural.</p></div></div></div>
-</div></div><svg class="wave" viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,30 C110,30 180,8 300,8 C430,8 520,22 640,34 C760,46 830,52 900,46 C950,42 980,36 1000,32 L1000,61 L0,61 Z" fill="#dad7db"/><path d="M0,30 C110,30 180,8 300,8 C430,8 520,22 640,34 C760,46 830,52 900,46 C950,42 980,36 1000,32" fill="none" stroke="#a25379" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg></section>
-<section class="sec theme-light-bold h-small divider to-black"><div class="sec-content"><div class="fluid-engine fe-6a5f9028602f44312b5ffdfa">
-<div class="fe-block fe-block-yui_3_17_2_1_1784647595167_3519"><div class="sqs-block" id="block-yui_3_17_2_1_1784647595167_3519"><div class="blk-text sqs-html-content"><h1>In short…</h1></div></div></div>
-<div class="fe-block fe-block-yui_3_17_2_1_1784647595167_5298"><div class="sqs-block" id="block-yui_3_17_2_1_1784647595167_5298"><div class="blk-text sqs-html-content"><h2>More than 80 people have already placed their trust in me…</h2></div></div></div>
-<div class="fe-block fe-block-a638846185d00115a60c"><div class="sqs-block" id="block-a638846185d00115a60c"><div class="blk-text sqs-html-content"><h3>If you'd also like to learn Korean with me, feel free to check out our dedicated pages: <a href="{{ '/en/cours-collectifs/' | relative_url }}"><span class="sqsrte-text-color--black">group classes</span></a> and <a href="{{ '/en/nos-cours-de-coren/' | relative_url }}"><span class="sqsrte-text-color--black">private lessons</span></a> or simply start by <a href="{{ '/en/test-coreen/' | relative_url }}"><span class="sqsrte-text-color--black">test your Korean level</span></a> (free and with no obligation).</h3></div></div></div>
-<div class="fe-block fe-block-yui_3_17_2_1_1784647595167_7272"><div class="sqs-block" id="block-yui_3_17_2_1_1784647595167_7272"><div class="blk-button align-center stretched"><a class="btn btn-primary" href="https://preply.com/fr/tuteur/7028997#reviews" target="_blank" rel="noopener">Read my students&#x27; reviews</a></div></div></div>
-<div class="fe-block fe-block-yui_3_17_2_1_1784706141968_3720"><div class="sqs-block" id="block-yui_3_17_2_1_1784706141968_3720"><div class="blk-image fit-contain"><img src="{{ '/assets/images/Jonghyuk_LEE-Preply-137d1201.webp' | relative_url }}" alt="A graphic image with a pink background showing that Jonghyuk L. has taught 483 lessons on Preply." loading="lazy"></div></div></div>
-</div></div><svg class="wave" viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,30 C110,30 180,8 300,8 C430,8 520,22 640,34 C760,46 830,52 900,46 C950,42 980,36 1000,32 L1000,61 L0,61 Z" fill="#3d0022"/><path d="M0,30 C110,30 180,8 300,8 C430,8 520,22 640,34 C760,46 830,52 900,46 C950,42 980,36 1000,32" fill="none" stroke="#a25379" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg></section>
-<section class="sec theme-black h-medium"><div class="sec-content"><div class="fluid-engine fe-6a6076477abcc552366bb8e5">
-<div class="fe-block fe-block-35eedea65ed2cfb9e4f0"><div class="sqs-block" id="block-35eedea65ed2cfb9e4f0"><div class="blk-text sqs-html-content"><h2>Contact us</h2></div></div></div>
-<div class="fe-block fe-block-576c8bc68696ab51ce1c"><div class="sqs-block" id="block-576c8bc68696ab51ce1c"><div class="blk-text sqs-html-content"><p class="sqsrte-large">Please feel free to contact me so I can help you choose the right learning path.</p><p class="sqsrte-large">A <span class="sqsrte-text-color--accent"><strong>free placement test </strong></span><span class="sqsrte-text-color--white">and/or</span>an initial <span class="sqsrte-text-color--accent"><strong>introductory call</strong></span> can also be arranged to give you the opportunity to explore what we have to offer with no obligation.</p></div></div></div>
-<div class="fe-block fe-block-9c774e5b77a618da3b7a"><div class="sqs-block" id="block-9c774e5b77a618da3b7a"><div class="blk-form">{% include contact-form.html lang="en" %}</div></div></div>
-</div></div></section>
+
+<div class="bkc">
+
+  <!-- 1. INTRODUCTION -->
+  <section class="bkc-hero">
+    <div class="bkc-wrap">
+      <div class="bkc-hero-grid">
+        <div>
+          <p class="bkc-eyebrow">Your teacher</p>
+          <h1>Jonghyuk, your <em>Korean</em> teacher</h1>
+          <p class="bkc-hero-texte">Hello, I'm Jonghyuk. I'm originally from Daegu and hold dual degrees from business schools in Korea and France. I've built my project around a single guiding principle: connecting people and cultures.</p>
+          <p class="bkc-hero-texte">I am convinced that a language is learned primarily through interaction and speaking (even if it means making mistakes) rather than through rigid textbook phrases.</p>
+          <div class="bkc-btns">
+            <a class="bkc-btn bkc-btn-plein" href="{{ '/en/nos-cours-de-coren/' | relative_url }}">Discover the classes</a>
+            <a class="bkc-btn bkc-btn-vide" href="{{ '/en/test-coreen/' | relative_url }}">Test your level</a>
+          </div>
+        </div>
+        <div class="bkc-hero-photo">
+          <img src="{{ '/assets/images/Marign--_Jonghyuk3-BlablaKorea-d4cc78d8.jpg' | relative_url }}" alt="Jonghyuk presenting Korean culture in an elementary school classroom">
+        </div>
+      </div>
+      <div class="bkc-stats">
+        <div class="bkc-stat"><strong>80+</strong><span>learners taught</span></div>
+        <div class="bkc-stat"><strong>483</strong><span>lessons taught on Preply</span></div>
+        <div class="bkc-stat"><strong>3 years</strong><span>teaching Korean</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. JOURNEY -->
+  <section class="bkc-section bkc-pale">
+    <div class="bkc-wrap">
+      <div class="bkc-centre">
+        <p class="bkc-eyebrow">My journey</p>
+        <h2>From Daegu to the world: my vision of teaching languages</h2>
+      </div>
+      <div class="bkc-parcours">
+        <div class="bkc-etapes">
+          <div class="bkc-etape">
+            <p class="bkc-eyebrow">In Daegu</p>
+            <h3>Teaching English to young children</h3>
+            <p>Before teaching Korean, I was an English teacher in Daegu, my hometown. I taught English to young children at several preschools. My role was to teach the language to complete beginners and bring it to life, through games, songs, stories, and conversation, rather than through rules.</p>
+            <p>When you're working with children, you can't hide behind a textbook: you have to capture their attention, make them want to participate, and turn every mistake into a normal step in the learning process. That's where I really came to understand the importance of speaking up and having confidence when learning a language.</p>
+          </div>
+          <div class="bkc-etape">
+            <p class="bkc-eyebrow">In France</p>
+            <h3>Sharing my own language</h3>
+            <p>Since then, I've taken the opposite approach: sharing my own language. I lead introductory workshops on Korean and Hangeul in elementary schools, where I help students learn their first words and the Korean writing system through fun and interactive activities.</p>
+          </div>
+          <div class="bkc-etape">
+            <p class="bkc-eyebrow">Today</p>
+            <h3>Korean classes for all levels</h3>
+            <p>More than 80 learners, in private and group classes, with the same approach: getting you to speak from the very first lesson.</p>
+          </div>
+        </div>
+        <div class="bkc-mosaique">
+          <img src="{{ '/assets/images/Jonghyuk_DaeguBlablaKorea-001e9319.jpg' | relative_url }}" alt="Jonghyuk with his preschool students in Daegu">
+          <img src="{{ '/assets/images/Jonghyuk_Daegu1BlablaKorea-d05d1c4c.jpg' | relative_url }}" alt="Jonghyuk in an English class with children in Daegu">
+        </div>
+      </div>
+      <div class="bkc-citation">
+        <p>A language is lived before it is learned.</p>
+        <span>What I put into practice in my Korean classes</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. TEACHING PHILOSOPHY -->
+  <section class="bkc-section">
+    <div class="bkc-wrap">
+      <div class="bkc-peda">
+        <div>
+          <p class="bkc-eyebrow">My teaching philosophy</p>
+          <h2>Have the courage to speak up, have the courage to make mistakes</h2>
+          <p>Learning a language: I haven't just taught it, I've lived it. When I was learning French, I spent a long time trying to construct perfect sentences before daring to say them. The result: I kept quiet. The real turning point came the day I let go of that idea of perfection, when <strong>I accepted that I could improvise, try things out, and make mistakes</strong> even when I wasn't sure of myself. That's when I really started to make progress.</p>
+          <p>As long as we wait until we're sure and don't open our mouths, there's no learning. After working with more than 80 learners, I'm convinced: those who progress the fastest aren't the ones who make the fewest mistakes, but simply <strong>the ones who dare to speak up</strong>.</p>
+        </div>
+        <div class="bkc-cle">
+          <p>"Making mistakes isn't just a hiccup along the way: it's the most difficult step, but also the most essential one."</p>
+        </div>
+      </div>
+      <div class="bkc-trois-mini">
+        <div class="bkc-mini">
+          <h3>Speaking</h3>
+          <p>In my classes, everything revolves around speaking: we practice, we speak aloud, and we work on the wording until it feels natural.</p>
+        </div>
+        <div class="bkc-mini">
+          <h3>Confidence</h3>
+          <p>I create a space where mistakes are not only allowed but welcome.</p>
+        </div>
+        <div class="bkc-mini">
+          <h3>Natural Korean</h3>
+          <p>It's by trying, over and over again, that we eventually end up speaking Korean that's lively, spontaneous, and natural.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. IN SHORT -->
+  <section class="bkc-section" style="padding-top:0;">
+    <div class="bkc-wrap">
+      <div class="bkc-final">
+        <p class="bkc-eyebrow" style="color:#E9B8CF;">In short</p>
+        <h2>More than 80 people have already placed their trust in me</h2>
+        <p>If you'd also like to learn Korean with me, feel free to check out our dedicated pages, or simply start by testing your level (free and with no obligation).</p>
+        <div class="bkc-btns">
+          <a class="bkc-btn bkc-btn-plein" href="{{ '/en/nos-cours-de-coren/' | relative_url }}">Private lessons</a>
+          <a class="bkc-btn bkc-btn-vide" href="{{ '/en/cours-collectifs/' | relative_url }}">Group classes</a>
+          <a class="bkc-btn bkc-btn-vide" href="{{ '/en/test-coreen/' | relative_url }}">Test your level</a>
+        </div>
+        <a class="bkc-preply" href="https://preply.com/fr/tuteur/7028997#reviews" target="_blank" rel="noopener">★★★★★ Read my students' reviews on Preply →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. CONTACT -->
+  <section class="bkc-section bkc-pale">
+    <div class="bkc-wrap bkc-contact">
+      <div>
+        <p class="bkc-eyebrow">Contact</p>
+        <h2>Contact us</h2>
+        <p>Please feel free to contact me so I can help you choose the right learning path.</p>
+        <p>A <strong>free placement test</strong> and/or an initial <strong>introductory call</strong> can also be arranged to give you the opportunity to explore what we have to offer with no obligation.</p>
+      </div>
+      <div class="bkc-form">
+        {% include contact-form.html lang="en" %}
+      </div>
+    </div>
+  </section>
+
+</div>
