@@ -39,13 +39,6 @@ sitemap: false
 .bkc-hero .bkc-btns{margin-top:32px;}
 .bkc-hero-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:24px;display:block;}
 
-/* Avis */
-.bkc-avis{display:grid;grid-template-columns:280px 1fr;gap:40px;align-items:start;}
-.bkc-avis-photo img{width:100%;display:block;}
-.bkc-avis-grille{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
-.bkc-avis-grille img{width:100%;display:block;border-radius:16px;background:#fff;box-shadow:0 6px 20px rgba(61,0,34,0.07);}
-.bkc-centre{text-align:center;margin-top:36px;}
-
 /* Formules */
 .bkc-bloc{display:grid;grid-template-columns:0.8fr 2fr;gap:40px;align-items:start;}
 .bkc-bloc + .bkc-bloc{margin-top:72px;}
@@ -70,13 +63,20 @@ sitemap: false
 
 /* Créneaux */
 .bkc-creneaux{display:grid;grid-template-columns:1fr 1fr;gap:28px;}
-.bkc-creneaux figure{margin:0;background:#fff;border-radius:20px;padding:16px;}
+.bkc-creneaux figure{margin:0;background:#fff;border:1.5px solid var(--trait);border-radius:20px;padding:16px;}
 .bkc-creneaux img{width:100%;display:block;border-radius:12px;}
 .bkc-creneaux figcaption{text-align:center;color:var(--rose);font-style:italic;margin-top:10px;}
 .bkc-infos{max-width:760px;margin:40px auto 0;text-align:center;}
 .bkc-infos p+p{margin-top:12px;}
 .bkc-infos .bkc-petit{font-size:0.88rem;font-style:italic;}
 .bkc-infos .bkc-btn{margin-top:28px;}
+
+/* Avis */
+.bkc-avis{display:grid;grid-template-columns:280px 1fr;gap:40px;align-items:start;}
+.bkc-avis-photo img{width:100%;display:block;}
+.bkc-avis-grille{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+.bkc-avis-grille img{width:100%;display:block;border-radius:16px;background:#fff;box-shadow:0 6px 20px rgba(61,0,34,0.07);}
+.bkc-centre{text-align:center;margin-top:36px;}
 
 /* FAQ */
 .bkc-faq{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;align-items:start;}
@@ -126,31 +126,8 @@ sitemap: false
     </div>
   </section>
 
-  <!-- 2. AVIS -->
-  <section class="bkc-section bkc-pale">
-    <div class="bkc-wrap">
-      <h2 class="bkc-titre">Les avis de mes élèves</h2>
-      <div class="bkc-avis">
-        <div class="bkc-avis-photo">
-          <img src="{{ '/assets/images/Design-sans-titre-35c62a38.png' | relative_url }}" alt="Jonghyuk" loading="lazy">
-        </div>
-        <div class="bkc-avis-grille">
-          <img src="{{ '/assets/images/Capture-d---cran-2026-07-10-101742-1cf00ad2.png' | relative_url }}" alt="Avis d'un élève sur Preply" loading="lazy">
-          <img src="{{ '/assets/images/Capture-d---cran-2026-06-28-171058-b21c1b2e.png' | relative_url }}" alt="Avis d'un élève sur Preply" loading="lazy">
-          <img src="{{ '/assets/images/Capture-d---cran-2026-07-09-212010-e18ee87e.png' | relative_url }}" alt="Avis d'un élève sur Preply" loading="lazy">
-          <img src="{{ '/assets/images/Capture-d---cran-2026-07-09-211959-e461b5ec.png' | relative_url }}" alt="Avis d'un élève sur Preply" loading="lazy">
-          <img src="{{ '/assets/images/Capture-d---cran-2026-07-10-102244-06ca1a6d.png' | relative_url }}" alt="Avis d'un élève sur Preply" loading="lazy">
-          <img src="{{ '/assets/images/Capture-d---cran-2026-07-10-102251-567a4cb0.png' | relative_url }}" alt="Avis d'un élève sur Preply" loading="lazy">
-        </div>
-      </div>
-      <div class="bkc-centre">
-        <a class="bkc-btn bkc-btn-vide" href="https://preply.com/fr/tuteur/7028997#reviews" target="_blank" rel="noopener">Lire plus d'avis</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 3. COURS COLLECTIFS -->
-  <section class="bkc-section" id="formules">
+  <!-- 2. COURS COLLECTIFS -->
+  <section class="bkc-section bkc-pale" id="formules">
     <div class="bkc-wrap">
       <h2 class="bkc-titre">Cours collectifs</h2>
 
@@ -225,8 +202,8 @@ sitemap: false
     </div>
   </section>
 
-  <!-- 4. CRÉNEAUX -->
-  <section class="bkc-section bkc-pale">
+  <!-- 3. CRÉNEAUX -->
+  <section class="bkc-section">
     <div class="bkc-wrap">
       <h2 class="bkc-titre">Nos créneaux de cours collectifs</h2>
       <div class="bkc-creneaux">
@@ -249,6 +226,29 @@ sitemap: false
     </div>
   </section>
 
+  <!-- 4. AVIS -->
+  <section class="bkc-section bkc-pale">
+    <div class="bkc-wrap">
+      <h2 class="bkc-titre">Les avis de mes élèves</h2>
+      <div class="bkc-avis">
+        <div class="bkc-avis-photo">
+          <img src="{{ '/assets/images/Design-sans-titre-35c62a38.png' | relative_url }}" alt="Jonghyuk" loading="lazy">
+        </div>
+        <div class="bkc-avis-grille">
+          <img src="{{ '/assets/images/Capture-d---cran-2026-07-10-101742-1cf00ad2.png' | relative_url }}" alt="Avis d'un élève sur Preply" loading="lazy">
+          <img src="{{ '/assets/images/Capture-d---cran-2026-06-28-171058-b21c1b2e.png' | relative_url }}" alt="Avis d'un élève sur Preply" loading="lazy">
+          <img src="{{ '/assets/images/Capture-d---cran-2026-07-09-212010-e18ee87e.png' | relative_url }}" alt="Avis d'un élève sur Preply" loading="lazy">
+          <img src="{{ '/assets/images/Capture-d---cran-2026-07-09-211959-e461b5ec.png' | relative_url }}" alt="Avis d'un élève sur Preply" loading="lazy">
+          <img src="{{ '/assets/images/Capture-d---cran-2026-07-10-102244-06ca1a6d.png' | relative_url }}" alt="Avis d'un élève sur Preply" loading="lazy">
+          <img src="{{ '/assets/images/Capture-d---cran-2026-07-10-102251-567a4cb0.png' | relative_url }}" alt="Avis d'un élève sur Preply" loading="lazy">
+        </div>
+      </div>
+      <div class="bkc-centre">
+        <a class="bkc-btn bkc-btn-vide" href="https://preply.com/fr/tuteur/7028997#reviews" target="_blank" rel="noopener">Lire plus d'avis</a>
+      </div>
+    </div>
+  </section>
+
   <!-- 5. FAQ -->
   <section class="bkc-section">
     <div class="bkc-wrap">
@@ -256,19 +256,4 @@ sitemap: false
       <div class="bkc-faq">
         <div>
           <details><summary>Faut-il du matériel particulier ? (manuel, logiciel...)</summary><div class="acc-body"><p>Aucun manuel à acheter ! Tous les supports de cours sont préparés par mes soins et fournis à chaque séance. Il vous faut simplement Zoom et une connexion internet stable.</p></div></details>
-          <details><summary>Que se passe-t-il si aucun créneau de cours ne me convient ?</summary><div class="acc-body"><p>Actuellement, les cours ont lieu le mardi et le jeudi soir. Si la demande le justifie, de nouveaux créneaux seront ouverts à d'autres horaires. Indiquez votre créneau préféré dans le formulaire de contact, cela nous aide à planifier les prochains cours.</p><p>Pour les <a href="{{ '/nos-cours-de-coren/' | relative_url }}">cours individuels</a>, la planification est flexible, contactez-nous directement pour en discuter.</p></div></details>
-          <details><summary>Que se passe-t-il si le cours collectif auquel je me suis inscrit(e) n'atteint pas le nombre minimum d'élèves ?</summary><div class="acc-body"><p>Si l'effectif minimum n'est pas atteint ou pour des raisons d'organisation, vous pourrez choisir entre un remboursement intégral ou un transfert vers un autre groupe disponible.</p></div></details>
-          <details><summary>Que se passe-t-il en cas de problème technique pendant un cours ?</summary><div class="acc-body"><p>Si le problème vient de mon côté (formateur), le crédit est reporté et une nouvelle date est proposée dans les 48h. Si le problème vient de votre côté, la première fois est considérée comme une exception (crédit reporté), mais à partir de la 2ème fois, le crédit est perdu.</p></div></details>
-        </div>
-        <div>
-          <details><summary>Combien d'élèves y a-t-il dans un cours collectif ?</summary><div class="acc-body"><p>Les groupes sont limités à 3-6 personnes. C'est, selon moi (Jonghyuk), la taille idéale pour permettre de vraies interactions tout en gardant un suivi personnalisé pour chacun.</p></div></details>
-          <details><summary>Je suis complètement débutant(e), puis-je rejoindre un cours collectif ?</summary><div class="acc-body"><p>Oui, sans aucun souci ! Les débutants s'épanouissent souvent très bien dans les cours collectifs. Avant l'inscription, un test de niveau gratuit permet de déterminer précisément votre niveau, afin de vous placer avec des élèves du même niveau. Et si besoin, un ajustement vers un autre groupe est toujours possible !</p></div></details>
-          <details><summary>Comment se déroule le test de niveau ? Est-il obligatoire ?</summary><div class="acc-body"><p>Pour les cours collectifs, oui, il est obligatoire. Si l'écart de niveau au sein d'un groupe est trop important, le rythme d'apprentissage ne convient plus à personne. Le test se fait en ligne en environ 10 minutes, et le résultat (niveau A0 à B2) vous est envoyé par email.</p><p>Pour les <a href="{{ '/nos-cours-de-coren/' | relative_url }}">cours individuels</a>, une session découverte gratuite de 30 minutes permet d'évaluer votre niveau et de construire un programme et un planning sur mesure !</p></div></details>
-          <details><summary>Le niveau du groupe ne me convient pas après le premier cours, que faire ?</summary><div class="acc-body"><p>Si vous nous le signalez dans les 48h suivant le 1er cours, nous pouvons examiner un changement vers un autre groupe disponible. Aucun supplément n'est dû si vous changez vers un groupe au même tarif.</p></div></details>
-          <details><summary>Que se passe-t-il si je rate un cours collectif ?</summary><div class="acc-body"><p>Les cours collectifs suivent un calendrier fixe, donc une absence pour raison personnelle ne peut pas donner lieu à un rattrapage individuel ni à un remboursement. Le support de cours et les devoirs de la séance manquée vous sont tout de même envoyés, et vous pouvez rattraper le contenu sur Discord.</p></div></details>
-        </div>
-      </div>
-    </div>
-  </section>
-
-</div>
+          <details><summary>Que se passe-t-il si aucun créneau de cours ne me convient ?</summary><div class="acc-body"><p>Actuellement, les cours ont lieu le mardi et le jeudi soir. Si la demande le justifie, de nouveaux créneaux seront ouverts à d'autres horaires. Indiquez votre créneau préféré dans le formulaire de contact, cela nous aide à planifier les prochains
