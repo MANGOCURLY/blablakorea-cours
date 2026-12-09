@@ -30,6 +30,7 @@ sitemap: false
 .bkc-entete{text-align:center;max-width:640px;margin:0 auto 48px;}
 .bkc-entete h2{font-size:clamp(1.8rem,3.2vw,2.5rem);}
 .bkc-entete p{margin-top:12px;font-size:1.05rem;}
+.bkc-centre{text-align:center;margin-top:36px;}
 
 /* Introduction */
 .bkc-hero{padding:56px 0 88px;}
@@ -60,16 +61,24 @@ sitemap: false
 .bkc-test .bkc-btn-plein:hover{background:#fff;color:var(--bordeaux) !important;border-color:#fff;}
 
 /* Avis */
-.bkc-avis{display:grid;grid-template-columns:260px 1fr;gap:40px;align-items:start;}
-.bkc-avis-photo img{width:100%;display:block;}
-.bkc-avis-grille{columns:2 280px;column-gap:18px;}
-.bkc-avis-grille img{width:100%;display:block;break-inside:avoid;margin-bottom:18px;border-radius:16px;background:#fff;box-shadow:0 6px 20px rgba(61,0,34,0.07);}
-.bkc-plus{text-align:center;margin-top:20px;}
+.bkr-une{display:grid;grid-template-columns:240px 1fr;gap:40px;align-items:end;margin-bottom:32px;}
+.bkr-une img{width:100%;display:block;}
+.bkr-vedette{background:var(--bordeaux);border-radius:24px;padding:40px 44px;color:#F7EAF0;margin-bottom:40px;}
+.bkr-vedette .bkr-texte{font-family:'Libre Baskerville',serif;font-size:clamp(1.15rem,2vw,1.45rem);line-height:1.5;color:#fff;}
+.bkr-vedette .bkr-qui{margin-top:20px;font-size:0.9rem;}
+.bkr-etoiles{color:#E9B8CF;letter-spacing:3px;margin-right:10px;}
+.bkr-grille{columns:3 260px;column-gap:20px;}
+.bkr-carte{break-inside:avoid;background:var(--pale);border-radius:20px;padding:26px;margin:0 0 20px;}
+.bkr-carte .bkr-etoiles{color:var(--rose);display:block;margin-bottom:10px;}
+.bkr-carte p{font-size:0.93rem;line-height:1.65;}
+.bkr-auteur{display:flex;align-items:center;gap:12px;margin-top:16px;padding-top:14px;border-top:1px solid var(--trait);font-size:0.82rem;}
+.bkr-ini{width:36px;height:36px;border-radius:50%;background:#fff;color:var(--rose);display:flex;align-items:center;justify-content:center;font-family:'Libre Baskerville',serif;flex-shrink:0;}
+.bkr-auteur strong{display:block;color:var(--bordeaux);font-weight:500;font-size:0.9rem;}
 
 @media (max-width:860px){
   .bkc-section{padding:64px 0;}
   .bkc-hero{padding:24px 0 64px;}
-  .bkc-hero-grid,.bkc-cartes,.bkc-avis{grid-template-columns:1fr;gap:28px;}
+  .bkc-hero-grid,.bkc-cartes{grid-template-columns:1fr;gap:28px;}
   .bkc-photo{order:-1;}
   .bkc-photo img{aspect-ratio:4/3.4;}
   .bkc-pastille{left:14px;bottom:14px;padding:10px 16px;}
@@ -77,9 +86,11 @@ sitemap: false
   .bkc-btns .bkc-btn{flex:1 1 100%;}
   .bkc-test{padding:24px;text-align:center;justify-content:center;}
   .bkc-test .bkc-btn{width:100%;}
-  .bkc-avis-photo{display:none;}
-  .bkc-avis-grille{columns:auto;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;}
-  .bkc-avis-grille img{flex:0 0 85%;margin:0;scroll-snap-align:center;align-self:center;}
+  .bkr-une{grid-template-columns:1fr;gap:0;}
+  .bkr-une img{max-width:180px;margin:0 auto;}
+  .bkr-vedette{padding:28px 24px;margin-bottom:24px;}
+  .bkr-grille{columns:auto;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;}
+  .bkr-carte{flex:0 0 82%;margin:0;scroll-snap-align:center;}
 }
 </style>
 
@@ -142,20 +153,44 @@ sitemap: false
       <div class="bkc-entete">
         <h2>Les avis de mes élèves</h2>
       </div>
-      <div class="bkc-avis">
-        <div class="bkc-avis-photo">
-          <img src="{{ '/assets/images/Design-sans-titre-35c62a38.png' | relative_url }}" alt="Jonghyuk" loading="lazy">
-        </div>
-        <div class="bkc-avis-grille">
-          <img src="{{ '/assets/images/Capture-d---cran-2026-07-10-101742-1cf00ad2.png' | relative_url }}" alt="Avis d'un élève sur Preply" loading="lazy">
-          <img src="{{ '/assets/images/Capture-d---cran-2026-06-28-171058-b21c1b2e.png' | relative_url }}" alt="Avis d'un élève sur Preply" loading="lazy">
-          <img src="{{ '/assets/images/Capture-d---cran-2026-07-09-212010-e18ee87e.png' | relative_url }}" alt="Avis d'un élève sur Preply" loading="lazy">
-          <img src="{{ '/assets/images/Capture-d---cran-2026-07-09-211959-e461b5ec.png' | relative_url }}" alt="Avis d'un élève sur Preply" loading="lazy">
-          <img src="{{ '/assets/images/Capture-d---cran-2026-07-10-102244-06ca1a6d.png' | relative_url }}" alt="Avis d'un élève sur Preply" loading="lazy">
-          <img src="{{ '/assets/images/Capture-d---cran-2026-07-10-102251-567a4cb0.png' | relative_url }}" alt="Avis d'un élève sur Preply" loading="lazy">
+
+      <div class="bkr-une">
+        <img src="{{ '/assets/images/Design-sans-titre-35c62a38.png' | relative_url }}" alt="Jonghyuk" loading="lazy">
+        <div class="bkr-vedette">
+          <p class="bkr-texte">« If you're looking for a friendly tutor who'll boost your confidence and kindly and carefully guide you through your Korean learning journey, Jonghyuk is definitely the one. »</p>
+          <p class="bkr-qui"><span class="bkr-etoiles">★★★★★</span>Mariia · Janvier 2026</p>
         </div>
       </div>
-      <div class="bkc-plus">
+
+      <div class="bkr-grille">
+        <div class="bkr-carte">
+          <span class="bkr-etoiles">★★★★★</span>
+          <p>Jonghyuk est un professeur de coréen remarquable. Dès les premiers cours, il met très à l'aise grâce à sa bonne humeur et à son approche bienveillante. Ses leçons sont toujours dynamiques, variées et ludiques […] Je le recommande très fortement !</p>
+          <div class="bkr-auteur"><div class="bkr-ini">S</div><div><strong>Sarah</strong>Décembre 2025</div></div>
+        </div>
+        <div class="bkr-carte">
+          <span class="bkr-etoiles">★★★★★</span>
+          <p>Awesome teacher! His classes are engaging and dynamic. He always considers my personal goals and interests to make classes more personalized. Has very good energy and is very polite. I'm developing really fast.</p>
+          <div class="bkr-auteur"><div class="bkr-ini">M</div><div><strong>Marco</strong>Novembre 2025</div></div>
+        </div>
+        <div class="bkr-carte">
+          <span class="bkr-etoiles">★★★★★</span>
+          <p>J'ai déjà pris deux leçons avec Jonghyuk, et je peux le recommander les yeux fermés ! Il est attentif, patient et vraiment gentil. Il vous met à l'aise tout de suite et explique tout clairement et efficacement.</p>
+          <div class="bkr-auteur"><div class="bkr-ini">K</div><div><strong>Kady</strong>Novembre 2025</div></div>
+        </div>
+        <div class="bkr-carte">
+          <span class="bkr-etoiles">★★★★★</span>
+          <p>Avec Jonghyuk, je travaille autant la théorie pour parler coréen que la prononciation ou l'écriture. C'est super pour progresser aisément et rapidement.</p>
+          <div class="bkr-auteur"><div class="bkr-ini">S</div><div><strong>Shirin</strong>Janvier 2026</div></div>
+        </div>
+        <div class="bkr-carte">
+          <span class="bkr-etoiles">★★★★★</span>
+          <p>A great teacher! Very patient and explains everything so well!</p>
+          <div class="bkr-auteur"><div class="bkr-ini">I</div><div><strong>Isabel</strong>Janvier 2026</div></div>
+        </div>
+      </div>
+
+      <div class="bkc-centre">
         <a class="bkc-btn bkc-btn-vide" href="https://preply.com/fr/tuteur/7028997#reviews" target="_blank" rel="noopener">Lire plus d'avis</a>
       </div>
     </div>
