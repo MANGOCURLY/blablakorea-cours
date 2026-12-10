@@ -3,8 +3,26 @@
 {%- if page.key -%}{%- assign alt_page = site.pages | where: "lang", other | where: "key", page.key | first -%}{%- endif -%}
 {%- if alt_page -%}{%- assign alt_url = alt_page.url -%}{%- elsif other == "en" -%}{%- assign alt_url = "/en/" -%}{%- else -%}{%- assign alt_url = "/" -%}{%- endif -%}
 {%- if lang == "en" -%}{%- assign contact_url = "/en/contact/" -%}{%- else -%}{%- assign contact_url = "/contact/" -%}{%- endif -%}
-{%- capture navlinks -%}
-{%- for item in t.nav -%}<a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label | escape }}</a>{%- endfor -%}
+{%- assign book = nil -%}
+{%- capture navdesk -%}
+{%- for item in t.nav -%}
+{%- if item.url contains "reserver" -%}{%- assign book = item -%}{%- continue -%}{%- endif -%}
+{%- if item.url contains "blog" -%}{%- continue -%}{%- endif -%}
+{%- assign label = item.label | replace: "Test de coréen (GRATUIT)", "Test gratuit" | replace: "FAQ - cours", "FAQ" -%}
+<a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ label | escape }}</a>
+{%- endfor -%}
+<a href="{{ contact_url | relative_url }}"{% if page.url == contact_url %} aria-current="page"{% endif %}>{{ t.contact_label | escape }}</a>
+{%- endcapture -%}
+{%- capture navmob -%}
+{%- for item in t.nav -%}
+{%- if item.url contains "reserver" -%}{%- continue -%}{%- endif -%}
+{%- assign label = item.label | replace: "Test de coréen (GRATUIT)", "Test gratuit" | replace: "FAQ - cours", "FAQ" -%}
+<a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ label | escape }}</a>
+{%- endfor -%}
+<a href="{{ contact_url | relative_url }}"{% if page.url == contact_url %} aria-current="page"{% endif %}>{{ t.contact_label | escape }}</a>
+{%- endcapture -%}
+{%- capture cta -%}
+{%- if book -%}<a class="cta" href="{{ book.url | relative_url }}">{{ book.label | escape }}</a>{%- else -%}<a class="cta" href="{{ contact_url | relative_url }}">{{ t.contact_label | escape }}</a>{%- endif -%}
 {%- endcapture -%}
 {%- capture langlinks -%}
 <span class="bkh-lang">{%- if lang == "fr" -%}<a href="{{ page.url | relative_url }}" aria-current="true">FR</a><a href="{{ alt_url | relative_url }}" hreflang="en">EN</a>{%- else -%}<a href="{{ alt_url | relative_url }}" hreflang="fr">FR</a><a href="{{ page.url | relative_url }}" aria-current="true">EN</a>{%- endif -%}</span>
@@ -16,10 +34,9 @@
 .bkh a{text-decoration:none;}
 .bkh .brand{font-family:'Libre Baskerville',serif;font-size:1.45rem;color:#3D0022;white-space:nowrap;}
 .bkh-desk{display:flex;align-items:center;gap:22px;}
-.bkh .nav{display:flex;align-items:center;gap:20px;margin:0;padding:0;}
+.bkh .nav{display:flex;flex-wrap:nowrap;align-items:center;gap:22px;margin:0;padding:0;}
 .bkh .nav a{position:relative;color:#39343D;font-size:.9rem;font-weight:500;white-space:nowrap;padding:4px 0;transition:color .2s ease;}
-.bkh .nav a:hover{color:#A25379;}
-.bkh .nav a[aria-current="page"]{color:#A25379;}
+.bkh .nav a:hover,.bkh .nav a[aria-current="page"]{color:#A25379;}
 .bkh .nav a[aria-current="page"]::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;border-radius:2px;background:#A25379;}
 .bkh .cta{display:inline-block;padding:10px 22px;border-radius:999px;background:#A25379;color:#fff !important;font-size:.88rem;font-weight:500;white-space:nowrap;transition:background .2s ease;}
 .bkh .cta:hover{background:#3D0022;}
@@ -27,7 +44,7 @@
 .bkh-lang a{padding:4px 10px;border-radius:999px;font-size:.75rem;font-weight:600;color:#39343D;}
 .bkh-lang a[aria-current="true"]{background:#3D0022;color:#fff;}
 .bkh .menu-toggle{display:none;}
-@media (max-width:1180px){
+@media (max-width:1240px){
 .bkh-desk{display:none;}
 .bkh .menu-toggle{display:block;}
 .bkh .menu-toggle summary{list-style:none;cursor:pointer;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.3rem;color:#3D0022;background:#F7EAF0;}
@@ -48,16 +65,16 @@
 <header class="site-header bkh">
   <a class="brand" href="{% if lang == 'en' %}{{ '/en/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">Blabla Korea</a>
   <div class="bkh-desk">
-    <nav class="nav" aria-label="Menu">{{ navlinks }}</nav>
-    <a class="cta" href="{{ contact_url | relative_url }}">{{ t.contact_label | escape }}</a>
+    <nav class="nav" aria-label="Menu">{{ navdesk }}</nav>
+    {{ cta }}
     {{ langlinks }}
   </div>
   <details class="menu-toggle">
     <summary aria-label="Menu">☰</summary>
     <div class="bkh-panneau">
-      <nav class="nav" aria-label="Menu">{{ navlinks }}</nav>
+      <nav class="nav" aria-label="Menu">{{ navmob }}</nav>
       <div class="bkh-panneau-bas">
-        <a class="cta" href="{{ contact_url | relative_url }}">{{ t.contact_label | escape }}</a>
+        {{ cta }}
         {{ langlinks }}
       </div>
     </div>
