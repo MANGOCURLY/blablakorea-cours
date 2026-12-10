@@ -2,13 +2,64 @@
 {%- assign alt_page = nil -%}
 {%- if page.key -%}{%- assign alt_page = site.pages | where: "lang", other | where: "key", page.key | first -%}{%- endif -%}
 {%- if alt_page -%}{%- assign alt_url = alt_page.url -%}{%- elsif other == "en" -%}{%- assign alt_url = "/en/" -%}{%- else -%}{%- assign alt_url = "/" -%}{%- endif -%}
+{%- if lang == "en" -%}{%- assign contact_url = "/en/contact/" -%}{%- else -%}{%- assign contact_url = "/contact/" -%}{%- endif -%}
 {%- capture navlinks -%}
 {%- for item in t.nav -%}<a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label | escape }}</a>{%- endfor -%}
-{%- if lang == "en" -%}{%- assign contact_url = "/en/contact/" -%}{%- else -%}{%- assign contact_url = "/contact/" -%}{%- endif -%}<a class="cta" href="{{ contact_url | relative_url }}">{{ t.contact_label | escape }}</a>
-<span class="lang">{%- if lang == "fr" -%}<a href="{{ page.url | relative_url }}" aria-current="true">Français</a> · <a href="{{ alt_url | relative_url }}" hreflang="en">English</a>{%- else -%}<a href="{{ alt_url | relative_url }}" hreflang="fr">Français</a> · <a href="{{ page.url | relative_url }}" aria-current="true">English</a>{%- endif -%}</span>
 {%- endcapture -%}
-<header class="site-header">
+{%- capture langlinks -%}
+<span class="bkh-lang">{%- if lang == "fr" -%}<a href="{{ page.url | relative_url }}" aria-current="true">FR</a><a href="{{ alt_url | relative_url }}" hreflang="en">EN</a>{%- else -%}<a href="{{ alt_url | relative_url }}" hreflang="fr">FR</a><a href="{{ page.url | relative_url }}" aria-current="true">EN</a>{%- endif -%}</span>
+{%- endcapture -%}
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Poppins:wght@400;500;600&display=swap');
+.site-header.bkh{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;gap:24px;max-width:none;margin:0;padding:16px max(24px,calc((100% - 1240px)/2));background:rgba(255,255,255,0.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid #E8D3DE;font-family:'Poppins',sans-serif;}
+.bkh *{box-sizing:border-box;}
+.bkh a{text-decoration:none;}
+.bkh .brand{font-family:'Libre Baskerville',serif;font-size:1.45rem;color:#3D0022;white-space:nowrap;}
+.bkh-desk{display:flex;align-items:center;gap:22px;}
+.bkh .nav{display:flex;align-items:center;gap:20px;margin:0;padding:0;}
+.bkh .nav a{position:relative;color:#39343D;font-size:.9rem;font-weight:500;white-space:nowrap;padding:4px 0;transition:color .2s ease;}
+.bkh .nav a:hover{color:#A25379;}
+.bkh .nav a[aria-current="page"]{color:#A25379;}
+.bkh .nav a[aria-current="page"]::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;border-radius:2px;background:#A25379;}
+.bkh .cta{display:inline-block;padding:10px 22px;border-radius:999px;background:#A25379;color:#fff !important;font-size:.88rem;font-weight:500;white-space:nowrap;transition:background .2s ease;}
+.bkh .cta:hover{background:#3D0022;}
+.bkh-lang{display:inline-flex;border:1px solid #E8D3DE;border-radius:999px;padding:3px;}
+.bkh-lang a{padding:4px 10px;border-radius:999px;font-size:.75rem;font-weight:600;color:#39343D;}
+.bkh-lang a[aria-current="true"]{background:#3D0022;color:#fff;}
+.bkh .menu-toggle{display:none;}
+@media (max-width:1180px){
+.bkh-desk{display:none;}
+.bkh .menu-toggle{display:block;}
+.bkh .menu-toggle summary{list-style:none;cursor:pointer;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.3rem;color:#3D0022;background:#F7EAF0;}
+.bkh .menu-toggle summary::-webkit-details-marker{display:none;}
+.bkh .menu-toggle[open] summary{background:#3D0022;color:#fff;}
+.bkh-panneau{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid #E8D3DE;box-shadow:0 18px 30px rgba(61,0,34,0.10);padding:12px 24px 24px;}
+.bkh-panneau .nav{flex-direction:column;align-items:stretch;gap:0;}
+.bkh-panneau .nav a{padding:14px 0;font-size:1rem;border-bottom:1px solid #F7EAF0;}
+.bkh-panneau .nav a[aria-current="page"]::after{display:none;}
+.bkh-panneau-bas{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:20px;}
+.bkh-panneau .cta{flex:1;text-align:center;padding:13px 22px;font-size:.95rem;}
+}
+@media (max-width:860px){
+.site-header.bkh{padding:12px 20px;}
+.bkh .brand{font-size:1.25rem;}
+}
+</style>
+<header class="site-header bkh">
   <a class="brand" href="{% if lang == 'en' %}{{ '/en/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">Blabla Korea</a>
-  <nav class="nav" aria-label="Menu">{{ navlinks }}</nav>
-  <details class="menu-toggle"><summary aria-label="Menu">☰</summary><nav class="nav" aria-label="Menu">{{ navlinks }}</nav></details>
+  <div class="bkh-desk">
+    <nav class="nav" aria-label="Menu">{{ navlinks }}</nav>
+    <a class="cta" href="{{ contact_url | relative_url }}">{{ t.contact_label | escape }}</a>
+    {{ langlinks }}
+  </div>
+  <details class="menu-toggle">
+    <summary aria-label="Menu">☰</summary>
+    <div class="bkh-panneau">
+      <nav class="nav" aria-label="Menu">{{ navlinks }}</nav>
+      <div class="bkh-panneau-bas">
+        <a class="cta" href="{{ contact_url | relative_url }}">{{ t.contact_label | escape }}</a>
+        {{ langlinks }}
+      </div>
+    </div>
+  </details>
 </header>
