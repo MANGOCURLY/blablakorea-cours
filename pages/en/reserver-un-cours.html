@@ -2,99 +2,91 @@
 layout: default
 lang: en
 key: reserver-un-cours
-title: "Book a Class | Book your Korean class now"
-description: "Easily book your Korean class with Blabla Korea, a leader in language training. Book today to make rapid progress."
+title: "Book a Korean class | Blabla Korea"
+description: "Choose your time slot and book your online Korean class with Jonghyuk in just a few clicks."
 permalink: /en/reserver-un-cours/
 ---
 <style>
-.fe-6a85f31f6389c978b260dc65 {
-  --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px);
-  --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 );
-  display: grid;
-  position: relative;
-  grid-area: 1/1/-1/-1;
-  grid-template-rows: repeat(46,minmax(24px, auto));
-  grid-template-columns:
-    minmax(var(--grid-gutter), 1fr)
-    repeat(8, minmax(0, var(--cell-max-width)))
-    minmax(var(--grid-gutter), 1fr);
-  row-gap: 11.0px;
-  column-gap: 11.0px;
-  overflow-x: hidden;
-  overflow-x: clip;
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap');
+.bkc{--rose:#A25379;--bordeaux:#3D0022;--gris:#39343D;--pale:#F7EAF0;--trait:#E8D3DE;font-family:'Poppins',sans-serif;color:var(--gris);font-size:16px;line-height:1.7;}
+.bkc *{box-sizing:border-box;}
+:where(.bkc) :where(h1,h2,h3){margin:0;}
+:where(.bkc) :where(p){margin:0;}
+.bkc a{color:inherit;}
+.bkc-wrap{max-width:1000px;margin:0 auto;padding:0 24px;}
+.bkc-haut{padding:72px 0 48px;text-align:center;}
+.bkc-kicker{display:inline-block;font-size:13px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--rose);margin-bottom:14px;}
+.bkc-haut h1{font-family:'Libre Baskerville',serif;font-weight:400;font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.15;color:var(--bordeaux);}
+.bkc-intro{max-width:600px;margin:18px auto 0 !important;font-size:1.05rem;}
+.bkc-etapes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px;text-align:left;}
+.bkc-etape{display:flex;gap:14px;align-items:flex-start;}
+.bkc-etape span{flex:0 0 38px;height:38px;border-radius:50%;background:var(--pale);color:var(--rose);display:flex;align-items:center;justify-content:center;font-family:'Libre Baskerville',serif;}
+.bkc-etape strong{display:block;color:var(--bordeaux);font-weight:600;font-size:.95rem;}
+.bkc-etape p{font-size:.9rem;}
+.bkc-pale{background:var(--pale);}
+.bkc-resa-zone{padding:56px 0 72px;}
+.bkc-resa-cadre{background:#fff;border-radius:24px;padding:12px;box-shadow:0 8px 28px rgba(61,0,34,0.08);}
+.bkc-resa-cadre iframe{display:block;width:100%;height:1200px;border:0;border-radius:16px;}
+.bkc-infos{padding:72px 0 88px;}
+.bkc-infos h2{font-family:'Libre Baskerville',serif;font-weight:400;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--bordeaux);text-align:center;margin-bottom:36px;}
+.bkc-infos-grille{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.bkc-info{background:var(--pale);border-radius:20px;padding:26px;}
+.bkc-info strong{display:block;font-family:'Libre Baskerville',serif;font-weight:400;font-size:1.1rem;color:var(--bordeaux);margin-bottom:8px;}
+.bkc-info p{font-size:.92rem;}
+.bkc-info a{color:var(--rose);text-decoration:underline;text-underline-offset:3px;}
+@media (max-width:860px){
+.bkc-haut{padding:48px 0 36px;}
+.bkc-etapes,.bkc-infos-grille{grid-template-columns:1fr;gap:16px;}
+.bkc-etapes{margin-top:32px;}
+.bkc-resa-zone{padding:32px 0 48px;}
+.bkc-wrap.bkc-large{padding:0 10px;}
+.bkc-resa-cadre{padding:6px;border-radius:18px;}
+.bkc-resa-cadre iframe{height:1600px;}
+.bkc-infos{padding:56px 0 64px;}
 }
-@media (min-width: 768px) {
-  .background-width--inset .fe-6a85f31f6389c978b260dc65 {
-    --inset-padding: calc(var(--sqs-site-gutter) * 2);
-  }
-  .fe-6a85f31f6389c978b260dc65 {
-    --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px);
-    --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (24 - 1)) ) / 24 );
-    --inset-padding: 0vw;
-    --row-height-scaling-factor: 0.0215;
-    --container-width: min(var(--sqs-site-max-width, 1500px), calc(100vw - var(--sqs-site-gutter, 4vw) * 2 - var(--inset-padding) ));
-    grid-template-rows: repeat(34,minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto));
-    grid-template-columns:
-      minmax(var(--grid-gutter), 1fr)
-      repeat(24, minmax(0, var(--cell-max-width)))
-      minmax(var(--grid-gutter), 1fr);
-  }
-}
-  .fe-block-yui_3_17_2_1_1787163390204_1332 {
-    grid-area: 1/2/46/10;
-    z-index: 1;
-    @media (max-width: 767px) {
-    }
-  }
-  .fe-block-yui_3_17_2_1_1787163390204_1332 .sqs-block {
-    justify-content: flex-start;
-  }
-  .fe-block-yui_3_17_2_1_1787163390204_1332 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-  @media (min-width: 768px) {
-    .fe-block-yui_3_17_2_1_1787163390204_1332 {
-      grid-area: 2/2/27/26;
-      z-index: 1;
-    }
-    .fe-block-yui_3_17_2_1_1787163390204_1332 .sqs-block {
-      justify-content: flex-start;
-    }
-    .fe-block-yui_3_17_2_1_1787163390204_1332 .sqs-block-alignment-wrapper {
-      align-items: flex-start;
-    }
-  }
-  .bbk-embed {
-    width: 100%;
-    height: 1200px;
-    border: 0;
-    border-radius: 12px;
-  }
-  @media (max-width: 640px) {
-    .bbk-embed { height: 1600px; }
-  }
-      @media screen and (max-width: 767px) {
-          .fe-block-yui_3_17_2_1_1787163390204_1332 {
-            --scale-x: 100%;
-            --block-transform: none;
-          }
-        }
-</style>
-<section class="sec theme-white h-small"><div class="sec-content"><div class="fluid-engine fe-6a85f31f6389c978b260dc65">
-<div class="fe-block fe-block-yui_3_17_2_1_1787163390204_1332"><div class="sqs-block" id="block-yui_3_17_2_1_1787163390204_1332"><div class="blk-code"><style>
-  .bbk-embed {
-    width: 100%;
-    height: 1200px;
-    border: 0;
-    border-radius: 12px;
-  }
-  @media (max-width: 640px) {
-    .bbk-embed { height: 1600px; }
-  }
 </style>
 
-<iframe class="bbk-embed"
-        src="https://reserver.blablakorea.fr"
-        title="Blabla Korea | Réservation"
-        loading="lazy"></iframe></div></div></div>
-</div></div></section>
+<div class="bkc">
+
+  <section class="bkc-haut">
+    <div class="bkc-wrap">
+      <span class="bkc-kicker">Booking</span>
+      <h1>Book your class</h1>
+      <p class="bkc-intro">Choose your time slot and book your online Korean class in just a few clicks.</p>
+      <div class="bkc-etapes">
+        <div class="bkc-etape"><span>1</span><div><strong>Choose your class</strong><p>Depending on your plan.</p></div></div>
+        <div class="bkc-etape"><span>2</span><div><strong>Pick a time slot</strong><p>From the available times shown.</p></div></div>
+        <div class="bkc-etape"><span>3</span><div><strong>Get your confirmation</strong><p>By email, with your class details.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bkc-pale bkc-resa-zone">
+    <div class="bkc-wrap bkc-large">
+      <div class="bkc-resa-cadre">
+        <iframe src="https://reserver.blablakorea.fr" title="Blabla Korea | Booking" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="bkc-infos">
+    <div class="bkc-wrap">
+      <h2>Good to know</h2>
+      <div class="bkc-infos-grille">
+        <div class="bkc-info">
+          <strong>Can't make it?</strong>
+          <p>You can reschedule your class up to 24h before. <a href="{{ '/en/politique-de-remboursement/' | relative_url }}">Cancellation policy</a></p>
+        </div>
+        <div class="bkc-info">
+          <strong>Packs valid for 6 months</strong>
+          <p>Your sessions can be used for 6 months from the date of purchase.</p>
+        </div>
+        <div class="bkc-info">
+          <strong>Any questions?</strong>
+          <p>Not sure about your level? <a href="{{ '/en/test-coreen/' | relative_url }}">Take the test</a> or <a href="{{ '/en/contact/' | relative_url }}">contact us</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
