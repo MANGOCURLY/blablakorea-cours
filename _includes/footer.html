@@ -4,19 +4,16 @@
 .bkf a{color:inherit;text-decoration:none;transition:color .2s ease;}
 .bkf a:hover{color:#fff;}
 .bkf-wrap{max-width:1140px;margin:0 auto;padding:0 24px;}
-.bkf-haut{display:flex;flex-wrap:wrap;justify-content:space-between;gap:40px;padding-bottom:40px;border-bottom:1px solid rgba(247,234,240,0.18);}
+.bkf-haut{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:40px;padding-bottom:40px;border-bottom:1px solid rgba(247,234,240,0.18);}
 .bkf-marque .brand{font-family:'Libre Baskerville',serif;font-size:1.6rem;color:#fff;}
 .bkf-marque p{margin:8px 0 0;font-size:.92rem;}
-.bkf-contact{display:flex;flex-direction:column;gap:6px;font-size:.92rem;}
-.bkf-contact a{text-decoration:underline;text-underline-offset:3px;}
-.bkf-social{display:inline-flex;align-items:center;gap:8px;margin-top:6px;padding:8px 18px;border:1px solid rgba(247,234,240,0.4);border-radius:999px;text-decoration:none !important;width:fit-content;}
-.bkf-social:hover{background:#fff;color:#3D0022 !important;border-color:#fff;}
+.bkf-contact a{font-size:.92rem;text-decoration:underline;text-underline-offset:3px;}
 .bkf-bas{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding-top:24px;font-size:.82rem;}
 .bkf-bas nav{display:flex;flex-wrap:wrap;gap:8px 24px;}
 .bkf-bas p{margin:0;opacity:.75;}
 @media (max-width:860px){
 .site-footer.bkf{padding:48px 0 24px;}
-.bkf-haut{flex-direction:column;gap:28px;}
+.bkf-haut{flex-direction:column;align-items:flex-start;gap:20px;}
 .bkf-bas{flex-direction:column;}
 }
 </style>
@@ -30,7 +27,6 @@
       </div>
       <div class="bkf-contact">
         <a href="mailto:cours@blablakorea.com">cours@blablakorea.com</a>
-        <a class="bkf-social" href="{{ site.data.site.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>
       </div>
     </div>
     <div class="bkf-bas">
