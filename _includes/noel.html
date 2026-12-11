@@ -1,0 +1,12 @@
+{%- capture noeud -%}url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 96'%3E%3Cpath d='M56 44 L38 90 L48 84 L54 94 L64 46Z' fill='%239A1A35'/%3E%3Cpath d='M64 44 L82 90 L72 84 L66 94 L56 46Z' fill='%23B3243F'/%3E%3Cpath d='M60 40 C42 8 6 6 8 30 C10 52 42 48 60 42Z' fill='%23B3243F'/%3E%3Cpath d='M60 40 C78 8 114 6 112 30 C110 52 78 48 60 42Z' fill='%23B3243F'/%3E%3Cpath d='M58 41 C44 22 22 20 22 31 C23 42 44 42 58 42Z' fill='%238A1530'/%3E%3Cpath d='M62 41 C76 22 98 20 98 31 C97 42 76 42 62 42Z' fill='%238A1530'/%3E%3Crect x='51' y='32' width='18' height='17' rx='6' fill='%237A0F28'/%3E%3C/svg%3E"){%- endcapture -%}
+<style>
+.bk-noel-bande{display:flex;align-items:center;justify-content:center;gap:10px;background:#3D0022;color:#F7EAF0;font-family:'Poppins',sans-serif;font-size:.82rem;letter-spacing:.04em;padding:8px 16px;text-align:center;}
+.bk-noel-bande i{display:inline-block;width:20px;height:16px;background:{{ noeud }} no-repeat center/contain;filter:brightness(1.35);}
+.site-header .brand::after{content:"";display:inline-block;width:26px;height:21px;margin-left:6px;vertical-align:6px;background:{{ noeud }} no-repeat center/contain;}
+{%- if page.url == "/" or page.url == "/en/" %}
+.bkc-photo::before{content:"";position:absolute;top:0;bottom:0;right:16%;width:16px;z-index:1;background:linear-gradient(90deg,#8A1530,#B3243F 35%,#CF5A70 52%,#B3243F 68%,#8A1530);box-shadow:0 0 6px rgba(61,0,34,0.25);pointer-events:none;}
+.bkc-photo::after{content:"";position:absolute;top:-38px;right:calc(16% - 37px);width:90px;height:72px;z-index:2;background:{{ noeud }} no-repeat center/contain;filter:drop-shadow(0 4px 6px rgba(61,0,34,0.25));pointer-events:none;}
+@media (max-width:860px){.bkc-photo::before{width:12px;}.bkc-photo::after{width:70px;height:56px;top:-28px;right:calc(16% - 29px);}}
+{%- endif %}
+</style>
+<div class="bk-noel-bande"><i></i>{% if lang == "en" %}Happy holidays · 메리 크리스마스{% else %}Joyeuses fêtes · 메리 크리스마스{% endif %}<i></i></div>
