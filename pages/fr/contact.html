@@ -3,160 +3,57 @@ layout: default
 lang: fr
 key: contact
 title: "Contact | Blabla Korea, parlons de votre projet"
-description: "Cours de coréen, intermédiaire B2B, voyage sur mesure : contactez un duo franco-coréen pour échanger sur votre projet et trouver l'accompagnement adapté."
+description: "Une question sur nos cours de coréen ? Contactez-nous pour un premier échange offert et sans engagement."
 permalink: /contact/
 ---
 <style>
-.fe-6a4e0682f85b362b8a672eca {
-  --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 6.0px);
-  --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (6.0px * (8 - 1)) ) / 8 );
-  display: grid;
-  position: relative;
-  grid-area: 1/1/-1/-1;
-  grid-template-rows: repeat(23,minmax(24px, auto));
-  grid-template-columns:
-    minmax(var(--grid-gutter), 1fr)
-    repeat(8, minmax(0, var(--cell-max-width)))
-    minmax(var(--grid-gutter), 1fr);
-  row-gap: 11.0px;
-  column-gap: 6.0px;
-  overflow-x: hidden;
-  overflow-x: clip;
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap');
+.bkc{--rose:#A25379;--bordeaux:#3D0022;--gris:#39343D;--pale:#F7EAF0;--trait:#E8D3DE;font-family:'Poppins',sans-serif;color:var(--gris);font-size:16px;line-height:1.7;}
+.bkc *{box-sizing:border-box;}
+:where(.bkc) :where(h1,h2,h3){margin:0;}
+:where(.bkc) :where(p){margin:0;}
+.bkc-wrap{max-width:1140px;margin:0 auto;padding:0 24px;}
+.bkc-contact{background:var(--pale);padding:88px 0 0;}
+.bkc-contact-grille{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:start;padding-bottom:88px;}
+.bkc-kicker{display:inline-block;font-size:13px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--rose);margin-bottom:14px;}
+.bkc-contact h1{font-family:'Libre Baskerville',serif;font-weight:400;font-size:clamp(2rem,4vw,3rem);line-height:1.15;color:var(--bordeaux);}
+.bkc-accroche{margin-top:20px !important;font-family:'Libre Baskerville',serif;font-size:clamp(1.1rem,1.7vw,1.3rem);line-height:1.6;color:var(--bordeaux);}
+.bkc-accroche strong{color:var(--rose);font-weight:400;font-style:italic;}
+.bkc-infos{margin-top:36px;display:flex;flex-direction:column;gap:14px;}
+.bkc-info{display:flex;gap:14px;align-items:center;background:#fff;border-radius:18px;padding:16px 20px;}
+.bkc-info span{flex:0 0 38px;height:38px;border-radius:50%;background:var(--pale);color:var(--rose);display:flex;align-items:center;justify-content:center;font-size:1rem;}
+.bkc-info p{font-size:.92rem;}
+.bkc-info a{color:var(--rose);text-decoration:underline;text-underline-offset:3px;}
+.bkc-form{background:#fff;border-radius:24px;padding:36px;box-shadow:0 8px 28px rgba(61,0,34,0.08);}
+.bkc-vague{display:block;width:100%;height:60px;}
+@media (max-width:860px){
+.bkc-contact{padding-top:48px;}
+.bkc-contact-grille{grid-template-columns:1fr;gap:36px;padding-bottom:56px;}
+.bkc-form{padding:24px 20px;border-radius:20px;}
+.bkc-vague{height:36px;}
 }
-@media (min-width: 768px) {
-  .background-width--inset .fe-6a4e0682f85b362b8a672eca {
-    --inset-padding: calc(var(--sqs-site-gutter) * 2);
-  }
-  .fe-6a4e0682f85b362b8a672eca {
-    --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 6.0px);
-    --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (6.0px * (24 - 1)) ) / 24 );
-    --inset-padding: 0vw;
-    --row-height-scaling-factor: 0.0215;
-    --container-width: min(var(--sqs-site-max-width, 1500px), calc(100vw - var(--sqs-site-gutter, 4vw) * 2 - var(--inset-padding) ));
-    grid-template-rows: repeat(19,minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto));
-    grid-template-columns:
-      minmax(var(--grid-gutter), 1fr)
-      repeat(24, minmax(0, var(--cell-max-width)))
-      minmax(var(--grid-gutter), 1fr);
-  }
-}
-  .fe-block-0bf82381517934646898 {
-    grid-area: 3/2/6/10;
-    z-index: 3;
-    @media (max-width: 767px) {
-    }
-  }
-  .fe-block-0bf82381517934646898 .sqs-block {
-    justify-content: flex-start;
-  }
-  .fe-block-0bf82381517934646898 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-  @media (min-width: 768px) {
-    .fe-block-0bf82381517934646898 {
-      grid-area: 5/3/11/12;
-      z-index: 3;
-    }
-    .fe-block-0bf82381517934646898 .sqs-block {
-      justify-content: flex-start;
-    }
-    .fe-block-0bf82381517934646898 .sqs-block-alignment-wrapper {
-      align-items: flex-start;
-    }
-  }
-  .fe-block-aea1f5c98835d480f898 {
-    grid-area: 7/2/23/10;
-    z-index: 4;
-    @media (max-width: 767px) {
-    }
-  }
-  .fe-block-aea1f5c98835d480f898 .sqs-block {
-    justify-content: flex-start;
-  }
-  .fe-block-aea1f5c98835d480f898 .sqs-block-alignment-wrapper {
-    align-items: flex-start;
-  }
-  @media (min-width: 768px) {
-    .fe-block-aea1f5c98835d480f898 {
-      grid-area: 2/14/19/26;
-      z-index: 4;
-    }
-    .fe-block-aea1f5c98835d480f898 .sqs-block {
-      justify-content: flex-start;
-    }
-    .fe-block-aea1f5c98835d480f898 .sqs-block-alignment-wrapper {
-      align-items: flex-start;
-    }
-  }
-#block-0bf82381517934646898 {
-    --stroke-style: none;--stroke-thickness: 6px;
-  }
-  #block-0bf82381517934646898 .sqs-html-content {
-    --tweak-text-block-padding: 6% 6% 6% 6%;
-  --tweak-text-block-padding: initial;
-}
-  .fe-block-0bf82381517934646898 {
-      mix-blend-mode: var(--tweak-text-block-blend
-  );
-      border-radius: var(--tweak-text-block-radius);
-  }
-.fe-block-0bf82381517934646898 {
-      --tweak-text-block-radius: 0px 0px 0px 0px;
-    }
-  .fe-block-0bf82381517934646898 {
-      --tweak-text-block-blend
-  : normal;
-    }
-  .fe-block-0bf82381517934646898 {
-    --blur-value: blur(15px);}
-    @media screen and (max-width: 767px) {
-#block-0bf82381517934646898 {
-            }
-        }
-    @media screen and (max-width: 767px) {
-          #block-0bf82381517934646898 .sqs-html-content {
-            }
-        }
-  @media screen and (max-width: 767px) {
-        }
-#block-aea1f5c98835d480f898 {
-    --stroke-style: none;--stroke-thickness: 2px;
-  }
-  #block-aea1f5c98835d480f898 .form-wrapper {
-    --form-block-padding: 6% 6% 6% 6%;
-  --form-block-padding: initial;
-}
-  .fe-block-aea1f5c98835d480f898 {
-      mix-blend-mode: var(--form-block-blend-mode
-    );
-      border-radius: var(--form-block-border-radius);
-  }
-.fe-block-aea1f5c98835d480f898 {
-      --form-block-border-radius: 20px 20px 20px 20px;
-    }
-  .fe-block-aea1f5c98835d480f898 {
-    }
-    @media screen and (max-width: 767px) {
-#block-aea1f5c98835d480f898 {
-            }
-        }
-    @media screen and (max-width: 767px) {
-          #block-aea1f5c98835d480f898 .form-wrapper {
-            }
-        }
-  @media screen and (max-width: 767px) {
-        }
-      #block-aea1f5c98835d480f898 .form-wrapper {
-        display: grid;
-      }
-      #block-aea1f5c98835d480f898 .lightbox-handle-wrapper {
-        display: none;
-      }
-      #block-aea1f5c98835d480f898 .lightbox-handle-wrapper-system_desktop {
-        display: block;
-      }
 </style>
-<section class="sec theme-bright h-custom divider to-black"><div class="sec-content" style="padding-top:calc(0vmax / 10);padding-bottom:calc(0vmax / 10)"><div class="fluid-engine fe-6a4e0682f85b362b8a672eca">
-<div class="fe-block fe-block-0bf82381517934646898"><div class="sqs-block" id="block-0bf82381517934646898"><div class="blk-text sqs-html-content"><h3>Échangeons ensemble sur votre projet</h3><p class="sqsrte-large">Un premier échange, <span class="sqsrte-text-color--darkAccent"><strong>offert </strong></span>et <span class="sqsrte-text-color--darkAccent"><strong>sans engagement</strong></span>, pour comprendre votre projet et voir ensemble comment nous pouvons vous aider. </p></div></div></div>
-<div class="fe-block fe-block-aea1f5c98835d480f898"><div class="sqs-block" id="block-aea1f5c98835d480f898"><div class="blk-form">{% include contact-form.html lang="fr" %}</div></div></div>
-</div></div><svg class="wave" viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,30 C110,30 180,8 300,8 C430,8 520,22 640,34 C760,46 830,52 900,46 C950,42 980,36 1000,32 L1000,61 L0,61 Z" fill="#3d0022"/><path d="M0,30 C110,30 180,8 300,8 C430,8 520,22 640,34 C760,46 830,52 900,46 C950,42 980,36 1000,32" fill="none" stroke="#a25379" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg></section>
+
+<div class="bkc">
+  <section class="bkc-contact">
+    <div class="bkc-wrap bkc-contact-grille">
+
+      <div>
+        <span class="bkc-kicker">Contact</span>
+        <h1>Échangeons ensemble sur votre projet</h1>
+        <p class="bkc-accroche">Un premier échange, <strong>offert</strong> et <strong>sans engagement</strong>, pour comprendre votre projet et voir ensemble comment nous pouvons vous aider.</p>
+        <div class="bkc-infos">
+          <div class="bkc-info"><span>✉</span><p><a href="mailto:cours@blablakorea.com">cours@blablakorea.com</a></p></div>
+          <div class="bkc-info"><span>?</span><p>Une question fréquente ? Consultez la <a href="{{ '/faq-cours/' | relative_url }}">FAQ</a>.</p></div>
+          <div class="bkc-info"><span>↗</span><p>Pas sûr de votre niveau ? <a href="{{ '/test-coreen/' | relative_url }}">Faites le test gratuit</a>.</p></div>
+        </div>
+      </div>
+
+      <div class="bkc-form">
+        {% include contact-form.html lang="fr" %}
+      </div>
+
+    </div>
+    <svg class="bkc-vague" viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,30 C110,30 180,8 300,8 C430,8 520,22 640,34 C760,46 830,52 900,46 C950,42 980,36 1000,32 L1000,61 L0,61 Z" fill="#3d0022"/><path d="M0,30 C110,30 180,8 300,8 C430,8 520,22 640,34 C760,46 830,52 900,46 C950,42 980,36 1000,32" fill="none" stroke="#a25379" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg>
+  </section>
+</div>
