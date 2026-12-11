@@ -1,12 +1,39 @@
 {%- capture noeud -%}url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 96'%3E%3Cpath d='M56 44 L38 90 L48 84 L54 94 L64 46Z' fill='%239A1A35'/%3E%3Cpath d='M64 44 L82 90 L72 84 L66 94 L56 46Z' fill='%23B3243F'/%3E%3Cpath d='M60 40 C42 8 6 6 8 30 C10 52 42 48 60 42Z' fill='%23B3243F'/%3E%3Cpath d='M60 40 C78 8 114 6 112 30 C110 52 78 48 60 42Z' fill='%23B3243F'/%3E%3Cpath d='M58 41 C44 22 22 20 22 31 C23 42 44 42 58 42Z' fill='%238A1530'/%3E%3Cpath d='M62 41 C76 22 98 20 98 31 C97 42 76 42 62 42Z' fill='%238A1530'/%3E%3Crect x='51' y='32' width='18' height='17' rx='6' fill='%237A0F28'/%3E%3C/svg%3E"){%- endcapture -%}
+{%- capture sapin -%}url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 180'%3E%3Crect x='62' y='150' width='16' height='22' rx='3' fill='%236B4A3A'/%3E%3Cpath d='M70 22 C60 40 44 58 30 70 C44 72 52 70 58 68 C48 84 32 100 16 110 C34 114 48 110 56 106 C46 124 28 138 8 150 C40 158 100 158 132 150 C112 138 94 124 84 106 C92 110 106 114 124 110 C108 100 92 84 82 68 C88 70 96 72 110 70 C96 58 80 40 70 22Z' fill='%232F5A4B'/%3E%3Cpath d='M70 22 C66 40 58 56 50 66 L70 64Z M70 64 C62 84 50 98 38 108 L70 104Z M70 104 C60 124 46 138 30 148 L70 148Z' fill='%233B6E5C'/%3E%3Cpath d='M38 82 Q70 96 100 80' stroke='%23F2D6E2' stroke-width='2.2' fill='none' stroke-linecap='round'/%3E%3Cpath d='M26 126 Q70 142 114 124' stroke='%23F2D6E2' stroke-width='2.2' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='52' cy='92' r='5' fill='%23A25379'/%3E%3Ccircle cx='88' cy='88' r='4.5' fill='%23D9A441'/%3E%3Ccircle cx='70' cy='56' r='4' fill='%23A25379'/%3E%3Ccircle cx='42' cy='136' r='5' fill='%23D9A441'/%3E%3Ccircle cx='76' cy='138' r='5.5' fill='%23A25379'/%3E%3Ccircle cx='104' cy='132' r='4.5' fill='%23F7EAF0'/%3E%3Ccircle cx='64' cy='114' r='4' fill='%23F7EAF0'/%3E%3Cpath d='M70 6 L74.5 16 L85 17 L77 24 L79.5 34 L70 28.5 L60.5 34 L63 24 L55 17 L65.5 16Z' fill='%23D9A441'/%3E%3C/svg%3E"){%- endcapture -%}
 <style>
 .bk-noel-bande{display:flex;align-items:center;justify-content:center;gap:10px;background:#3D0022;color:#F7EAF0;font-family:'Poppins',sans-serif;font-size:.82rem;letter-spacing:.04em;padding:8px 16px;text-align:center;}
 .bk-noel-bande i{display:inline-block;width:20px;height:16px;background:{{ noeud }} no-repeat center/contain;filter:brightness(1.35);}
 .site-header .brand::after{content:"";display:inline-block;width:26px;height:21px;margin-left:6px;vertical-align:6px;background:{{ noeud }} no-repeat center/contain;}
 {%- if page.url == "/" or page.url == "/en/" %}
-.bkc-photo::before{content:"";position:absolute;top:0;bottom:0;right:16%;width:16px;z-index:1;background:linear-gradient(90deg,#8A1530,#B3243F 35%,#CF5A70 52%,#B3243F 68%,#8A1530);box-shadow:0 0 6px rgba(61,0,34,0.25);pointer-events:none;}
-.bkc-photo::after{content:"";position:absolute;top:-38px;right:calc(16% - 37px);width:90px;height:72px;z-index:2;background:{{ noeud }} no-repeat center/contain;filter:drop-shadow(0 4px 6px rgba(61,0,34,0.25));pointer-events:none;}
-@media (max-width:860px){.bkc-photo::before{width:12px;}.bkc-photo::after{width:70px;height:56px;top:-28px;right:calc(16% - 29px);}}
+.bkc-hero{position:relative;}
+.bkc-hero::before{content:"";position:absolute;left:max(16px,calc(50% - 726px));bottom:88px;width:150px;height:193px;background:{{ sapin }} no-repeat center bottom/contain;transform-origin:center bottom;animation:bkNoelSapin 1.1s cubic-bezier(.2,.8,.3,1.2) .4s both;pointer-events:none;}
+@keyframes bkNoelSapin{from{opacity:0;transform:translateY(30px) scale(.6);}to{opacity:1;transform:none;}}
+@media (max-width:1500px){.bkc-hero::before{display:none;}}
+.bk-neige{position:fixed;inset:0;z-index:9999;pointer-events:none;transition:opacity 1.5s ease;}
 {%- endif %}
 </style>
 <div class="bk-noel-bande"><i></i>{% if lang == "en" %}Happy holidays · 메리 크리스마스{% else %}Joyeuses fêtes · 메리 크리스마스{% endif %}<i></i></div>
+{%- if page.url == "/" or page.url == "/en/" %}
+<script>
+(function(){
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var c = document.createElement('canvas'); c.className = 'bk-neige'; document.body.appendChild(c);
+  var x = c.getContext('2d'), w, h, flocons = [], couleurs = ['#E8C9D7','#D9AFC3','#F2DDE7','#CFA3B8'];
+  function taille(){ w = c.width = window.innerWidth; h = c.height = window.innerHeight; }
+  taille(); window.addEventListener('resize', taille);
+  for (var i = 0; i < 120; i++) flocons.push({x: Math.random()*w, y: Math.random()*h*1.3 - h, r: 1.5+Math.random()*3, v: .6+Math.random()*1.4, d: Math.random()*6, col: couleurs[i%4]});
+  var debut = Date.now(), fin = false;
+  function anim(){
+    x.clearRect(0,0,w,h);
+    flocons.forEach(function(f){
+      f.y += f.v; f.d += .02; f.x += Math.sin(f.d)*.6;
+      if (f.y > h + 5 && !fin) { f.y = -5; f.x = Math.random()*w; }
+      x.beginPath(); x.arc(f.x, f.y, f.r, 0, Math.PI*2); x.fillStyle = f.col; x.fill();
+    });
+    if (!fin && Date.now() - debut > 5000) { fin = true; c.style.opacity = 0; setTimeout(function(){ c.remove(); }, 1600); }
+    if (c.isConnected) requestAnimationFrame(anim);
+  }
+  anim();
+})();
+</script>
+{%- endif %}
