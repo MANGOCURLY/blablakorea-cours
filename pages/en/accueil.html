@@ -55,6 +55,12 @@ permalink: /en/
 .bkc-test{margin-top:28px;background:var(--bordeaux);border-radius:24px;padding:28px 36px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;color:#F7EAF0;}
 .bkc-test p{font-family:'Libre Baskerville',serif;font-size:1.2rem;color:#fff;}
 .bkc-test .bkc-btn-plein:hover{background:#fff;color:var(--bordeaux) !important;border-color:#fff;}
+.bkc-test.bkc-cadeau{text-align:left;}
+.bkc-cadeau-tag{display:inline-block;background:#D9A441;color:#3D0022;font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:4px 12px;border-radius:999px;margin-bottom:10px;}
+.bkc-test.bkc-cadeau p{font-size:1.3rem;}
+.bkc-cadeau-sous{display:block;margin-top:6px;font-size:.92rem;color:#E8D3DE;}
+.bkc-btn-clair{background:transparent;color:#fff !important;border:1.5px solid rgba(255,255,255,.6);}
+.bkc-btn-clair:hover{background:#fff;color:#3D0022 !important;border-color:#fff;}
 
 /* Reviews */
 .bkr-une{display:grid;grid-template-columns:240px 1fr;gap:40px;align-items:end;margin-bottom:32px;}
@@ -82,6 +88,8 @@ permalink: /en/
   .bkc-btns .bkc-btn{flex:1 1 100%;}
   .bkc-test{padding:24px;text-align:center;justify-content:center;}
   .bkc-test .bkc-btn{width:100%;}
+  .bkc-test.bkc-cadeau{text-align:left;justify-content:flex-start;}
+  .bkc-cadeau .bkc-btns{width:100%;}
   .bkr-une{grid-template-columns:1fr;gap:0;}
   .bkr-une img{max-width:180px;margin:0 auto;}
   .bkr-vedette{padding:28px 24px;margin-bottom:24px;}
@@ -131,14 +139,21 @@ permalink: /en/
           <img src="{{ '/assets/images/Marign--_Jonghyuk3-BlablaKorea-d4cc78d8.jpg' | relative_url }}" alt="Jonghyuk leading a Korean workshop in a classroom" loading="lazy">
           <div class="bkc-carte-texte">
             <h3>Group lessons</h3>
-            <p>Tailored to your pace and skill level.</p>
+            <p>Practise and make progress in a small group.</p>
             <span class="bkc-carte-lien">Discover →</span>
           </div>
         </a>
       </div>
-      <div class="bkc-test">
-        <p>Test your Korean level</p>
-        <a class="bkc-btn bkc-btn-plein" href="{{ '/en/test-coreen/' | relative_url }}">Test your level</a>
+      <div class="bkc-test bkc-cadeau">
+        <div>
+          <span class="bkc-cadeau-tag">Free</span>
+          <p>A 30-minute discovery session</p>
+          <span class="bkc-cadeau-sous">For private lessons, with no commitment. For group lessons, start with the free level test.</span>
+        </div>
+        <div class="bkc-btns">
+          <a class="bkc-btn bkc-btn-plein" href="{{ '/en/reserver-un-cours/' | relative_url }}">Book my free session</a>
+          <a class="bkc-btn bkc-btn-clair" href="{{ '/en/test-coreen/' | relative_url }}">Test my level</a>
+        </div>
       </div>
     </div>
   </section>
