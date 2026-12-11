@@ -16,7 +16,7 @@ fr:
       url: "/notre-blog/"
   contact_label: "Nous contacter"
   vocab_label: "Voca Bank"
-  vocab_url: "https://mangocurly.github.io/blabla-korean-voca-bank/"
+  vocab_url: "/voca-bank/"
   language_label: "Français"
   footer:
     - label: "Mentions légales"
@@ -50,7 +50,7 @@ en:
       url: "/notre-blog/"
   contact_label: "Contact us"
   vocab_label: "Voca Bank"
-  vocab_url: "https://mangocurly.github.io/blabla-korean-voca-bank/"
+  vocab_url: "/en/voca-bank/"
   language_label: "English"
   footer:
     - label: "Legal notice"
