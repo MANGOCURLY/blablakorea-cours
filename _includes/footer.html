@@ -30,7 +30,7 @@
       </div>
     </div>
     <div class="bkf-bas">
-      <nav aria-label="Footer">{% for item in t.footer %}<a href="{{ item.url | relative_url }}">{{ item.label | escape }}</a>{% endfor %}{% if lang == "fr" %}<a href="{{ '/parrainage/' | relative_url }}">Parrainage</a>{% endif %}</nav>
+           <nav aria-label="Footer">{% for item in t.footer %}<a href="{{ item.url | relative_url }}">{{ item.label | escape }}</a>{% endfor %}{% if lang == "en" %}<a href="{{ '/en/parrainage/' | relative_url }}">Referral</a>{% else %}<a href="{{ '/parrainage/' | relative_url }}">Parrainage</a>{% endif %}</nav>
       <p>© {{ 'now' | date: '%Y' }} Blabla Korea</p>
     </div>
   </div>
