@@ -1,3 +1,4 @@
+{% include noel.html %}
 {%- assign other = "en" -%}{%- if lang == "en" -%}{%- assign other = "fr" -%}{%- endif -%}
 {%- assign alt_page = nil -%}
 {%- if page.key -%}{%- assign alt_page = site.pages | where: "lang", other | where: "key", page.key | first -%}{%- endif -%}
