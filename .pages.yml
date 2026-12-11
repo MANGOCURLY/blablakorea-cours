@@ -19,6 +19,8 @@ content:
               - { name: label, label: "Nom dans le menu", type: string }
               - { name: url, label: "Adresse", type: string }
           - { name: contact_label, label: "Texte du bouton contact", type: string }
+          - { name: vocab_label, label: "Lien Voca Bank · nom", type: string }
+          - { name: vocab_url, label: "Lien Voca Bank · adresse", type: string }
           - name: footer
             label: "Liens du pied de page"
             type: object
@@ -39,6 +41,8 @@ content:
               - { name: label, label: "Nom dans le menu", type: string }
               - { name: url, label: "Adresse", type: string }
           - { name: contact_label, label: "Texte du bouton contact", type: string }
+          - { name: vocab_label, label: "Lien Voca Bank · nom", type: string }
+          - { name: vocab_url, label: "Lien Voca Bank · adresse", type: string }
           - name: footer
             label: "Liens du pied de page"
             type: object
