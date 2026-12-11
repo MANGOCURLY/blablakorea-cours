@@ -59,6 +59,12 @@ sitemap: false
 .bkc-test{margin-top:28px;background:var(--bordeaux);border-radius:24px;padding:28px 36px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;color:#F7EAF0;}
 .bkc-test p{font-family:'Libre Baskerville',serif;font-size:1.2rem;color:#fff;}
 .bkc-test .bkc-btn-plein:hover{background:#fff;color:var(--bordeaux) !important;border-color:#fff;}
+.bkc-test.bkc-cadeau{text-align:left;}
+.bkc-cadeau-tag{display:inline-block;background:#D9A441;color:#3D0022;font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:4px 12px;border-radius:999px;margin-bottom:10px;}
+.bkc-test.bkc-cadeau p{font-size:1.3rem;}
+.bkc-cadeau-sous{display:block;margin-top:6px;font-size:.92rem;color:#E8D3DE;}
+.bkc-btn-clair{background:transparent;color:#fff !important;border:1.5px solid rgba(255,255,255,.6);}
+.bkc-btn-clair:hover{background:#fff;color:#3D0022 !important;border-color:#fff;}
 
 /* Avis */
 .bkr-une{display:grid;grid-template-columns:240px 1fr;gap:40px;align-items:end;margin-bottom:32px;}
@@ -86,6 +92,8 @@ sitemap: false
   .bkc-btns .bkc-btn{flex:1 1 100%;}
   .bkc-test{padding:24px;text-align:center;justify-content:center;}
   .bkc-test .bkc-btn{width:100%;}
+  .bkc-test.bkc-cadeau{text-align:left;justify-content:flex-start;}
+  .bkc-cadeau .bkc-btns{width:100%;}
   .bkr-une{grid-template-columns:1fr;gap:0;}
   .bkr-une img{max-width:180px;margin:0 auto;}
   .bkr-vedette{padding:28px 24px;margin-bottom:24px;}
@@ -100,7 +108,7 @@ sitemap: false
   <section class="bkc-hero">
     <div class="bkc-wrap bkc-hero-grid">
       <div>
-        <h1>Apprenez le coréen avec moi&nbsp;!</h1>
+        <h1>Apprenez le coréen avec moi !</h1>
         <p class="bkc-accroche">Après trois années auprès d'élèves de tous niveaux et de toutes nationalités, je propose des cours pensés autour d'un seul objectif : vous faire <strong>parler</strong>.</p>
         <p class="bkc-suite">Pas de mémorisation passive mais de la <strong>pratique orale</strong>, de l'<strong>échange</strong>, et la conviction qu'apprendre une langue c'est avant tout créer du lien.</p>
         <div class="bkc-btns">
@@ -132,17 +140,24 @@ sitemap: false
           </div>
         </a>
         <a class="bkc-carte" href="{{ '/cours-collectifs/' | relative_url }}">
-          <img src="{{ '/assets/images/Marign--_Jonghyuk3-BlablaKorea-d4cc78d8.jpg' | relative_url }}" alt="Jonghyuk animant un atelier de coréen dans une classe" loading="lazy">
+          <img src="{{ '/assets/images/Marign--_Jonghyuk3-BlablaKorea-d4cc78d8.jpg' | relative_url }}" alt="Jonghyuk animant un atelier de coréen en classe" loading="lazy">
           <div class="bkc-carte-texte">
             <h3>Cours collectifs</h3>
-            <p>Adaptés à votre rythme et à votre niveau.</p>
+            <p>Pour pratiquer et progresser en petit groupe.</p>
             <span class="bkc-carte-lien">Découvrir →</span>
           </div>
         </a>
       </div>
-      <div class="bkc-test">
-        <p>Testez votre niveau de coréen</p>
-        <a class="bkc-btn bkc-btn-plein" href="{{ '/test-coreen/' | relative_url }}">Testez votre niveau</a>
+      <div class="bkc-test bkc-cadeau">
+        <div>
+          <span class="bkc-cadeau-tag">Offert</span>
+          <p>Une séance découverte de 30 min</p>
+          <span class="bkc-cadeau-sous">Pour les cours individuels, sans engagement. Pour les cours collectifs, commencez par le test de niveau gratuit.</span>
+        </div>
+        <div class="bkc-btns">
+          <a class="bkc-btn bkc-btn-plein" href="{{ '/reserver-un-cours/' | relative_url }}">Réserver ma séance offerte</a>
+          <a class="bkc-btn bkc-btn-clair" href="{{ '/test-coreen/' | relative_url }}">Tester mon niveau</a>
+        </div>
       </div>
     </div>
   </section>
