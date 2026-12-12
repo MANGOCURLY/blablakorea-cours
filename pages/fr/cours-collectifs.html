@@ -31,14 +31,18 @@ sitemap: false
 
 /* Introduction */
 .bkc-hero{padding:56px 0 88px;}
-.bkc-hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;}
-.bkc-hero h1{font-size:clamp(2.2rem,4.4vw,3.4rem);line-height:1.15;margin:0 0 26px;}
+.bkc-hero-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:end;}
+.bkc-online{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--trait);color:var(--bordeaux);font-size:.88rem;font-weight:500;padding:7px 16px;border-radius:999px;margin-bottom:22px;}
+.bkc-online i{width:9px;height:9px;border-radius:50%;background:#3FA06B;display:block;box-shadow:0 0 0 4px rgba(63,160,107,.15);}
+.bkc-hero h1{font-size:clamp(1.9rem,3.4vw,2.7rem);line-height:1.15;margin:0;}
 .bkc-intro{border-left:3px solid var(--rose);padding-left:22px;}
 .bkc-intro p{font-size:1.08rem;}
 .bkc-intro p+p{margin-top:14px;}
 .bkc-intro strong{color:var(--rose);font-weight:600;}
-.bkc-hero .bkc-btns{margin-top:32px;}
-.bkc-hero-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:24px;display:block;}
+.bkc-hero .bkc-btns{margin-top:28px;}
+.bkc-visio{margin:48px 0 0;}
+.bkc-visio img{width:100%;height:auto;display:block;border-radius:20px;}
+.bkc-visio figcaption{font-size:.82rem;font-style:italic;color:#7A6E76;text-align:center;line-height:1.5;margin-top:12px;}
 
 /* Formules */
 .bkc-bloc{display:grid;grid-template-columns:0.8fr 2fr;gap:40px;align-items:start;}
@@ -101,9 +105,10 @@ sitemap: false
 @media (max-width:860px){
   .bkc-section{padding:64px 0;}
   .bkc-hero{padding:28px 0 64px;}
-  .bkc-hero-grid,.bkc-bloc,.bkc-creneaux,.bkc-faq{grid-template-columns:1fr;gap:28px;}
+  .bkc-hero-grid,.bkc-bloc,.bkc-creneaux,.bkc-faq{grid-template-columns:1fr;gap:24px;}
   .bkc-faq{gap:0;}
-  .bkc-hero-photo{order:-1;}
+  .bkc-visio{margin-top:36px;}
+  .bkc-visio img{border-radius:14px;}
   .bkc-titre{margin-bottom:32px !important;}
   .bkc-tarifs-seul{grid-template-columns:1fr;}
   .bkc-bloc + .bkc-bloc{margin-top:56px;}
@@ -120,21 +125,28 @@ sitemap: false
 
   <!-- 1. INTRODUCTION -->
   <section class="bkc-hero">
-    <div class="bkc-wrap bkc-hero-grid">
-      <div>
-        <h1>Apprenez le coréen avec moi&nbsp;!</h1>
-        <div class="bkc-intro">
-          <p>Après trois années auprès d'élèves de tous niveaux et de toutes nationalités, je propose des cours pensés autour d'un seul objectif : vous faire <strong>parler</strong>.</p>
-          <p>Pas de mémorisation passive mais de la <strong>pratique orale</strong>, de l'<strong>échange</strong>, et la conviction qu'apprendre une langue c'est avant tout créer du lien.</p>
+    <div class="bkc-wrap">
+      <div class="bkc-hero-grid">
+        <div>
+          <span class="bkc-online"><i></i>100 % en ligne, en visio</span>
+          <h1>Cours de coréen collectifs</h1>
         </div>
-        <div class="bkc-btns">
-          <a class="bkc-btn bkc-btn-plein" href="#formules">Voir les cours collectifs</a>
-          <a class="bkc-btn bkc-btn-vide" href="{{ '/test-coreen/' | relative_url }}">Tester mon niveau</a>
+        <div>
+          <div class="bkc-intro">
+            <p>Après trois années auprès d'élèves de tous niveaux et de toutes nationalités, je propose des cours pensés autour d'un seul objectif : vous faire <strong>parler</strong>.</p>
+            <p>Pas de mémorisation passive mais de la <strong>pratique orale</strong>, de l'<strong>échange</strong>, et la conviction qu'apprendre une langue c'est avant tout créer du lien.</p>
+          </div>
+          <div class="bkc-btns">
+            <a class="bkc-btn bkc-btn-plein" href="#formules">Voir les cours collectifs</a>
+            <a class="bkc-btn bkc-btn-vide" href="{{ '/test-coreen/' | relative_url }}">Tester mon niveau</a>
+          </div>
         </div>
       </div>
-      <div class="bkc-hero-photo">
-        <img src="{{ '/assets/images/Jonghyuk_Daegu4BlablaKorea-c554aad7.jpg' | relative_url }}" alt="Jonghyuk avec ses élèves" loading="lazy">
-      </div>
+
+      <figure class="bkc-visio">
+        <img src="{{ '/assets/images/cours-collectifs-visio.webp' | relative_url }}" alt="Cours collectif de coréen en visio avec Jonghyuk et ses élèves" loading="lazy">
+        <figcaption>Capture d'un vrai cours collectif. Par respect pour la vie privée de mes élèves, leur visage est flouté.</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -154,7 +166,7 @@ sitemap: false
           <div class="bkc-tarif">
             <h4>Cours collectif · Pack 4</h4>
             <p class="bkc-prix">59,00 €</p>
-            <p class="bkc-detail">4 séances · 50 min/séance · 3 à 6 personnes</p>
+            <p class="bkc-detail">4 séances en ligne · 50 min/séance · 3 à 6 personnes</p>
             <hr class="bkc-sep">
             <p class="bkc-par">Par séance (tarif normal) 14,75 €</p>
             <ul class="bkc-liste">
@@ -170,7 +182,7 @@ sitemap: false
           <div class="bkc-tarif bkc-tarif-vedette">
             <h4>Cours collectif · Pack 8</h4>
             <p class="bkc-prix">109,00 €</p>
-            <p class="bkc-detail">8 séances · 50 min/séance · 3 à 6 personnes</p>
+            <p class="bkc-detail">8 séances en ligne · 50 min/séance · 3 à 6 personnes</p>
             <hr class="bkc-sep">
             <p class="bkc-par">Par séance (tarif normal) 13,63 €</p>
             <ul class="bkc-liste">
@@ -198,7 +210,7 @@ sitemap: false
           <div class="bkc-tarif">
             <h4>Alphabet coréen</h4>
             <p class="bkc-prix">29,00 €</p>
-            <p class="bkc-detail">1 séance · 110 min (1h50) · 3 à 6 personnes</p>
+            <p class="bkc-detail">1 séance en ligne · 110 min (1h50) · 3 à 6 personnes</p>
             <hr class="bkc-sep">
             <p>Apprenez le Hangeul et commencez à lire et écrire rapidement.</p>
             <ul class="bkc-liste">
@@ -229,7 +241,7 @@ sitemap: false
         </figure>
       </div>
       <div class="bkc-infos">
-        <p>Les cours collectifs sont disponibles en français ou en anglais. Sentez-vous libre de choisir le cours que vous préférez.</p>
+        <p>Les cours collectifs ont lieu en ligne, en français ou en anglais. Sentez-vous libre de choisir le cours que vous préférez.</p>
         <p class="bkc-petit">Les cours de français sont organisés sur le créneau horaire français et les cours d'anglais sur celui de Londres.</p>
         <p>Par ailleurs, ces cours sont hebdomadaires donc vous pouvez rejoindre le groupe quand vous voulez. Nous prendrons le temps de faire en sorte que vous vous adaptiez parfaitement au groupe !</p>
         <p>Si vous avez la moindre question n'hésitez pas à nous contacter.</p>
@@ -291,7 +303,8 @@ sitemap: false
       <h2 class="bkc-titre">Foire aux questions</h2>
       <div class="bkc-faq">
         <div>
-          <details><summary>Faut-il du matériel particulier ? (manuel, logiciel...)</summary><div class="acc-body"><p>Aucun manuel à acheter ! Tous les supports de cours sont préparés par mes soins et fournis à chaque séance. Il vous faut simplement Zoom et une connexion internet stable.</p></div></details>
+          <details><summary>Les cours ont-ils lieu en ligne ou en présentiel ?</summary><div class="acc-body"><p>Tous les cours sont 100 % en ligne, en visio. Vous pouvez donc suivre les cours où que vous soyez, il vous suffit d'un ordinateur (ou d'une tablette) et d'une connexion internet.</p></div></details>
+          <details><summary>Faut-il du matériel particulier ? (manuel, logiciel...)</summary><div class="acc-body"><p>Aucun manuel à acheter ! Tous les supports de cours sont préparés par mes soins et fournis à chaque séance. Il vous faut simplement une connexion internet stable : le lien de la visio vous est envoyé avant le cours.</p></div></details>
           <details><summary>Que se passe-t-il si aucun créneau de cours ne me convient ?</summary><div class="acc-body"><p>Actuellement, les cours ont lieu le mardi et le jeudi soir. Si la demande le justifie, de nouveaux créneaux seront ouverts à d'autres horaires. Indiquez votre créneau préféré dans le formulaire de contact, cela nous aide à planifier les prochains cours.</p><p>Pour les <a href="{{ '/nos-cours-de-coren/' | relative_url }}">cours individuels</a>, la planification est flexible, contactez-nous directement pour en discuter.</p></div></details>
           <details><summary>Que se passe-t-il si le cours collectif auquel je me suis inscrit(e) n'atteint pas le nombre minimum d'élèves ?</summary><div class="acc-body"><p>Si l'effectif minimum n'est pas atteint ou pour des raisons d'organisation, vous pourrez choisir entre un remboursement intégral ou un transfert vers un autre groupe disponible.</p></div></details>
           <details><summary>Que se passe-t-il en cas de problème technique pendant un cours ?</summary><div class="acc-body"><p>Si le problème vient de mon côté (formateur), le crédit est reporté et une nouvelle date est proposée dans les 48h. Si le problème vient de votre côté, la première fois est considérée comme une exception (crédit reporté), mais à partir de la 2ème fois, le crédit est perdu.</p></div></details>
@@ -301,7 +314,7 @@ sitemap: false
           <details><summary>Je suis complètement débutant(e), puis-je rejoindre un cours collectif ?</summary><div class="acc-body"><p>Oui, sans aucun souci ! Les débutants s'épanouissent souvent très bien dans les cours collectifs. Avant l'inscription, un test de niveau gratuit permet de déterminer précisément votre niveau, afin de vous placer avec des élèves du même niveau. Et si besoin, un ajustement vers un autre groupe est toujours possible !</p></div></details>
           <details><summary>Comment se déroule le test de niveau ? Est-il obligatoire ?</summary><div class="acc-body"><p>Pour les cours collectifs, oui, il est obligatoire. Si l'écart de niveau au sein d'un groupe est trop important, le rythme d'apprentissage ne convient plus à personne. Le test se fait en ligne en environ 10 minutes, et le résultat (niveau A0 à B2) vous est envoyé par email.</p><p>Pour les <a href="{{ '/nos-cours-de-coren/' | relative_url }}">cours individuels</a>, une session découverte gratuite de 30 minutes permet d'évaluer votre niveau et de construire un programme et un planning sur mesure !</p></div></details>
           <details><summary>Le niveau du groupe ne me convient pas après le premier cours, que faire ?</summary><div class="acc-body"><p>Si vous nous le signalez dans les 48h suivant le 1er cours, nous pouvons examiner un changement vers un autre groupe disponible. Aucun supplément n'est dû si vous changez vers un groupe au même tarif.</p></div></details>
-          <details><summary>Que se passe-t-il si je rate un cours collectif ?</summary><div class="acc-body"><p>Les cours collectifs suivent un calendrier fixe, donc une absence pour raison personnelle ne peut pas donner lieu à un rattrapage individuel ni à un remboursement. Le support de cours et les devoirs de la séance manquée vous sont tout de même envoyés, et vous pouvez rattraper le contenu sur Discord.</p></div></details>
+          <details><summary>Que se passe-t-il si je rate un cours collectif ?</summary><div class="acc-body"><p>Les cours collectifs suivent un calendrier fixe, donc une absence pour raison personnelle ne peut pas donner lieu à un rattrapage individuel ni à un remboursement. Le support de cours et les devoirs de la séance manquée vous sont tout de même envoyés, pour que vous puissiez rattraper le contenu à votre rythme.</p></div></details>
         </div>
       </div>
     </div>
