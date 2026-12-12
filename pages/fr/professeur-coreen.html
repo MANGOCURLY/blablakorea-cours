@@ -56,12 +56,12 @@ sitemap: false
 .bkc-etape p{font-size:0.95rem;}
 .bkc-etape p+p{margin-top:10px;}
 .bkc-mosaique{display:grid;gap:18px;}
-.bkc-mosaique img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:20px;display:block;}
-.bkc-mosaique img:nth-child(2){width:86%;margin-left:14%;}
+.bkc-mosaique > img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:20px;display:block;}
+.bkc-mosaique > img:nth-child(2){width:86%;margin-left:14%;}
 .bkc-mosaique-visio{position:relative;}
 .bkc-mosaique-visio > img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:20px;display:block;}
 .bkc-mosaique-visio .bkc-visio{position:absolute;right:14px;bottom:14px;width:50%;border-radius:10px;overflow:hidden;border:3px solid #fff;box-shadow:0 10px 26px rgba(61,0,34,.28);}
-.bkc-mosaique-visio .bkc-visio img{width:100%;display:block;aspect-ratio:auto;border-radius:0;}
+.bkc-mosaique-visio .bkc-visio img{width:100%;display:block;}
 .bkc-mosaique-visio .bkc-visio-tag{position:absolute;left:14px;top:14px;display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--bordeaux);font-size:.78rem;font-weight:500;padding:5px 12px;border-radius:999px;box-shadow:0 4px 14px rgba(61,0,34,.15);}
 .bkc-mosaique-visio .bkc-visio-tag i{width:8px;height:8px;border-radius:50%;background:#3FA06B;display:block;}
 .bkc-citation{text-align:center;max-width:760px;margin:64px auto 0;}
@@ -90,22 +90,16 @@ sitemap: false
 .bkc-final .bkc-btn-plein:hover{background:#fff;color:var(--bordeaux) !important;border-color:#fff;}
 .bkc-preply{display:inline-block;margin-top:26px;color:#F7EAF0 !important;font-size:0.92rem;}
 
-/* Contact */
-.bkc-contact{display:grid;grid-template-columns:0.9fr 1.1fr;gap:48px;align-items:start;}
-.bkc-contact h2{font-size:clamp(1.7rem,3vw,2.3rem);margin:0 0 18px;}
-.bkc-contact p+p{margin-top:14px;}
-.bkc-contact strong{color:var(--rose);font-weight:500;}
-.bkc-form{background:#fff;border-radius:24px;padding:32px;}
-
 @media (max-width:860px){
   .bkc-section{padding:64px 0;}
   .bkc-hero{padding:28px 0 64px;}
-  .bkc-hero-grid,.bkc-stats,.bkc-parcours,.bkc-peda,.bkc-trois-mini,.bkc-contact{grid-template-columns:1fr;gap:28px;}
+  .bkc-hero-grid,.bkc-stats,.bkc-parcours,.bkc-peda,.bkc-trois-mini{grid-template-columns:1fr;gap:28px;}
   .bkc-stats{gap:14px;margin-top:40px;}
+  .bkc-trois-mini{gap:14px;}
   .bkc-hero-photo{order:-1;}
-  .bkc-mosaique img:nth-child(2){width:100%;margin-left:0;}
+  .bkc-mosaique > img:nth-child(2){width:100%;margin-left:0;}
+  .bkc-mosaique-visio .bkc-visio{right:10px;bottom:10px;width:56%;border-width:2px;}
   .bkc-final{padding:48px 24px;border-radius:20px;}
-  .bkc-form{padding:22px;}
 }
 </style>
 
@@ -159,13 +153,18 @@ sitemap: false
           </div>
           <div class="bkc-etape">
             <p class="bkc-eyebrow">Aujourd'hui</p>
-            <h3>Des cours de coréen pour tous les niveaux</h3>
-            <p>Plus de 80 apprenants accompagnés, en cours particuliers et collectifs, avec la même méthode : faire parler, dès le premier cours.</p>
+            <h3>Des cours de coréen en ligne, pour tous les niveaux</h3>
+            <p>Plus de 80 apprenants accompagnés en ligne, partout dans le monde, en cours particuliers et collectifs, avec la même méthode : faire parler, dès le premier cours.</p>
           </div>
         </div>
         <div class="bkc-mosaique">
           <img src="{{ '/assets/images/Jonghyuk_DaeguBlablaKorea-001e9319.jpg' | relative_url }}" alt="Jonghyuk avec ses élèves d'une école maternelle à Daegu">
           <img src="{{ '/assets/images/Jonghyuk_Daegu1BlablaKorea-d05d1c4c.jpg' | relative_url }}" alt="Jonghyuk en classe d'anglais avec des enfants à Daegu">
+          <div class="bkc-mosaique-visio">
+            <img src="{{ '/assets/images/imgg-tu9-9bofwq0l-89bb6652.png' | relative_url }}" alt="Jonghyuk préparant des cartes de hangeul" loading="lazy">
+            <span class="bkc-visio-tag"><i></i>Aujourd'hui, en visio</span>
+            <div class="bkc-visio"><img src="{{ '/assets/images/accueil-cours-individuels.webp' | relative_url }}" alt="Cours de coréen en visio avec Jonghyuk" loading="lazy"></div>
+          </div>
         </div>
       </div>
       <div class="bkc-citation">
@@ -183,3 +182,42 @@ sitemap: false
           <p class="bkc-eyebrow">Ma pédagogie</p>
           <h2>Oser parler, oser se tromper</h2>
           <p>Apprendre une langue, je ne l'ai pas seulement enseigné : je l'ai vécu. Quand j'ai appris le français, j'ai longtemps voulu construire des phrases parfaites avant d'oser les dire. Résultat : je me taisais. Le déclic est venu le jour où <strong>j'ai accepté d'improviser, d'essayer, de me tromper</strong>, même sans être sûr de moi. C'est là que j'ai commencé à progresser pour de bon.</p>
+          <p>C'est ce que je transmets dans mes cours : on parle dès la première séance, on se trompe, on recommence, et chaque erreur devient un point d'appui pour la suite.</p>
+        </div>
+        <div class="bkc-cle">
+          <p>Dans mes cours, vous parlez plus que moi. C'est comme ça qu'on gagne en confiance.</p>
+        </div>
+      </div>
+      <div class="bkc-trois-mini">
+        <div class="bkc-mini">
+          <h3>Parler dès le premier cours</h3>
+          <p>Des mises en situation, des jeux de rôle et des échanges, pour pratiquer l'oral tout de suite.</p>
+        </div>
+        <div class="bkc-mini">
+          <h3>Des cours adaptés à vous</h3>
+          <p>Votre niveau, vos objectifs et vos centres d'intérêt guident le contenu de chaque séance.</p>
+        </div>
+        <div class="bkc-mini">
+          <h3>Un suivi entre les cours</h3>
+          <p>Feedback, supports de cours et devoirs après chaque séance, pour progresser à votre rythme.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. EN BREF -->
+  <section class="bkc-section" style="padding-top:0;">
+    <div class="bkc-wrap">
+      <div class="bkc-final">
+        <h2>On commence quand vous voulez</h2>
+        <p>Cours individuels ou en petit groupe, 100 % en ligne. Commencez par une séance découverte gratuite ou par le test de niveau.</p>
+        <div class="bkc-btns">
+          <a class="bkc-btn bkc-btn-plein" href="{{ '/reserver-un-cours/' | relative_url }}">Réserver une séance découverte</a>
+          <a class="bkc-btn bkc-btn-vide" href="{{ '/test-coreen/' | relative_url }}">Tester mon niveau</a>
+        </div>
+        <a class="bkc-preply" href="https://preply.com/fr/tuteur/7028997#reviews" target="_blank" rel="noopener">Lire les avis de mes élèves →</a>
+      </div>
+    </div>
+  </section>
+
+</div>
