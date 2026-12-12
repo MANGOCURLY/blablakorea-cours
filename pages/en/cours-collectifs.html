@@ -32,14 +32,18 @@ sitemap: false
 
 /* Introduction */
 .bkc-hero{padding:56px 0 88px;}
-.bkc-hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;}
-.bkc-hero h1{font-size:clamp(2.2rem,4.4vw,3.4rem);line-height:1.15;margin:0 0 26px;}
+.bkc-hero-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:end;}
+.bkc-online{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--trait);color:var(--bordeaux);font-size:.88rem;font-weight:500;padding:7px 16px;border-radius:999px;margin-bottom:22px;}
+.bkc-online i{width:9px;height:9px;border-radius:50%;background:#3FA06B;display:block;box-shadow:0 0 0 4px rgba(63,160,107,.15);}
+.bkc-hero h1{font-size:clamp(1.9rem,3.4vw,2.7rem);line-height:1.15;margin:0;}
 .bkc-intro{border-left:3px solid var(--rose);padding-left:22px;}
 .bkc-intro p{font-size:1.08rem;}
 .bkc-intro p+p{margin-top:14px;}
 .bkc-intro strong{color:var(--rose);font-weight:600;}
-.bkc-hero .bkc-btns{margin-top:32px;}
-.bkc-hero-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:24px;display:block;}
+.bkc-hero .bkc-btns{margin-top:28px;}
+.bkc-visio{margin:48px 0 0;}
+.bkc-visio img{width:100%;height:auto;display:block;border-radius:20px;}
+.bkc-visio figcaption{font-size:.82rem;font-style:italic;color:#7A6E76;text-align:center;line-height:1.5;margin-top:12px;}
 
 /* Packs */
 .bkc-bloc{display:grid;grid-template-columns:0.8fr 2fr;gap:40px;align-items:start;}
@@ -102,9 +106,10 @@ sitemap: false
 @media (max-width:860px){
   .bkc-section{padding:64px 0;}
   .bkc-hero{padding:28px 0 64px;}
-  .bkc-hero-grid,.bkc-bloc,.bkc-creneaux,.bkc-faq{grid-template-columns:1fr;gap:28px;}
+  .bkc-hero-grid,.bkc-bloc,.bkc-creneaux,.bkc-faq{grid-template-columns:1fr;gap:24px;}
   .bkc-faq{gap:0;}
-  .bkc-hero-photo{order:-1;}
+  .bkc-visio{margin-top:36px;}
+  .bkc-visio img{border-radius:14px;}
   .bkc-titre{margin-bottom:32px !important;}
   .bkc-tarifs-seul{grid-template-columns:1fr;}
   .bkc-bloc + .bkc-bloc{margin-top:56px;}
@@ -121,21 +126,28 @@ sitemap: false
 
   <!-- 1. INTRODUCTION -->
   <section class="bkc-hero">
-    <div class="bkc-wrap bkc-hero-grid">
-      <div>
-        <h1>Learn Korean with me!</h1>
-        <div class="bkc-intro">
-          <p>After three years with students of all levels and nationalities, I offer classes designed with one goal in mind: to get you <strong>speaking</strong>.</p>
-          <p>No passive memorization, but <strong>oral practice</strong>, <strong>exchange</strong>, and the belief that learning a language is primarily about building connections.</p>
+    <div class="bkc-wrap">
+      <div class="bkc-hero-grid">
+        <div>
+          <span class="bkc-online"><i></i>100% online, by video call</span>
+          <h1>Group Korean classes</h1>
         </div>
-        <div class="bkc-btns">
-          <a class="bkc-btn bkc-btn-plein" href="#packs">See group classes</a>
-          <a class="bkc-btn bkc-btn-vide" href="{{ '/en/test-coreen/' | relative_url }}">Test your level</a>
+        <div>
+          <div class="bkc-intro">
+            <p>After three years with students of all levels and nationalities, I offer classes designed with one goal in mind: to get you <strong>speaking</strong>.</p>
+            <p>No passive memorization, but <strong>oral practice</strong>, <strong>exchange</strong>, and the belief that learning a language is primarily about building connections.</p>
+          </div>
+          <div class="bkc-btns">
+            <a class="bkc-btn bkc-btn-plein" href="#packs">See group classes</a>
+            <a class="bkc-btn bkc-btn-vide" href="{{ '/en/test-coreen/' | relative_url }}">Test your level</a>
+          </div>
         </div>
       </div>
-      <div class="bkc-hero-photo">
-        <img src="{{ '/assets/images/Jonghyuk_Daegu4BlablaKorea-c554aad7.jpg' | relative_url }}" alt="Jonghyuk with his students" loading="lazy">
-      </div>
+
+      <figure class="bkc-visio">
+        <img src="{{ '/assets/images/cours-collectifs-visio.webp' | relative_url }}" alt="Online group Korean class by video call with Jonghyuk and his students" loading="lazy">
+        <figcaption>Screenshot from a real group class. To respect my students' privacy, their faces are blurred.</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -154,10 +166,10 @@ sitemap: false
         <div class="bkc-tarifs">
           <div class="bkc-tarif">
             <h4>Group classes · Pack 4</h4>
-            <p class="bkc-prix">59,00 €</p>
-            <p class="bkc-detail">4 sessions · 50 min/session · 3 to 6 people</p>
+            <p class="bkc-prix">€59</p>
+            <p class="bkc-detail">4 online sessions · 50 min/session · 3 to 6 people</p>
             <hr class="bkc-sep">
-            <p class="bkc-par">Per session (normal price) 14.75 €</p>
+            <p class="bkc-par">Per session (normal price) €14.75</p>
             <ul class="bkc-liste">
               <li>Small, homogeneous group (3 to 6 people)</li>
               <li>New phrases + intensive speaking practice</li>
@@ -170,10 +182,10 @@ sitemap: false
           </div>
           <div class="bkc-tarif bkc-tarif-vedette">
             <h4>Group classes · Pack 8</h4>
-            <p class="bkc-prix">109,00 €</p>
-            <p class="bkc-detail">8 sessions · 50 min/session · 3 to 6 people</p>
+            <p class="bkc-prix">€109</p>
+            <p class="bkc-detail">8 online sessions · 50 min/session · 3 to 6 people</p>
             <hr class="bkc-sep">
-            <p class="bkc-par">Per session (normal price) 13.63 €</p>
+            <p class="bkc-par">Per session (normal price) €13.63</p>
             <ul class="bkc-liste">
               <li>Small, homogeneous group (3 to 6 people)</li>
               <li>New phrases + intensive speaking practice</li>
@@ -198,13 +210,13 @@ sitemap: false
         <div class="bkc-tarifs bkc-tarifs-seul">
           <div class="bkc-tarif">
             <h4>Korean alphabet</h4>
-            <p class="bkc-prix">29,00 €</p>
-            <p class="bkc-detail">1 session · 110 min (1h50) · 3 to 6 people</p>
+            <p class="bkc-prix">€29</p>
+            <p class="bkc-detail">1 online session · 110 min (1h50) · 3 to 6 people</p>
             <hr class="bkc-sep">
             <p>Learn Hangeul and start reading and writing quickly.</p>
             <ul class="bkc-liste">
               <li>Complete Korean alphabet (consonants &amp; vowels)</li>
-              <li>Course materials sent after each session</li>
+              <li>Course materials sent after the session</li>
               <li>Personalized feedback on your pronunciation</li>
               <li>Individual audio exercises</li>
             </ul>
@@ -230,8 +242,8 @@ sitemap: false
         </figure>
       </div>
       <div class="bkc-infos">
-        <p>Group classes are available in French or English. Feel free to choose the class you prefer.</p>
-        <p class="bkc-petit">French classes are held during French school hours, and English classes are held during London school hours.</p>
+        <p>Group classes take place online, in French or English. Feel free to choose the class you prefer.</p>
+        <p class="bkc-petit">French classes are scheduled on French time, and English classes on London time.</p>
         <p>Also, these classes are held weekly, so you can join the group whenever you like. We'll take the time to make sure you fit right in with the group!</p>
         <p>If you have any questions, please don't hesitate to contact us.</p>
         <a class="bkc-btn bkc-btn-plein" href="{{ '/en/contact/' | relative_url }}">Contact us</a>
@@ -292,7 +304,8 @@ sitemap: false
       <h2 class="bkc-titre">Frequently asked questions</h2>
       <div class="bkc-faq">
         <div>
-          <details><summary>Do I need any special equipment? (textbook, software...)</summary><div class="acc-body"><p>No textbook to buy! All course materials are prepared by me and provided at each session. You simply need Zoom and a stable internet connection.</p></div></details>
+          <details><summary>Are the classes online or in person?</summary><div class="acc-body"><p>All classes are 100% online, by video call. You can join from wherever you are: all you need is a computer (or tablet) and an internet connection.</p></div></details>
+          <details><summary>Do I need any special equipment? (textbook, software...)</summary><div class="acc-body"><p>No textbook to buy! All course materials are prepared by me and provided at each session. You simply need a stable internet connection: the video call link is sent to you before the class.</p></div></details>
           <details><summary>What happens if no class schedule suits me?</summary><div class="acc-body"><p>Currently, classes are held on Tuesday and Thursday evenings. If there is enough demand, new slots will be opened at other times. Please indicate your preferred time slot in the contact form; this helps us plan future classes.</p><p>For <a href="{{ '/en/nos-cours-de-coren/' | relative_url }}">private classes</a>, scheduling is flexible, contact us directly to discuss.</p></div></details>
           <details><summary>What happens if the group class I registered for does not reach the minimum number of students?</summary><div class="acc-body"><p>If the minimum number of students is not met or for organizational reasons, you can choose between a full refund or a transfer to another available group.</p></div></details>
           <details><summary>What happens in case of a technical problem during a class?</summary><div class="acc-body"><p>If the problem is on my side (instructor), the credit is carried over and a new date is offered within 48 hours. If the problem is on your side, the first time is considered an exception (credit carried over), but from the second time onwards, the credit is lost.</p></div></details>
@@ -302,7 +315,7 @@ sitemap: false
           <details><summary>I am a complete beginner, can I join a group class?</summary><div class="acc-body"><p>Yes, absolutely! Beginners often thrive in group classes. Before registration, a free level test helps determine your exact level, so you can be placed with students of the same level. And if needed, an adjustment to another group is always possible!</p></div></details>
           <details><summary>How does the level test work? Is it mandatory?</summary><div class="acc-body"><p>Yes, it is mandatory for group classes. If the skill gap within a group is too wide, the learning pace will not suit anyone. The online test takes about 10 minutes, and your result (level A0 to B2) will be sent to you by email.</p><p>For <a href="{{ '/en/nos-cours-de-coren/' | relative_url }}">private classes</a>, a free 30-minute discovery session allows us to assess your level and create a customized program and schedule!</p></div></details>
           <details><summary>The group level doesn't suit me after the first class, what should I do?</summary><div class="acc-body"><p>If you notify us within 48 hours of the first class, we can look into changing you to another available group. No additional fee is due if you switch to a group at the same price.</p></div></details>
-          <details><summary>What happens if I miss a group class?</summary><div class="acc-body"><p>Group classes follow a fixed schedule, so an absence for personal reasons cannot result in an individual make-up session or a refund. The course materials and homework for the missed session will still be sent to you, and you can catch up on the content on Discord.</p></div></details>
+          <details><summary>What happens if I miss a group class?</summary><div class="acc-body"><p>Group classes follow a fixed schedule, so an absence for personal reasons cannot result in an individual make-up session or a refund. The course materials and homework for the missed session will still be sent to you, so you can catch up on the content at your own pace.</p></div></details>
         </div>
       </div>
     </div>
