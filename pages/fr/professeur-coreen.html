@@ -83,23 +83,31 @@ sitemap: false
 /* En bref */
 .bkc-final{background:var(--bordeaux);border-radius:28px;padding:64px 40px;text-align:center;color:#F7EAF0;}
 .bkc .bkc-final h2{color:#fff;font-size:clamp(1.8rem,3.2vw,2.5rem);margin:0 0 14px;}
-.bkc .bkc-final p{max-width:540px;margin:0 auto 30px;}
+.bkc .bkc-final p{max-width:560px;margin:0 auto 30px;}
 .bkc-final .bkc-btns{justify-content:center;}
 .bkc-final .bkc-btn-vide{color:#fff !important;border-color:rgba(255,255,255,0.6);}
 .bkc-final .bkc-btn-vide:hover{background:#fff;color:var(--bordeaux) !important;}
 .bkc-final .bkc-btn-plein:hover{background:#fff;color:var(--bordeaux) !important;border-color:#fff;}
 .bkc-preply{display:inline-block;margin-top:26px;color:#F7EAF0 !important;font-size:0.92rem;}
 
+/* Contact */
+.bkc-contact{display:grid;grid-template-columns:0.9fr 1.1fr;gap:48px;align-items:start;}
+.bkc-contact h2{font-size:clamp(1.7rem,3vw,2.3rem);margin:0 0 18px;}
+.bkc-contact p+p{margin-top:14px;}
+.bkc-contact strong{color:var(--rose);font-weight:500;}
+.bkc-form{background:#fff;border-radius:24px;padding:32px;}
+
 @media (max-width:860px){
   .bkc-section{padding:64px 0;}
   .bkc-hero{padding:28px 0 64px;}
-  .bkc-hero-grid,.bkc-stats,.bkc-parcours,.bkc-peda,.bkc-trois-mini{grid-template-columns:1fr;gap:28px;}
+  .bkc-hero-grid,.bkc-stats,.bkc-parcours,.bkc-peda,.bkc-trois-mini,.bkc-contact{grid-template-columns:1fr;gap:28px;}
   .bkc-stats{gap:14px;margin-top:40px;}
-  .bkc-trois-mini{gap:14px;}
   .bkc-hero-photo{order:-1;}
   .bkc-mosaique > img:nth-child(2){width:100%;margin-left:0;}
   .bkc-mosaique-visio .bkc-visio{right:10px;bottom:10px;width:56%;border-width:2px;}
   .bkc-final{padding:48px 24px;border-radius:20px;}
+  .bkc-form{padding:22px;}
+  .bkc-btns .bkc-btn{flex:1 1 100%;text-align:center;}
 }
 </style>
 
@@ -182,24 +190,24 @@ sitemap: false
           <p class="bkc-eyebrow">Ma pédagogie</p>
           <h2>Oser parler, oser se tromper</h2>
           <p>Apprendre une langue, je ne l'ai pas seulement enseigné : je l'ai vécu. Quand j'ai appris le français, j'ai longtemps voulu construire des phrases parfaites avant d'oser les dire. Résultat : je me taisais. Le déclic est venu le jour où <strong>j'ai accepté d'improviser, d'essayer, de me tromper</strong>, même sans être sûr de moi. C'est là que j'ai commencé à progresser pour de bon.</p>
-          <p>C'est ce que je transmets dans mes cours : on parle dès la première séance, on se trompe, on recommence, et chaque erreur devient un point d'appui pour la suite.</p>
+          <p>Tant qu'on attend d'être sûr et qu'on n'ouvre pas la bouche, on n'apprend pas. Après avoir accompagné plus de 80 apprenants, j'en suis convaincu : ceux qui progressent le plus vite ne sont pas ceux qui font le moins d'erreurs, mais simplement <strong>ceux qui osent parler</strong>.</p>
         </div>
         <div class="bkc-cle">
-          <p>Dans mes cours, vous parlez plus que moi. C'est comme ça qu'on gagne en confiance.</p>
+          <p>« Se tromper n'est pas un accident de parcours : c'est l'étape la plus difficile, mais aussi la plus essentielle. »</p>
         </div>
       </div>
       <div class="bkc-trois-mini">
         <div class="bkc-mini">
-          <h3>Parler dès le premier cours</h3>
-          <p>Des mises en situation, des jeux de rôle et des échanges, pour pratiquer l'oral tout de suite.</p>
+          <h3>Parler</h3>
+          <p>Dans mes cours, tout tourne autour de la parole : on pratique, on parle à voix haute, et on retravaille les formulations jusqu'à ce qu'elles deviennent naturelles.</p>
         </div>
         <div class="bkc-mini">
-          <h3>Des cours adaptés à vous</h3>
-          <p>Votre niveau, vos objectifs et vos centres d'intérêt guident le contenu de chaque séance.</p>
+          <h3>Confiance</h3>
+          <p>Je crée un espace où l'erreur est non seulement permise, mais bienvenue.</p>
         </div>
         <div class="bkc-mini">
-          <h3>Un suivi entre les cours</h3>
-          <p>Feedback, supports de cours et devoirs après chaque séance, pour progresser à votre rythme.</p>
+          <h3>Un coréen naturel</h3>
+          <p>C'est en essayant, encore et encore, qu'on finit par parler un coréen vivant, spontané et naturel.</p>
         </div>
       </div>
     </div>
@@ -209,13 +217,30 @@ sitemap: false
   <section class="bkc-section" style="padding-top:0;">
     <div class="bkc-wrap">
       <div class="bkc-final">
-        <h2>On commence quand vous voulez</h2>
-        <p>Cours individuels ou en petit groupe, 100 % en ligne. Commencez par une séance découverte gratuite ou par le test de niveau.</p>
+        <p class="bkc-eyebrow" style="color:#E9B8CF;">En bref</p>
+        <h2>Plus de 80 personnes m'ont déjà fait confiance</h2>
+        <p>Si vous aussi vous souhaitez apprendre le coréen avec moi, n'hésitez pas à découvrir nos pages dédiées, ou commencez simplement par tester votre niveau (gratuit et sans engagement).</p>
         <div class="bkc-btns">
-          <a class="bkc-btn bkc-btn-plein" href="{{ '/reserver-un-cours/' | relative_url }}">Réserver une séance découverte</a>
+          <a class="bkc-btn bkc-btn-plein" href="{{ '/nos-cours-de-coren/' | relative_url }}">Cours individuels</a>
+          <a class="bkc-btn bkc-btn-vide" href="{{ '/cours-collectifs/' | relative_url }}">Cours collectifs</a>
           <a class="bkc-btn bkc-btn-vide" href="{{ '/test-coreen/' | relative_url }}">Tester mon niveau</a>
         </div>
-        <a class="bkc-preply" href="https://preply.com/fr/tuteur/7028997#reviews" target="_blank" rel="noopener">Lire les avis de mes élèves →</a>
+        <a class="bkc-preply" href="https://preply.com/fr/tuteur/7028997#reviews" target="_blank" rel="noopener">★★★★★ Lire les avis de mes élèves sur Preply →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. CONTACT -->
+  <section class="bkc-section bkc-pale">
+    <div class="bkc-wrap bkc-contact">
+      <div>
+        <p class="bkc-eyebrow">Contact</p>
+        <h2>Contactez-nous</h2>
+        <p>N'hésitez pas à me contacter pour que je vous aide à choisir le parcours qui vous correspond.</p>
+        <p>Un <strong>test de niveau gratuit</strong> et/ou un premier <strong>appel découverte</strong> peuvent aussi être organisés pour découvrir notre offre, sans engagement.</p>
+      </div>
+      <div class="bkc-form">
+        {% include contact-form.html lang="fr" %}
       </div>
     </div>
   </section>
