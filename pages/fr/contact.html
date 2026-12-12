@@ -15,6 +15,7 @@ permalink: /contact/
 .bkc-wrap{max-width:1140px;margin:0 auto;padding:0 24px;}
 .bkc-contact{background:var(--pale);padding:88px 0 0;}
 .bkc-contact-grille{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:start;padding-bottom:88px;}
+.bkc-contact-grille > *{min-width:0;}
 .bkc-kicker{display:inline-block;font-size:13px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--rose);margin-bottom:14px;}
 .bkc-contact h1{font-family:'Libre Baskerville',serif;font-weight:400;font-size:clamp(2rem,4vw,3rem);line-height:1.15;color:var(--bordeaux);}
 .bkc-accroche{margin-top:20px !important;font-family:'Libre Baskerville',serif;font-size:clamp(1.1rem,1.7vw,1.3rem);line-height:1.6;color:var(--bordeaux);}
@@ -22,13 +23,14 @@ permalink: /contact/
 .bkc-infos{margin-top:36px;display:flex;flex-direction:column;gap:14px;}
 .bkc-info{display:flex;gap:14px;align-items:center;background:#fff;border-radius:18px;padding:16px 20px;}
 .bkc-info span{flex:0 0 38px;height:38px;border-radius:50%;background:var(--pale);color:var(--rose);display:flex;align-items:center;justify-content:center;font-size:1rem;}
-.bkc-info p{font-size:.92rem;}
+.bkc-info p{font-size:.92rem;min-width:0;overflow-wrap:anywhere;}
 .bkc-info a{color:var(--rose);text-decoration:underline;text-underline-offset:3px;}
 .bkc-form{background:#fff;border-radius:24px;padding:36px;box-shadow:0 8px 28px rgba(61,0,34,0.08);}
+.bkc-form input,.bkc-form textarea,.bkc-form select{max-width:100%;}
 .bkc-vague{display:block;width:100%;height:60px;}
 @media (max-width:860px){
 .bkc-contact{padding-top:48px;}
-.bkc-contact-grille{grid-template-columns:1fr;gap:36px;padding-bottom:56px;}
+.bkc-contact-grille{grid-template-columns:minmax(0,1fr);gap:36px;padding-bottom:56px;}
 .bkc-form{padding:24px 20px;border-radius:20px;}
 .bkc-vague{height:36px;}
 }
