@@ -11,13 +11,19 @@ permalink: /en/politique-de-remboursement/
 .bkc{--rose:#A25379;--bordeaux:#3D0022;--gris:#39343D;--pale:#F7EAF0;--trait:#E8D3DE;font-family:'Poppins',sans-serif;color:var(--gris);font-size:16px;line-height:1.7;}
 .bkc *{box-sizing:border-box;}
 :where(.bkc) :where(h1,h2,h3){margin:0;}
-:where(.bkc) :where(p){margin:0;}
+:where(.bkc) :where(p,ul){margin:0;}
 .bkc a{color:var(--rose);}
 .bkc-wrap{max-width:900px;margin:0 auto;padding:0 24px;}
-.bkc-haut{padding:80px 0 56px;text-align:center;}
+.bkc-haut{padding:80px 0 48px;text-align:center;}
 .bkc-kicker{display:inline-block;font-size:13px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--rose);margin-bottom:14px;}
 .bkc-haut h1{font-family:'Libre Baskerville',serif;font-weight:700;font-size:clamp(28px,4.5vw,42px);line-height:1.25;color:var(--bordeaux);}
-.bkc-intro{max-width:640px;margin:18px auto 0;font-size:16px;}
+.bkc-intro{max-width:640px;margin:18px auto 0 !important;font-size:16px;}
+.bkc-resume{max-width:760px;margin:40px auto 0;background:var(--bordeaux);color:#F7EAF0;border-radius:24px;padding:32px 36px;text-align:left;}
+.bkc-resume h2{font-family:'Libre Baskerville',serif;font-weight:400;font-size:22px;color:#fff;margin-bottom:16px;}
+.bkc-resume ul{list-style:none;padding:0;}
+.bkc-resume li{position:relative;padding-left:26px;margin:10px 0;font-size:15px;}
+.bkc-resume li::before{content:"";position:absolute;left:0;top:9px;width:10px;height:10px;border-radius:50%;background:#D9A441;}
+.bkc-resume strong{color:#fff;font-weight:600;}
 .bkc-pale{background:var(--pale);}
 .bkc-corps{padding:64px 0 88px;}
 .bkc-rubrique{margin-bottom:48px;}
@@ -38,15 +44,18 @@ permalink: /en/politique-de-remboursement/
 .bkc-info{background:var(--pale);color:var(--rose);}
 .bkc-chip{display:inline-block;margin-left:6px;padding:2px 10px;border-radius:999px;background:var(--pale);color:var(--rose);font-size:11px;font-weight:600;vertical-align:1px;}
 .bkc-formule{margin-top:16px;padding:16px 20px;background:var(--pale);border-radius:14px;font-size:14px;line-height:1.85;}
+.bkc-etape{display:inline-flex;align-items:center;gap:10px;}
+.bkc-etape b{width:26px;height:26px;border-radius:50%;background:var(--bordeaux);color:#fff;font-size:13px;font-weight:600;display:inline-flex;align-items:center;justify-content:center;}
 .bkc-pied{text-align:center;font-family:'Libre Baskerville',serif;font-style:italic;font-size:13px;color:#7a6d75;margin-top:56px;}
 @media (max-width:860px){
-.bkc-haut{padding:56px 0 40px;}
+.bkc-haut{padding:56px 0 36px;}
+.bkc-resume{padding:26px 22px;}
 .bkc-corps{padding:40px 0 64px;}
 .bkc-regle{padding:22px 20px;}
 .bkc-rubrique h2{font-size:18px;}
 .bkc-lettre{flex-basis:34px;height:34px;font-size:14px;}
 }
-@media print{.bkc-pale,.bkc-formule{background:#fff;}.bkc-regle{box-shadow:none;border:1px solid var(--trait);}}
+@media print{.bkc-pale,.bkc-formule{background:#fff;}.bkc-regle{box-shadow:none;border:1px solid var(--trait);}.bkc-resume{background:#fff;color:var(--gris);border:1px solid var(--trait);}.bkc-resume h2,.bkc-resume strong{color:var(--bordeaux);}}
 </style>
 
 <div class="bkc">
@@ -56,6 +65,17 @@ permalink: /en/politique-de-remboursement/
       <span class="bkc-kicker">Blabla Korea · Korean classes</span>
       <h1>Cancellation &amp; refund policy</h1>
       <p class="bkc-intro">This policy applies to all Blabla Korea Korean classes: private lessons, group classes and themed workshops.</p>
+
+      <div class="bkc-resume">
+        <h2>In short</h2>
+        <ul>
+          <li><strong>Private lessons:</strong> reschedule free of charge up to 24h before the class.</li>
+          <li><strong>Less than 24h before or no-show:</strong> the session is lost (1 joker per 5- or 10-session pack and Pack 8).</li>
+          <li><strong>Group classes:</strong> a missed session cannot be made up, carried over or refunded.</li>
+          <li><strong>Packs</strong> are valid for 6 months from purchase.</li>
+          <li><strong>Refunds:</strong> in full within 14 days if nothing has started yet, otherwise see section B.</li>
+        </ul>
+      </div>
     </div>
   </section>
 
@@ -63,7 +83,7 @@ permalink: /en/politique-de-remboursement/
     <div class="bkc-wrap">
 
       <div class="bkc-rubrique">
-        <h2><span class="bkc-lettre">A</span>Rescheduling &amp; absences</h2>
+        <h2><span class="bkc-lettre">A</span>If you miss or move a class</h2>
 
         <div class="bkc-regle">
           <span class="bkc-tag bkc-ok">More than 24h before</span>
@@ -80,49 +100,32 @@ permalink: /en/politique-de-remboursement/
         </div>
 
         <div class="bkc-regle">
-          <span class="bkc-tag bkc-att">Group class</span>
-          <h3>Absence from a group class</h3>
-          <p>Group classes follow a fixed schedule. If the learner is absent for personal reasons, the missed session cannot be made up individually, refunded or carried over as a credit.</p>
-          <p class="bkc-ex">Unless a commercial exception is granted by Blabla Korea</p>
-        </div>
-
-        <div class="bkc-regle">
           <span class="bkc-tag bkc-info">No-show joker</span>
           <h3>Private lessons 5 &amp; 10 sessions · Group class PACK 8</h3>
           <p>1 no-show joker per pack. Renewed with each new purchase.<span class="bkc-chip">Not cumulative</span><br>
           Can only be used during the current pack. Cannot be carried over.</p>
           <p><strong>No joker:</strong> Korean Alphabet workshop, Group class PACK 4, Single private lesson</p>
         </div>
-      </div>
-
-      <div class="bkc-rubrique">
-        <h2><span class="bkc-lettre">B</span>Partial refund of a pack</h2>
 
         <div class="bkc-regle">
-          <span class="bkc-tag bkc-non">Partial refund</span>
-          <h3>Refund request after classes have started</h3>
-          <p>Sessions already attended are not refunded. Only the remaining sessions are refunded, based on the price actually paid, after deduction of a 15% administrative fee.</p>
-          <div class="bkc-formule">
-            <strong>Formula:</strong> remaining sessions × (total paid ÷ number of sessions) × 0.85<br>
-            <strong>Basis:</strong> calculated on the price actually paid<br><br>
-            E.g.: Group class PACK 4 at €59, 2 sessions attended:<br>
-            Price per session: €59 ÷ 4 = €14.75<br>
-            → 2 remaining × €14.75 × 0.85 = <strong>€25.08 refunded</strong>
-          </div>
+          <span class="bkc-tag bkc-att">Group class</span>
+          <h3>Absence from a group class</h3>
+          <p>Group classes follow a fixed schedule. If the learner is absent for personal reasons, the missed session cannot be made up individually, refunded or carried over as a credit.</p>
+          <p class="bkc-ex">Unless a commercial exception is granted by Blabla Korea</p>
         </div>
       </div>
 
       <div class="bkc-rubrique">
-        <h2><span class="bkc-lettre">C</span>Cancellation after payment</h2>
+        <h2><span class="bkc-lettre">B</span>Refunds</h2>
 
         <div class="bkc-regle">
-          <span class="bkc-tag bkc-ok">Before start - within 14 days</span>
+          <span class="bkc-etape"><b>1</b><span class="bkc-tag bkc-ok">Nothing started · within 14 days</span></span>
           <h3>No test, call, placement or personalised work started</h3>
           <p>Full refund. No fees.</p>
         </div>
 
         <div class="bkc-regle">
-          <span class="bkc-tag bkc-att">After start · before classes</span>
+          <span class="bkc-etape"><b>2</b><span class="bkc-tag bkc-att">After the test or call · before the 1st class</span></span>
           <h3>Test, call, placement or preparation completed / no session attended</h3>
           <p>If no class has been attended yet, only a €20 set-up fee is retained.<br>This fee covers the level test, the discovery call, group placement and personalised lesson preparation.</p>
           <div class="bkc-formule">
@@ -134,24 +137,32 @@ permalink: /en/politique-de-remboursement/
         </div>
 
         <div class="bkc-regle">
-          <span class="bkc-tag bkc-non">After the 1st class</span>
+          <span class="bkc-etape"><b>3</b><span class="bkc-tag bkc-non">After the 1st class</span></span>
           <h3>Cancellation after at least 1 session attended</h3>
-          <p>Sessions already attended are not refunded. The remaining sessions are refunded according to the partial refund formula in section B, after deduction of a 15% administrative fee.</p>
+          <p>Sessions already attended are not refunded. Only the remaining sessions are refunded, based on the price actually paid, after deduction of a 15% administrative fee.</p>
           <div class="bkc-formule">
-            <strong>Formula:</strong> remaining sessions × (total paid ÷ number of sessions) × 0.85<br><br>
+            <strong>Formula:</strong> remaining sessions × (total paid ÷ number of sessions) × 0.85<br>
+            <strong>Basis:</strong> calculated on the price actually paid<br><br>
             E.g.: Group class PACK 4 at €59, 1 session attended:<br>
-            3 remaining × €14.75 × 0.85 = <strong>€37.61 refunded</strong>
+            Price per session: €59 ÷ 4 = €14.75<br>
+            → 3 remaining × €14.75 × 0.85 = <strong>€37.61 refunded</strong>
           </div>
         </div>
       </div>
 
       <div class="bkc-rubrique">
-        <h2><span class="bkc-lettre">D</span>Cancellation by the teacher</h2>
+        <h2><span class="bkc-lettre">C</span>If we cancel</h2>
 
         <div class="bkc-regle">
           <span class="bkc-tag bkc-info">Teacher's reason</span>
           <h3>Class cancelled by the teacher</h3>
           <p>A new date is offered to the learner within 24h. If no reasonable replacement date can be found, the learner can choose between carrying over the credit or a refund of the session concerned.</p>
+        </div>
+
+        <div class="bkc-regle">
+          <span class="bkc-tag bkc-info">Minimum size</span>
+          <h3>Not enough participants for a group class</h3>
+          <p>If there are not enough participants or in case of organisational constraints, Blabla Korea may postpone or cancel the opening of a group class. The learner can then choose between a full refund or a transfer to another available group.</p>
         </div>
 
         <div class="bkc-regle">
@@ -162,17 +173,7 @@ permalink: /en/politique-de-remboursement/
       </div>
 
       <div class="bkc-rubrique">
-        <h2><span class="bkc-lettre">E</span>Opening of group classes</h2>
-
-        <div class="bkc-regle">
-          <span class="bkc-tag bkc-info">Minimum size</span>
-          <h3>Not enough participants for a group class</h3>
-          <p>If there are not enough participants or in case of organisational constraints, Blabla Korea may postpone or cancel the opening of a group class. The learner can then choose between a full refund or a transfer to another available group.</p>
-        </div>
-      </div>
-
-      <div class="bkc-rubrique">
-        <h2><span class="bkc-lettre">F</span>Pack validity</h2>
+        <h2><span class="bkc-lettre">D</span>Pack validity</h2>
 
         <div class="bkc-regle">
           <span class="bkc-tag bkc-att">Pack expiry</span>
@@ -183,7 +184,7 @@ permalink: /en/politique-de-remboursement/
       </div>
 
       <div class="bkc-rubrique">
-        <h2><span class="bkc-lettre">G</span>Level mismatch</h2>
+        <h2><span class="bkc-lettre">E</span>Level mismatch</h2>
 
         <div class="bkc-regle">
           <span class="bkc-tag bkc-info">Level adjustment</span>
@@ -194,7 +195,7 @@ permalink: /en/politique-de-remboursement/
       </div>
 
       <div class="bkc-rubrique">
-        <h2><span class="bkc-lettre">H</span>Technical issues</h2>
+        <h2><span class="bkc-lettre">F</span>Technical issues</h2>
 
         <div class="bkc-regle">
           <span class="bkc-tag bkc-info">Teacher's side</span>
