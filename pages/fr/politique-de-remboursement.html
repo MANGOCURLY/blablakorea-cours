@@ -7,68 +7,83 @@ description: "Cette politique s'applique à l'ensemble des cours de coréen Blab
 permalink: /politique-de-remboursement/
 ---
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap');
 .bkc{--rose:#A25379;--bordeaux:#3D0022;--gris:#39343D;--pale:#F7EAF0;--trait:#E8D3DE;font-family:'Poppins',sans-serif;color:var(--gris);font-size:16px;line-height:1.7;}
 .bkc *{box-sizing:border-box;}
-.bkc h1,.bkc h2,.bkc h3{font-family:'Libre Baskerville',serif;color:var(--bordeaux);font-weight:400;line-height:1.3;}
 :where(.bkc) :where(h1,h2,h3){margin:0;}
-:where(.bkc) :where(p){margin:0;}
-.bkc-wrap{max-width:880px;margin:0 auto;padding:0 24px;}
-
-/* En-tête */
-.bkc-haut{padding:64px 0 40px;text-align:center;}
-.bkc-sur{font-size:0.78rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--rose);font-weight:500;margin-bottom:14px !important;}
-.bkc-haut h1{font-size:clamp(2rem,4vw,3rem);margin:0 0 16px;}
-.bkc-haut .bkc-sous{max-width:620px;margin:0 auto;font-size:1rem;}
-
-/* Corps */
-.bkc-corps{background:var(--pale);padding:56px 0 88px;}
-.bkc-rubrique + .bkc-rubrique{margin-top:48px;}
-.bkc-rubrique h2{font-size:1.4rem;margin:0 0 18px;display:flex;align-items:center;gap:14px;}
-.bkc-lettre{font-family:'Poppins',sans-serif;font-size:0.85rem;font-weight:500;color:var(--rose);border:1.5px solid var(--trait);background:#fff;width:38px;height:38px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;}
-.bkc-regle{background:#fff;border-radius:18px;padding:24px 28px;margin-bottom:14px;}
-.bkc-regle h3{font-size:1.08rem;margin:0 0 8px;}
-.bkc-regle p{font-size:0.95rem;}
+:where(.bkc) :where(p,ul){margin:0;}
+.bkc a{color:var(--rose);}
+.bkc-wrap{max-width:900px;margin:0 auto;padding:0 24px;}
+.bkc-haut{padding:80px 0 48px;text-align:center;}
+.bkc-kicker{display:inline-block;font-size:13px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--rose);margin-bottom:14px;}
+.bkc-haut h1{font-family:'Libre Baskerville',serif;font-weight:700;font-size:clamp(28px,4.5vw,42px);line-height:1.25;color:var(--bordeaux);}
+.bkc-intro{max-width:640px;margin:18px auto 0 !important;font-size:16px;}
+.bkc-resume{max-width:760px;margin:40px auto 0;background:var(--bordeaux);color:#F7EAF0;border-radius:24px;padding:32px 36px;text-align:left;}
+.bkc-resume h2{font-family:'Libre Baskerville',serif;font-weight:400;font-size:22px;color:#fff;margin-bottom:16px;}
+.bkc-resume ul{list-style:none;padding:0;}
+.bkc-resume li{position:relative;padding-left:26px;margin:10px 0;font-size:15px;}
+.bkc-resume li::before{content:"";position:absolute;left:0;top:9px;width:10px;height:10px;border-radius:50%;background:#D9A441;}
+.bkc-resume strong{color:#fff;font-weight:600;}
+.bkc-pale{background:var(--pale);}
+.bkc-corps{padding:64px 0 88px;}
+.bkc-rubrique{margin-bottom:48px;}
+.bkc-rubrique:last-child{margin-bottom:0;}
+.bkc-rubrique h2{display:flex;align-items:center;gap:14px;font-family:'Libre Baskerville',serif;font-size:21px;color:var(--bordeaux);margin-bottom:18px;}
+.bkc-lettre{flex:0 0 40px;height:40px;border-radius:50%;background:var(--bordeaux);color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px;}
+.bkc-regle{background:#fff;border-radius:20px;padding:28px 32px;margin-bottom:16px;box-shadow:0 6px 20px rgba(61,0,34,0.06);}
+.bkc-regle:last-child{margin-bottom:0;}
+.bkc-regle h3{font-family:'Libre Baskerville',serif;font-size:17px;line-height:1.4;color:var(--bordeaux);margin:10px 0 10px;}
+.bkc-regle p{font-size:15px;}
+.bkc-regle p + p{margin-top:10px;}
 .bkc-regle strong{color:var(--bordeaux);font-weight:600;}
-.bkc-ex{margin-top:10px !important;font-size:0.85rem !important;color:#7d6b75;}
-.bkc-tag{display:inline-block;margin:0 0 12px;padding:4px 12px;border-radius:999px;font-size:0.75rem;font-weight:600;letter-spacing:0.02em;}
-.bkc-ok{background:#E6F2EA;color:#2F6B45;}
+.bkc-ex{font-size:13.5px !important;color:#7a6d75;}
+.bkc-tag{display:inline-block;padding:4px 12px;border-radius:999px;font-size:12px;font-weight:600;}
+.bkc-ok{background:#E4F2EA;color:#1F6B44;}
 .bkc-att{background:#FAF1DD;color:#8A651C;}
-.bkc-non{background:#FAE7EC;color:#A3304C;}
+.bkc-non{background:#FAE7EC;color:#B02E4C;}
 .bkc-info{background:var(--pale);color:var(--rose);}
-.bkc-chip{display:inline-block;margin-left:8px;padding:2px 10px;border-radius:999px;background:var(--pale);color:var(--rose);font-size:0.72rem;font-weight:600;vertical-align:1px;}
-.bkc-formule{margin-top:14px;padding:16px 18px;background:#FBF7F9;border:1px solid var(--trait);border-radius:12px;font-size:0.88rem;line-height:1.85;}
-.bkc-formule strong{color:var(--bordeaux);}
-.bkc-pied{text-align:center;margin-top:48px !important;font-family:'Libre Baskerville',serif;font-style:italic;font-size:0.85rem;color:#7d6b75;}
-
+.bkc-chip{display:inline-block;margin-left:6px;padding:2px 10px;border-radius:999px;background:var(--pale);color:var(--rose);font-size:11px;font-weight:600;vertical-align:1px;}
+.bkc-formule{margin-top:16px;padding:16px 20px;background:var(--pale);border-radius:14px;font-size:14px;line-height:1.85;}
+.bkc-etape{display:inline-flex;align-items:center;gap:10px;}
+.bkc-etape b{width:26px;height:26px;border-radius:50%;background:var(--bordeaux);color:#fff;font-size:13px;font-weight:600;display:inline-flex;align-items:center;justify-content:center;}
+.bkc-pied{text-align:center;font-family:'Libre Baskerville',serif;font-style:italic;font-size:13px;color:#7a6d75;margin-top:56px;}
 @media (max-width:860px){
-  .bkc-haut{padding:40px 0 28px;}
-  .bkc-corps{padding:36px 0 64px;}
-  .bkc-regle{padding:20px;}
-  .bkc-rubrique h2{font-size:1.2rem;}
+.bkc-haut{padding:56px 0 36px;}
+.bkc-resume{padding:26px 22px;}
+.bkc-corps{padding:40px 0 64px;}
+.bkc-regle{padding:22px 20px;}
+.bkc-rubrique h2{font-size:18px;}
+.bkc-lettre{flex-basis:34px;height:34px;font-size:14px;}
 }
-@media print{
-  .bkc-corps{background:#fff;}
-  .bkc-regle{border:1px solid var(--trait);}
-}
+@media print{.bkc-pale,.bkc-formule{background:#fff;}.bkc-regle{box-shadow:none;border:1px solid var(--trait);}.bkc-resume{background:#fff;color:var(--gris);border:1px solid var(--trait);}.bkc-resume h2,.bkc-resume strong{color:var(--bordeaux);}}
 </style>
 
 <div class="bkc">
 
   <section class="bkc-haut">
     <div class="bkc-wrap">
-      <p class="bkc-sur">Blabla Korea · Cours de coréen</p>
+      <span class="bkc-kicker">Blabla Korea · Cours de coréen</span>
       <h1>Politique d'annulation &amp; de remboursement</h1>
-      <p class="bkc-sous">Cette politique s'applique à l'ensemble des cours de coréen Blabla Korea : cours particuliers, cours collectifs et ateliers thématiques.</p>
+      <p class="bkc-intro">Cette politique s'applique à l'ensemble des cours de coréen Blabla Korea : cours particuliers, cours collectifs et ateliers thématiques.</p>
+
+      <div class="bkc-resume">
+        <h2>En bref</h2>
+        <ul>
+          <li><strong>Cours particuliers :</strong> report gratuit jusqu'à 24h avant le cours.</li>
+          <li><strong>Moins de 24h avant ou absence :</strong> la séance est perdue (1 joker par pack de 5 ou 10 séances et Pack 8).</li>
+          <li><strong>Cours collectifs :</strong> une séance manquée ne peut être ni rattrapée, ni reportée, ni remboursée.</li>
+          <li><strong>Les packs</strong> sont valables 6 mois à partir de l'achat.</li>
+          <li><strong>Remboursement :</strong> intégral dans les 14 jours si rien n'a commencé, sinon voir la section B.</li>
+        </ul>
+      </div>
     </div>
   </section>
 
-  <section class="bkc-corps">
+  <section class="bkc-pale bkc-corps">
     <div class="bkc-wrap">
 
-      <!-- A -->
       <div class="bkc-rubrique">
-        <h2><span class="bkc-lettre">A</span>Report de cours &amp; absences</h2>
+        <h2><span class="bkc-lettre">A</span>Si vous manquez ou déplacez un cours</h2>
 
         <div class="bkc-regle">
           <span class="bkc-tag bkc-ok">Avant 24h</span>
@@ -85,51 +100,32 @@ permalink: /politique-de-remboursement/
         </div>
 
         <div class="bkc-regle">
+          <span class="bkc-tag bkc-info">Joker No-show</span>
+          <h3>Cours particulier 5 &amp; 10 séances · Cours collectif PACK 8</h3>
+          <p>1 joker no-show par pack. Renouvelé à chaque nouvel achat.<span class="bkc-chip">Non cumulable</span></p>
+          <p>Utilisable uniquement pendant la durée du pack en cours. Non reportable.</p>
+          <p><strong>Sans joker :</strong> Atelier Alphabet coréen, Cours collectif PACK 4, Cours particulier à l'unité</p>
+        </div>
+
+        <div class="bkc-regle">
           <span class="bkc-tag bkc-att">Cours collectif</span>
           <h3>Absence à un cours collectif</h3>
           <p>Les cours collectifs suivent un calendrier fixe. En cas d'absence de l'apprenant pour motif personnel, la séance manquée ne peut pas être rattrapée individuellement, remboursée ni reportée en crédit.</p>
           <p class="bkc-ex">Sauf exception commerciale accordée par Blabla Korea</p>
         </div>
-
-        <div class="bkc-regle">
-          <span class="bkc-tag bkc-info">Joker No-show</span>
-          <h3>Cours particulier 5 &amp; 10 séances · Cours collectif PACK 8</h3>
-          <p>1 joker no-show par pack. Renouvelé à chaque nouvel achat.<span class="bkc-chip">Non cumulable</span></p>
-          <p>Utilisable uniquement pendant la durée du pack en cours. Non reportable.</p>
-          <p style="margin-top:12px;"><strong>Sans joker :</strong> Atelier Alphabet coréen, Cours collectif PACK 4, Cours particulier à l'unité</p>
-        </div>
       </div>
 
-      <!-- B -->
       <div class="bkc-rubrique">
-        <h2><span class="bkc-lettre">B</span>Remboursement partiel de pack</h2>
+        <h2><span class="bkc-lettre">B</span>Remboursements</h2>
 
         <div class="bkc-regle">
-          <span class="bkc-tag bkc-non">Remb. partiel</span>
-          <h3>Demande de remboursement après le début des cours</h3>
-          <p>Les séances déjà suivies ne sont pas remboursées. Seules les séances restantes sont remboursées sur la base du tarif réellement payé, après déduction de 15% de frais administratifs.</p>
-          <div class="bkc-formule">
-            <strong>Formule :</strong> Séances restantes × (total payé ÷ nb de séances) × 0,85<br>
-            <strong>Base :</strong> calculé sur le tarif réellement payé<br><br>
-            Ex : Cours collectif PACK 4 à 59€, 2 séances suivies :<br>
-            Tarif/séance : 59€ ÷ 4 = 14,75€<br>
-            → 2 restantes × 14,75€ × 0,85 = <strong>25,08€ remboursés</strong>
-          </div>
-        </div>
-      </div>
-
-      <!-- C -->
-      <div class="bkc-rubrique">
-        <h2><span class="bkc-lettre">C</span>Annulation après paiement</h2>
-
-        <div class="bkc-regle">
-          <span class="bkc-tag bkc-ok">Avant début · dans les 14 jours</span>
+          <span class="bkc-etape"><b>1</b><span class="bkc-tag bkc-ok">Rien n'a commencé · dans les 14 jours</span></span>
           <h3>Aucun test, appel, placement ou travail personnalisé commencé</h3>
           <p>Remboursement intégral. Sans frais.</p>
         </div>
 
         <div class="bkc-regle">
-          <span class="bkc-tag bkc-att">Après début · avant cours</span>
+          <span class="bkc-etape"><b>2</b><span class="bkc-tag bkc-att">Après le test ou l'appel · avant le 1er cours</span></span>
           <h3>Test, appel, placement ou préparation effectués / aucune séance suivie</h3>
           <p>Si aucun cours n'a encore été suivi, seuls 20€ de frais d'initialisation sont retenus.</p>
           <p>Ces frais couvrent le test de niveau, l'appel découverte, le placement de groupe et la préparation pédagogique personnalisée.</p>
@@ -138,29 +134,36 @@ permalink: /politique-de-remboursement/
             Ex : Cours collectif PACK 4 à 59€, annulation avant le 1er cours :<br>
             59€ − 20€ = <strong>39€ remboursés</strong>
           </div>
-          <p class="bkc-ex">Atelier Alphabet coréen : ne nécessitant ni test de niveau ni placement, les frais d'initialisation ne s'appliquent pas - remboursement intégral avant la séance.</p>
+          <p class="bkc-ex" style="margin-top:14px;">Atelier Alphabet coréen : ne nécessitant ni test de niveau ni placement, les frais d'initialisation ne s'appliquent pas - remboursement intégral avant la séance.</p>
         </div>
 
         <div class="bkc-regle">
-          <span class="bkc-tag bkc-non">Après 1er cours</span>
+          <span class="bkc-etape"><b>3</b><span class="bkc-tag bkc-non">Après le 1er cours</span></span>
           <h3>Annulation après au moins 1 séance suivie</h3>
-          <p>Les séances déjà suivies ne sont pas remboursées. Les séances restantes sont remboursées selon la formule de remboursement partiel de la section B, avec déduction de 15% de frais administratifs.</p>
+          <p>Les séances déjà suivies ne sont pas remboursées. Seules les séances restantes sont remboursées sur la base du tarif réellement payé, après déduction de 15% de frais administratifs.</p>
           <div class="bkc-formule">
-            <strong>Formule :</strong> séances restantes × (total payé ÷ nb de séances) × 0,85<br><br>
+            <strong>Formule :</strong> séances restantes × (total payé ÷ nb de séances) × 0,85<br>
+            <strong>Base :</strong> calculé sur le tarif réellement payé<br><br>
             Ex : Cours collectif PACK 4 à 59€, 1 séance suivie :<br>
-            3 restantes × 14,75€ × 0,85 = <strong>37,61€ remboursés</strong>
+            Tarif/séance : 59€ ÷ 4 = 14,75€<br>
+            → 3 restantes × 14,75€ × 0,85 = <strong>37,61€ remboursés</strong>
           </div>
         </div>
       </div>
 
-      <!-- D -->
       <div class="bkc-rubrique">
-        <h2><span class="bkc-lettre">D</span>Annulation côté formateur</h2>
+        <h2><span class="bkc-lettre">C</span>Si nous annulons</h2>
 
         <div class="bkc-regle">
           <span class="bkc-tag bkc-info">Motif formateur</span>
           <h3>Cours annulé par le formateur</h3>
           <p>Une nouvelle date est proposée à l'apprenant dans les 24h. Si aucune date de remplacement raisonnable ne peut être trouvée, l'apprenant peut choisir entre le report du crédit ou le remboursement de la séance concernée.</p>
+        </div>
+
+        <div class="bkc-regle">
+          <span class="bkc-tag bkc-info">Effectif min.</span>
+          <h3>Effectif insuffisant pour un cours collectif</h3>
+          <p>En cas d'effectif insuffisant ou de contrainte d'organisation, Blabla Korea peut reporter ou annuler l'ouverture d'un cours collectif. L'apprenant pourra choisir entre un remboursement intégral ou un transfert vers un autre groupe disponible.</p>
         </div>
 
         <div class="bkc-regle">
@@ -170,20 +173,8 @@ permalink: /politique-de-remboursement/
         </div>
       </div>
 
-      <!-- E -->
       <div class="bkc-rubrique">
-        <h2><span class="bkc-lettre">E</span>Ouverture des cours collectifs</h2>
-
-        <div class="bkc-regle">
-          <span class="bkc-tag bkc-info">Effectif min.</span>
-          <h3>Effectif insuffisant pour un cours collectif</h3>
-          <p>En cas d'effectif insuffisant ou de contrainte d'organisation, Blabla Korea peut reporter ou annuler l'ouverture d'un cours collectif. L'apprenant pourra choisir entre un remboursement intégral ou un transfert vers un autre groupe disponible.</p>
-        </div>
-      </div>
-
-      <!-- F -->
-      <div class="bkc-rubrique">
-        <h2><span class="bkc-lettre">F</span>Validité du pack</h2>
+        <h2><span class="bkc-lettre">D</span>Validité du pack</h2>
 
         <div class="bkc-regle">
           <span class="bkc-tag bkc-att">Expiration du pack</span>
@@ -193,9 +184,8 @@ permalink: /politique-de-remboursement/
         </div>
       </div>
 
-      <!-- G -->
       <div class="bkc-rubrique">
-        <h2><span class="bkc-lettre">G</span>Inadéquation de niveau</h2>
+        <h2><span class="bkc-lettre">E</span>Inadéquation de niveau</h2>
 
         <div class="bkc-regle">
           <span class="bkc-tag bkc-info">Ajustement niveau</span>
@@ -205,9 +195,8 @@ permalink: /politique-de-remboursement/
         </div>
       </div>
 
-      <!-- H -->
       <div class="bkc-rubrique">
-        <h2><span class="bkc-lettre">H</span>Problèmes techniques</h2>
+        <h2><span class="bkc-lettre">F</span>Problèmes techniques</h2>
 
         <div class="bkc-regle">
           <span class="bkc-tag bkc-info">Côté formateur</span>
