@@ -1,8 +1,8 @@
 ---
 title: Private and group Korean language classes | Blabla Korea
 description: >-
-  Learn Korean with Jonghyuk, a native of Daegu living in France. Private and
-  group classes, all levels, at your own pace. Book your first class for free.
+  Learn Korean online with Jonghyuk, a native of Daegu living in France. Private
+  classes for all levels, at your own pace. Book your first class for free.
 layout: default
 lang: en
 key: nos-cours-de-coren
@@ -31,6 +31,8 @@ sitemap: false
 /* Introduction */
 .bkc-hero{padding:56px 0 88px;}
 .bkc-hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;}
+.bkc-online{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--trait);color:var(--bordeaux);font-size:.88rem;font-weight:500;padding:7px 16px;border-radius:999px;margin-bottom:22px;}
+.bkc-online i{width:9px;height:9px;border-radius:50%;background:#3FA06B;display:block;box-shadow:0 0 0 4px rgba(63,160,107,.15);}
 .bkc-hero h1{font-size:clamp(2.2rem,4.4vw,3.4rem);line-height:1.15;margin:0 0 26px;}
 .bkc-intro{border-left:3px solid var(--rose);padding-left:22px;}
 .bkc-intro p{font-size:1.08rem;}
@@ -102,7 +104,8 @@ sitemap: false
   <section class="bkc-hero">
     <div class="bkc-wrap bkc-hero-grid">
       <div>
-        <h1>Learn Korean with me!</h1>
+        <span class="bkc-online"><i></i>100% online, by video call</span>
+        <h1>Private Korean lessons, 100% online</h1>
         <div class="bkc-intro">
           <p>After three years with students of all levels and nationalities, I offer classes designed with one goal in mind: to get you <strong>speaking</strong>.</p>
           <p>No passive memorization, but <strong>oral practice</strong>, <strong>exchange</strong>, and the belief that learning a language is primarily about building connections.</p>
@@ -126,7 +129,7 @@ sitemap: false
 
         <div class="bkc-tarif">
           <h3>Private class · Single session</h3>
-          <p class="bkc-prix">30 € <span>per session</span></p>
+          <p class="bkc-prix">€30 <span>per session</span></p>
           <p class="bkc-detail">1 online session · 50 min · fully customized</p>
           <hr class="bkc-sep">
           <p class="bkc-offert">1 free trial session (30 min)</p>
@@ -143,7 +146,7 @@ sitemap: false
 
         <div class="bkc-tarif bkc-tarif-vedette">
           <h3>Private class · 5 sessions</h3>
-          <p class="bkc-prix">139 €</p>
+          <p class="bkc-prix">€139</p>
           <p class="bkc-detail">5 online sessions · 50 min/session · about 1.5 months</p>
           <hr class="bkc-sep">
           <p class="bkc-par">Per session: <strong>€27.80</strong></p>
@@ -162,7 +165,7 @@ sitemap: false
 
         <div class="bkc-tarif">
           <h3>Private class · 10 sessions</h3>
-          <p class="bkc-prix">259 €</p>
+          <p class="bkc-prix">€259</p>
           <p class="bkc-detail">10 online sessions · 50 min/session · about 2.5 months</p>
           <hr class="bkc-sep">
           <p class="bkc-par">Per session: <strong>€25.90</strong></p>
@@ -184,7 +187,7 @@ sitemap: false
 
       <div class="bkc-resa" id="book">
         <p>To book a private lesson or your free trial session, visit our dedicated page or go directly to the calendar below.</p>
-        <a class="bkc-btn bkc-btn-plein" href="{{ '/en/reserver-un-cours/' | relative_url }}" target="_blank" rel="noopener">Book a class!</a>
+        <a class="bkc-btn bkc-btn-plein" href="{{ '/en/reserver-un-cours/' | relative_url }}">Book a class!</a>
       </div>
     </div>
   </section>
