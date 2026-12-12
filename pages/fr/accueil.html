@@ -35,6 +35,8 @@ sitemap: false
 /* Introduction */
 .bkc-hero{padding:56px 0 88px;}
 .bkc-hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;}
+.bkc-online{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--trait);color:var(--bordeaux);font-size:.88rem;font-weight:500;padding:7px 16px;border-radius:999px;margin-bottom:22px;}
+.bkc-online i{width:9px;height:9px;border-radius:50%;background:#3FA06B;display:block;box-shadow:0 0 0 4px rgba(63,160,107,.15);}
 .bkc-hero h1{font-size:clamp(2.3rem,4.6vw,3.6rem);line-height:1.12;margin:0 0 28px;}
 .bkc-accroche{font-family:'Libre Baskerville',serif;font-size:clamp(1.15rem,1.8vw,1.35rem);line-height:1.55;color:var(--bordeaux);}
 .bkc-accroche strong{color:var(--rose);font-weight:400;font-style:italic;}
@@ -108,6 +110,7 @@ sitemap: false
   <section class="bkc-hero">
     <div class="bkc-wrap bkc-hero-grid">
       <div>
+        <span class="bkc-online"><i></i>Cours 100 % en ligne, où que vous soyez</span>
         <h1>Apprenez le coréen avec moi !</h1>
         <p class="bkc-accroche">Après trois années auprès d'élèves de tous niveaux et de toutes nationalités, je propose des cours pensés autour d'un seul objectif : vous faire <strong>parler</strong>.</p>
         <p class="bkc-suite">Pas de mémorisation passive mais de la <strong>pratique orale</strong>, de l'<strong>échange</strong>, et la conviction qu'apprendre une langue c'est avant tout créer du lien.</p>
@@ -128,22 +131,22 @@ sitemap: false
     <div class="bkc-wrap">
       <div class="bkc-entete">
         <h2>Cours de coréen</h2>
-        <p>Nous enseignons le coréen aux particuliers comme aux professionnels.</p>
+        <p>Nous enseignons le coréen en ligne, aux particuliers comme aux professionnels, où que vous soyez.</p>
       </div>
       <div class="bkc-cartes">
         <a class="bkc-carte" href="{{ '/nos-cours-de-coren/' | relative_url }}">
           <img src="{{ '/assets/images/imgg-tu9-9bofwq0l-89bb6652.png' | relative_url }}" alt="Jonghyuk préparant des cartes de hangeul" loading="lazy">
           <div class="bkc-carte-texte">
             <h3>Cours individuels</h3>
-            <p>Adaptés à votre rythme et à votre niveau.</p>
+            <p>En ligne, adaptés à votre rythme et à votre niveau.</p>
             <span class="bkc-carte-lien">Découvrir →</span>
           </div>
         </a>
         <a class="bkc-carte" href="{{ '/cours-collectifs/' | relative_url }}">
-          <img src="{{ '/assets/images/Marign--_Jonghyuk3-BlablaKorea-d4cc78d8.jpg' | relative_url }}" alt="Jonghyuk animant un atelier de coréen en classe" loading="lazy">
+          <img src="{{ '/assets/images/Marign--_Jonghyuk3-BlablaKorea-d4cc78d8.jpg' | relative_url }}" alt="Jonghyuk animant un atelier de coréen" loading="lazy">
           <div class="bkc-carte-texte">
             <h3>Cours collectifs</h3>
-            <p>Pour pratiquer et progresser en petit groupe.</p>
+            <p>En ligne, pour pratiquer et progresser en petit groupe.</p>
             <span class="bkc-carte-lien">Découvrir →</span>
           </div>
         </a>
