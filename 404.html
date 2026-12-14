@@ -7,6 +7,14 @@ sitemap: false
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Page introuvable | Blabla Korea</title>
+<script>
+  (function() {
+    var path = window.location.pathname.toLowerCase().replace(/\/$/, "");
+    if (path === "/faq") {
+      window.location.replace("https://cours.blablakorea.fr/faq-cours/");
+    }
+  })();
+</script>
 <link rel="stylesheet" href="/assets/css/site.css"></head><body>
 <header class="site-header"><a class="brand" href="/">Blabla Korea</a></header>
 <main><section class="free-html" style="text-align:center;min-height:50vh">
