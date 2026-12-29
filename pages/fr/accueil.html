@@ -8,7 +8,6 @@ layout: default
 lang: fr
 key: home
 permalink: /
-sitemap: false
 ---
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap');
@@ -89,6 +88,13 @@ sitemap: false
 .bkr-ini{width:36px;height:36px;border-radius:50%;background:#fff;color:var(--rose);display:flex;align-items:center;justify-content:center;font-family:'Libre Baskerville',serif;flex-shrink:0;}
 .bkr-auteur strong{display:block;color:var(--bordeaux);font-weight:500;font-size:0.9rem;}
 
+/* Blog */
+.bkc-blog{border-top:1px solid var(--trait);padding:28px 0 56px;text-align:center;font-size:.92rem;}
+.bkc-blog span{color:var(--bordeaux);font-weight:500;}
+.bkc-blog a{color:var(--rose);font-weight:500;}
+.bkc-blog a:hover{text-decoration:underline;text-underline-offset:3px;}
+.bkc-blog i{font-style:normal;color:var(--trait);margin:0 8px;}
+
 @media (max-width:860px){
   .bkc-section{padding:64px 0;}
   .bkc-hero{padding:24px 0 64px;}
@@ -109,6 +115,7 @@ sitemap: false
   .bkr-vedette{padding:28px 24px;margin-bottom:24px;}
   .bkr-grille{columns:auto;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;}
   .bkr-carte{flex:0 0 82%;margin:0;scroll-snap-align:center;}
+  .bkc-blog{line-height:2;}
 }
 </style>
 
@@ -230,5 +237,16 @@ sitemap: false
       </div>
     </div>
   </section>
+
+  <!-- 4. BLOG (une ligne) -->
+  <div class="bkc-wrap">
+    <p class="bkc-blog">
+      <span>Sur le blog :</span>
+      <a href="{{ '/notre-blog/apprendre-le-hangeul/' | relative_url }}">Apprendre le hangeul</a><i>·</i>
+      <a href="{{ '/notre-blog/application-vs-professeur-coreen/' | relative_url }}">Application ou professeur ?</a><i>·</i>
+      <a href="{{ '/notre-blog/cours-coreen-en-ligne-ou-presentiel/' | relative_url }}">En ligne ou en présentiel ?</a><i>·</i>
+      <a href="{{ '/notre-blog/' | relative_url }}">Tous les articles →</a>
+    </p>
+  </div>
 
 </div>
