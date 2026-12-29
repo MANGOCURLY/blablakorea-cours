@@ -11,11 +11,6 @@ description: "Le hangeul, l'alphabet coréen, s'apprend en quelques heures. Jong
 .bka-bref ul{margin:0;padding-left:20px;}
 .bka-bref li{margin:4px 0;}
 .bka-kr{color:#3D0022;font-size:1.1em;}
-.bka-cta{background:#3D0022;color:#F7EAF0;border-radius:20px;padding:28px 30px;margin:36px 0;}
-.bka-cta h2{color:#fff !important;margin-top:0 !important;}
-.bka-cta a{color:#fff;font-weight:600;}
-.bka-btn{display:inline-block;background:#A25379;color:#fff !important;text-decoration:none !important;padding:12px 26px;border-radius:999px;font-weight:500;margin-top:8px;}
-.bka-btn:hover{background:#fff;color:#3D0022 !important;}
 .bka-faq h3{font-size:1.05rem;margin:22px 0 6px;}
 </style>
 
@@ -55,13 +50,9 @@ description: "Le hangeul, l'alphabet coréen, s'apprend en quelques heures. Jong
 </ul>
 <p>Une fois qu'on a compris cette logique d'assemblage, tout se débloque. Les 24 lettres s'apprennent en quelques heures de pratique, et la lecture devient fluide en quelques jours d'entraînement régulier.</p>
 
-<div class="bka-cta">
-  <h2>Apprenez le hangeul avec moi en 2 heures</h2>
-  <p>C'est exactement ce que je propose dans notre <strong>atelier hangeul de 2 heures</strong>, en ligne et en petit groupe : à la fin de la session, vous savez lire vos premières syllabes coréennes, et vous repartez avec une méthode claire pour ancrer l'alphabet dans les jours qui suivent.</p>
-  <p>De nombreux étudiants ont déjà appris le coréen avec moi, en ligne et en cours particulier, et l'atelier hangeul est souvent leur point de départ. C'est la porte d'entrée idéale : deux heures, zéro prérequis, et une vraie compétence à la sortie.</p>
-  <a class="bka-btn" href="{{ '/cours-collectifs/' | relative_url }}#formules">Découvrir l'atelier hangeul</a>
-</div>
-
+<h2>Apprenez le hangeul avec moi en 2 heures</h2>
+<p>C'est exactement ce que je propose dans notre <strong>atelier hangeul de 2 heures</strong>, en ligne et en petit groupe : à la fin de la session, vous savez lire vos premières syllabes coréennes, et vous repartez avec une méthode claire pour ancrer l'alphabet dans les jours qui suivent.</p>
+<p>De nombreux étudiants ont déjà appris le coréen avec moi, en ligne et en cours particulier, et l'atelier hangeul est souvent leur point de départ. C'est la porte d'entrée idéale : deux heures, zéro prérequis, et une vraie compétence à la sortie. <a href="{{ '/cours-collectifs/' | relative_url }}#formules">Découvrir l'atelier hangeul</a>.</p>
 <p>Et si vous voulez aller plus loin après l'atelier, nos cours de coréen en ligne, <a href="{{ '/nos-cours-de-coren/' | relative_url }}">individuels</a> ou <a href="{{ '/cours-collectifs/' | relative_url }}">collectifs</a>, prennent naturellement le relais. Vous pouvez aussi évaluer votre niveau avec notre <a href="{{ '/test-coreen/' | relative_url }}">test de coréen gratuit</a>.</p>
 
 <div class="bka-faq">
