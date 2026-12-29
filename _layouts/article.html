@@ -1,9 +1,105 @@
 ---
 layout: default
 ---
-<article class="article">
-  <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d/%m/%Y" }}</time>
-  <h1>{{ page.title | escape }}</h1>
-  {% if page.image %}<img class="hero" src="{{ page.image | relative_url }}" alt="">{% endif %}
-  {{ content }}
-</article>
+{%- assign mots = content | strip_html | number_of_words -%}
+{%- assign minutes = mots | divided_by: 200 | plus: 1 -%}
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap');
+.bkp{--rose:#A25379;--bordeaux:#3D0022;--gris:#39343D;--pale:#F7EAF0;--trait:#E8D3DE;font-family:'Poppins',sans-serif;color:var(--gris);font-size:17px;line-height:1.8;}
+.bkp *{box-sizing:border-box;}
+.bkp-article{max-width:740px;margin:0 auto;padding:40px 24px 80px;}
+.bkp-fil{font-size:.82rem;color:#7A6E76;margin:0 0 28px;}
+.bkp-fil a{color:#7A6E76;text-decoration:none;}
+.bkp-fil a:hover{color:var(--rose);}
+.bkp-fil span{margin:0 6px;}
+.bkp-cat{display:inline-block;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--rose);font-weight:600;margin-bottom:14px;}
+.bkp h1{font-family:'Libre Baskerville',serif;font-weight:400;color:var(--bordeaux);font-size:clamp(1.8rem,3.6vw,2.6rem);line-height:1.22;margin:0 0 18px;}
+.bkp-meta{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.86rem;color:#7A6E76;margin:0 0 32px;}
+.bkp-hero{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:22px;display:block;margin:0 0 40px;}
+.bkp-contenu h2{font-family:'Libre Baskerville',serif;font-weight:400;color:var(--bordeaux);font-size:clamp(1.35rem,2.4vw,1.7rem);line-height:1.3;margin:48px 0 16px;}
+.bkp-contenu h3{font-family:'Libre Baskerville',serif;font-weight:400;color:var(--bordeaux);font-size:1.15rem;margin:30px 0 10px;}
+.bkp-contenu p{margin:0 0 18px;}
+.bkp-contenu ul,.bkp-contenu ol{margin:0 0 20px;padding-left:22px;}
+.bkp-contenu li{margin:6px 0;}
+.bkp-contenu li p{margin:0;}
+.bkp-contenu strong{color:var(--bordeaux);font-weight:600;}
+.bkp-contenu a{color:var(--rose);font-weight:500;text-decoration:underline;text-underline-offset:3px;}
+.bkp-contenu img{max-width:100%;height:auto;border-radius:16px;margin:10px 0 24px;}
+.bkp-contenu blockquote{margin:28px 0;padding:6px 0 6px 22px;border-left:3px solid var(--rose);font-family:'Libre Baskerville',serif;font-style:italic;color:var(--bordeaux);}
+.bkp-fin{margin-top:56px;padding:28px 30px;background:var(--pale);border-radius:20px;display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between;}
+.bkp-fin p{margin:0;font-family:'Libre Baskerville',serif;color:var(--bordeaux);font-size:1.12rem;line-height:1.45;max-width:400px;}
+.bkp-fin-btns{display:flex;flex-wrap:wrap;gap:10px;}
+.bkp-btn{display:inline-block;padding:12px 24px;border-radius:999px;font-weight:500;font-size:.92rem;text-decoration:none;transition:all .2s ease;}
+.bkp-btn-plein{background:var(--rose);color:#fff !important;border:1.5px solid var(--rose);}
+.bkp-btn-plein:hover{background:var(--bordeaux);border-color:var(--bordeaux);}
+.bkp-btn-vide{color:var(--bordeaux) !important;border:1.5px solid var(--bordeaux);}
+.bkp-btn-vide:hover{background:var(--bordeaux);color:#fff !important;}
+.bkp-retour{display:inline-block;margin-top:36px;font-size:.9rem;color:var(--rose);font-weight:500;text-decoration:none;}
+@media (max-width:640px){
+  .bkp{font-size:16px;}
+  .bkp-article{padding:24px 20px 64px;}
+  .bkp-hero{border-radius:16px;margin-bottom:28px;}
+  .bkp-fin{padding:24px 22px;}
+  .bkp-fin-btns,.bkp-btn{width:100%;text-align:center;}
+}
+</style>
+
+<div class="bkp">
+  <article class="bkp-article" itemscope itemtype="https://schema.org/BlogPosting">
+
+    <nav class="bkp-fil" aria-label="Fil d'Ariane">
+      <a href="{{ '/' | relative_url }}">Accueil</a><span>›</span><a href="{{ '/notre-blog/' | relative_url }}">Blog</a><span>›</span>{{ page.title | escape | truncate: 48 }}
+    </nav>
+
+    <span class="bkp-cat">Le blog de Blabla Korea</span>
+    <h1 itemprop="headline">{{ page.title | escape }}</h1>
+
+    <div class="bkp-meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">Publié le {{ page.date | date: "%d/%m/%Y" }}</time>
+      <span>{{ minutes }} min de lecture</span>
+    </div>
+
+    {% if page.image %}<img class="bkp-hero" src="{{ page.image | relative_url }}" alt="{{ page.title | escape }}" itemprop="image">{% endif %}
+
+    <div class="bkp-contenu" itemprop="articleBody">
+      {{ content }}
+    </div>
+
+    <aside class="bkp-fin">
+      <p>Envie d'apprendre le coréen avec un professeur natif, 100 % en ligne ?</p>
+      <div class="bkp-fin-btns">
+        <a class="bkp-btn bkp-btn-plein" href="{{ '/nos-cours-de-coren/' | relative_url }}">Découvrir les cours</a>
+        <a class="bkp-btn bkp-btn-vide" href="{{ '/test-coreen/' | relative_url }}">Test gratuit</a>
+      </div>
+    </aside>
+
+    <a class="bkp-retour" href="{{ '/notre-blog/' | relative_url }}">← Tous les articles</a>
+  </article>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": {{ page.title | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "datePublished": "{{ page.date | date_to_xmlschema }}",
+  "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
+  {% if page.image %}"image": "{{ page.image | absolute_url }}",{% endif %}
+  "mainEntityOfPage": "{{ page.url | absolute_url }}",
+  "inLanguage": "fr",
+  "author": {"@type": "Organization", "name": "Blabla Korea"},
+  "publisher": {"@type": "Organization", "name": "Blabla Korea"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Accueil", "item": "{{ '/' | absolute_url }}"},
+    {"@type": "ListItem", "position": 2, "name": "Blog", "item": "{{ '/notre-blog/' | absolute_url }}"},
+    {"@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }}}
+  ]
+}
+</script>
