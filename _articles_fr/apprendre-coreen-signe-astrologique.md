@@ -1,7 +1,7 @@
 ---
 title: "Apprendre le coréen selon votre signe astrologique"
 date: 2026-12-30T10:00:00+00:00
-image: /assets/images/A-REMPLACER.jpg
+image: /assets/images/apprendre-coreen-signe-astrologique.webp
 description: "Bélier impatient, Vierge perfectionniste, Poissons rêveur : découvrez, avec humour, quel apprenant de coréen vous êtes selon votre signe."
 ---
 <style>
@@ -73,44 +73,4 @@ description: "Bélier impatient, Vierge perfectionniste, Poissons rêveur : déc
 <h2>Scorpion : le passionné</h2>
 <p class="bka-signe">Du 23 octobre au 21 novembre</p>
 <p>Quand vous vous lancez, c'est à fond. Vous voulez comprendre la culture autant que la langue.</p>
-<p class="bka-conseil"><strong>Notre conseil :</strong> fixez-vous un objectif concret (un voyage, un <a href="{{ '/notre-blog/obtenir-pvt-coree-du-sud/' | relative_url }}">PVT</a>, une conversation avec la famille d'un proche) pour garder cette intensité sur la durée.</p>
-
-<h2>Sagittaire : l'aventurier</h2>
-<p class="bka-signe">Du 22 novembre au 21 décembre</p>
-<p>Vous apprenez pour partir. Une valise, un billet, et le coréen pour vous débrouiller sur place.</p>
-<p class="bka-conseil"><strong>Notre conseil :</strong> concentrez-vous sur les phrases de survie : se présenter, commander, demander son chemin. <span class="bka-kr">어디예요?</span> (<em>eodiyeyo ?</em>), « où est-ce ? », vous sauvera plus d'une fois. Retrouvez les autres dans nos <a href="{{ '/notre-blog/mots-coreens-indispensables-voyage/' | relative_url }}">10 mots coréens indispensables pour votre voyage</a>.</p>
-
-<h2>Capricorne : le stratège</h2>
-<p class="bka-signe">Du 22 décembre au 19 janvier</p>
-<p>Vous aimez les plans, les objectifs et les progrès mesurables. C'est d'ailleurs votre saison pour prendre de bonnes résolutions.</p>
-<p class="bka-conseil"><strong>Notre conseil :</strong> fixez-vous un objectif à trois mois, par exemple lire le hangeul et vous présenter en coréen, et suivez-le de près.</p>
-
-<h2>Verseau : le curieux</h2>
-<p class="bka-signe">Du 20 janvier au 18 février</p>
-<p>Vous aimez comprendre comment fonctionne une langue, et le hangeul, conçu de façon presque scientifique au XVe siècle, va vous fasciner.</p>
-<p class="bka-conseil"><strong>Notre conseil :</strong> intéressez-vous à la logique des lettres. Leur forme imite en partie la position de la bouche quand on les prononce.</p>
-
-<h2>Poissons : le rêveur</h2>
-<p class="bka-signe">Du 19 février au 20 mars</p>
-<p>Vous apprenez en écoutant, en imaginant, en vous laissant porter par la musique de la langue.</p>
-<p class="bka-conseil"><strong>Notre conseil :</strong> écoutez du coréen chaque jour, même en fond sonore, et répétez à voix haute. Votre oreille fera une grande partie du travail.</p>
-
-<h2>Et selon l'astrologie coréenne ?</h2>
-<p>En Corée, on parle surtout du zodiaque chinois, avec ses douze animaux, les 띠 (tti). On demande parfois à quelqu'un « 무슨 띠예요? » (museun ttiyeyo ?), « quel est ton animal ? », une façon détournée de deviner son âge.</p>
-
-<div class="bka-mot">
-  <span class="bka-mot-tag">Le mot coréen</span>
-  <span class="bka-mot-kr">별자리</span><span class="bka-mot-rom">byeoljari</span>
-  <p>Le signe astrologique occidental, mot à mot « la place des étoiles » : <strong>별</strong> (<em>byeol</em>), c'est l'étoile.</p>
-</div>
-
-<p>Quel que soit votre signe, la recette reste la même : un peu de régularité, beaucoup d'oral, et un professeur qui vous corrige avec bienveillance. Chez Blabla Korea, nos <a href="{{ '/nos-cours-de-coren/' | relative_url }}">cours</a> se déroulent 100 % en ligne avec Jonghyuk, professeur natif, et sont centrés sur l'oral.</p>
-<p>Alors, verdict : on a vu juste pour votre signe ? Pour vous lancer cette année, découvrez <a href="{{ '/nos-cours-de-coren/' | relative_url }}">notre offre de janvier</a>.</p>
-
-<div class="bka-faq">
-  <h2>Questions fréquentes</h2>
-  <h3>Comment dit-on « signe astrologique » en coréen ?</h3>
-  <p>On dit 별자리 (byeoljari), littéralement « la place des étoiles ».</p>
-  <h3>Quel zodiaque utilise-t-on en Corée ?</h3>
-  <p>Surtout le zodiaque chinois, avec ses douze animaux, les 띠 (tti). Demander l'animal de quelqu'un est une façon détournée de deviner son âge.</p>
-</div>
+<p class="bka-conseil"><strong>Notre conseil :</strong> fixez-vous un objectif concret (un voyage, un <a href="{{ '/notre-blog/obtenir-pvt-coree-du-sud
