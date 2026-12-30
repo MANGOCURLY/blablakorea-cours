@@ -1,7 +1,7 @@
 ---
 title: "Bonnes résolutions : apprendre le coréen en 2027, par quoi commencer ?"
 date: 2026-12-30T10:00:00+00:00
-image: /assets/images/A-REMPLACER.jpg
+image: /assets/images/apprendre-coreen-par-quoi-commencer.webp
 description: "Apprendre le coréen fait partie de vos bonnes résolutions ? Projet, hangeul, prononciation, premières phrases : par où commencer, et la méthode de Jonghyuk pour ne pas abandonner."
 ---
 <style>
