@@ -14,6 +14,7 @@
 <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ label | escape }}</a>
 {%- endfor -%}
 <a href="{{ contact_url | relative_url }}"{% if page.url == contact_url %} aria-current="page"{% endif %}>{{ contact_label | escape }}</a>
+{%- if t.vocab_url -%}<a href="{{ t.vocab_url | relative_url }}"{% if page.url == t.vocab_url %} aria-current="page"{% endif %}>{{ t.vocab_label | escape }}</a>{%- endif -%}
 {%- endcapture -%}
 {%- capture navmob -%}
 {%- for item in t.nav -%}
@@ -22,6 +23,7 @@
 <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ label | escape }}</a>
 {%- endfor -%}
 <a href="{{ contact_url | relative_url }}"{% if page.url == contact_url %} aria-current="page"{% endif %}>{{ contact_label | escape }}</a>
+{%- if t.vocab_url -%}<a href="{{ t.vocab_url | relative_url }}"{% if page.url == t.vocab_url %} aria-current="page"{% endif %}>{{ t.vocab_label | escape }}</a>{%- endif -%}
 {%- endcapture -%}
 {%- capture cta -%}
 {%- if book -%}<a class="cta" href="{{ book.url | relative_url }}">{{ book.label | escape }}</a>{%- else -%}<a class="cta" href="{{ contact_url | relative_url }}">{{ contact_label | escape }}</a>{%- endif -%}
@@ -35,8 +37,8 @@
 .bkh *{box-sizing:border-box;}
 .bkh a{text-decoration:none;}
 .bkh .brand{font-family:'Libre Baskerville',serif;font-size:1.45rem;color:#3D0022;white-space:nowrap;}
-.bkh-desk{display:flex;align-items:center;gap:22px;}
-.bkh .nav{display:flex;flex-wrap:nowrap;align-items:center;gap:22px;margin:0;padding:0;}
+.bkh-desk{display:flex;align-items:center;gap:16px;}
+.bkh .nav{display:flex;flex-wrap:nowrap;align-items:center;gap:16px;margin:0;padding:0;}
 .bkh .nav a{position:relative;color:#39343D;font-size:.9rem;font-weight:500;white-space:nowrap;padding:4px 0;transition:color .2s ease;}
 .bkh .nav a:hover,.bkh .nav a[aria-current="page"]{color:#A25379;}
 .bkh .nav a[aria-current="page"]::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;border-radius:2px;background:#A25379;}
@@ -46,7 +48,7 @@
 .bkh-lang a{padding:4px 10px;border-radius:999px;font-size:.75rem;font-weight:600;color:#39343D;}
 .bkh-lang a[aria-current="true"]{background:#3D0022;color:#fff;}
 .bkh .menu-toggle,.bkh-mob-lang{display:none;}
-@media (max-width:1240px){
+@media (max-width:1305px){
 .bkh-desk{display:none;}
 .bkh-mob-lang{display:block;margin-left:auto;}
 .bkh .menu-toggle{display:block;position:static !important;margin:0;padding:0;background:none;border:0;}
