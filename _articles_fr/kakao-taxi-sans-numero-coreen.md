@@ -147,7 +147,7 @@ description: "Comment utiliser Kakao T en Corée du Sud sans numéro coréen : c
   <p>En Corée, on appelle le chauffeur par son titre : <strong>기사님</strong>, « monsieur le chauffeur ». Vous pouvez l'ajouter après bonjour, ou juste avant de lui demander de vous déposer : « 기사님, 여기 세워 주세요 » (<em>gisanim, yeogi sewo juseyo</em>), « Monsieur, arrêtez-vous ici, s'il vous plaît ».</p>
 </div>
 
-<p>Envie d'aller plus loin que quelques phrases avant votre départ ? Découvrez nos <a href="{{ '/nos-cours-de-coren/' | relative_url }}">cours de coréen en ligne</a>, aussi disponibles <a href="{{ '/cours-collectifs/' | relative_url }}">en petit groupe</a>, et nos <a href="{{ '/notre-blog/mots-coreens-indispensables-voyage/' | relative_url }}">10 mots coréens indispensables pour votre voyage</a>.</p>
+<p>Envie d'aller plus loin que quelques phrases avant votre départ ? Découvrez nos <a href="{{ '/nos-cours-de-coren/' | relative_url }}">cours de coréen en ligne</a> et nos <a href="{{ '/notre-blog/mots-coreens-indispensables-voyage/' | relative_url }}">10 mots coréens indispensables pour votre voyage</a>.</p>
 
 <div class="bka-faq">
   <h2>Questions fréquentes</h2>

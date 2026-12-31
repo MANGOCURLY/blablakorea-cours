@@ -106,7 +106,7 @@ description: "Apprendre le coréen fait partie de vos bonnes résolutions ? Proj
 
 <h2>Et ensuite ?</h2>
 <p>Une fois le hangeul acquis et les premières phrases en poche, tout devient plus facile : vous reconnaissez des mots dans les séries, sur les emballages, dans les chansons, et la motivation suit.</p>
-<p>Chez Blabla Korea, nos <a href="{{ '/nos-cours-de-coren/' | relative_url }}">cours</a> se déroulent 100 % en ligne avec Jonghyuk, professeur natif originaire de Daegu, en individuel ou <a href="{{ '/cours-collectifs/' | relative_url }}">en petit groupe</a>. Pour mieux le connaître, découvrez <a href="{{ '/professeur-coreen/' | relative_url }}">son parcours et sa pédagogie</a>.</p>
+<p>Chez Blabla Korea, nos <a href="{{ '/nos-cours-de-coren/' | relative_url }}">cours</a> se déroulent 100 % en ligne avec Jonghyuk, professeur natif originaire de Daegu, en cours individuel. Pour mieux le connaître, découvrez <a href="{{ '/professeur-coreen/' | relative_url }}">son parcours et sa pédagogie</a>.</p>
 <p>Envie de vous lancer cette année ? Commencez par <a href="{{ '/contact/' | relative_url }}">nous parler de votre projet</a> : le premier appel est gratuit et sans engagement. Et découvrez aussi <a href="{{ '/nos-cours-de-coren/' | relative_url }}">notre offre de janvier</a>.</p>
 
 <div class="bka-faq">

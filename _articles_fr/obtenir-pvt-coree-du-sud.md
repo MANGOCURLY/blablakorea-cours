@@ -97,7 +97,7 @@ description: "Comment obtenir son PVT pour la Corée du Sud : conditions (18-35 
 <p>Deux enseignements de cette période :</p>
 <ul>
   <li><strong>Le travail se trouve difficilement depuis la France.</strong> Les employeurs coréens veulent vous rencontrer. Arriver avec un matelas financier (les fameux 2 500 €) et se laisser quelques semaines pour chercher est une stratégie tout à fait viable.</li>
-  <li><strong>Quelques bases de coréen changent tout</strong> : pour l'entretien d'embauche, pour comprendre son contrat, pour la vie de tous les jours. C'est le premier conseil que je donne à tous ceux qui préparent leur PVT. Arriver avec un petit niveau de coréen sera toujours mieux que rien du tout. Pour ma part, j'ai suivi des cours individuels de coréen pendant trois mois avant mon départ, et je peux sincèrement dire que ça m'a beaucoup aidée. C'est d'ailleurs pour ça que Jonghyuk propose des <a href="{{ '/nos-cours-de-coren/' | relative_url }}">cours de coréen en ligne</a>, en individuel ou <a href="{{ '/cours-collectifs/' | relative_url }}">en petit groupe</a>, adaptés aux futurs PVTistes.</li>
+  <li><strong>Quelques bases de coréen changent tout</strong> : pour l'entretien d'embauche, pour comprendre son contrat, pour la vie de tous les jours. C'est le premier conseil que je donne à tous ceux qui préparent leur PVT. Arriver avec un petit niveau de coréen sera toujours mieux que rien du tout. Pour ma part, j'ai suivi des cours individuels de coréen pendant trois mois avant mon départ, et je peux sincèrement dire que ça m'a beaucoup aidée. C'est d'ailleurs pour ça que Jonghyuk propose des <a href="{{ '/nos-cours-de-coren/' | relative_url }}">cours de coréen en ligne</a>, en individuel, adaptés aux futurs PVTistes.</li>
 </ul>
 
 <div class="bka-mot">

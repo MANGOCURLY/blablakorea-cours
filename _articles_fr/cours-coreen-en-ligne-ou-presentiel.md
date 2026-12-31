@@ -46,24 +46,17 @@ description: "Cours de coréen en ligne ou en présentiel ? Avantages, limites e
 <h2>Les avantages des cours de coréen en ligne</h2>
 <p>Le premier avantage peut vous sembler évident, mais c'est le plus important : vous n'êtes pas limité géographiquement. Vous pouvez apprendre avec un professeur coréen natif, que vous habitiez à Paris, à Besançon ou à Angers.</p>
 <p>Le deuxième avantage, c'est la régularité. Pas de trajet à prévoir, donc le cours s'insère beaucoup plus facilement dans votre semaine.</p>
-<p>Le troisième, on y pense moins, mais c'est selon moi le plus intéressant : en visio, en petit groupe ou en individuel, <strong>le temps de parole explose</strong>. Et vous l'avez peut-être déjà compris : l'interaction et l'expression orale sont essentielles pour progresser vraiment dans une langue étrangère.</p>
-
-<h2>Et l'échange avec les autres ? Les cours collectifs en ligne</h2>
-<p>Beaucoup me posent alors la question : « Mais l'échange avec les autres ? »</p>
-<p>C'est l'objection la plus légitime, et je la comprends. C'est justement pour cela que nous proposons des <a href="{{ '/cours-collectifs/' | relative_url }}">cours collectifs de coréen en ligne</a>. Ce format, plus abordable, permet de travailler en petit groupe, et je peux vous assurer que ce n'est pas un cours magistral. On parle beaucoup, on fait des travaux de groupe, on rit, on se corrige les uns les autres. Vous rencontrez d'autres personnes qui partagent votre projet : préparer un voyage, un PVT, retrouver de la famille, ou simplement l'amour de la Corée. Certains de mes élèves continuent à se parler en dehors des cours.</p>
-<p>L'énergie du groupe dont je vous parlais au début pour le présentiel ? Elle existe aussi en ligne, à condition que le groupe soit petit et que le cours soit construit autour de la conversation. C'est notre parti pris.</p>
+<p>Le troisième, on y pense moins, mais c'est selon moi le plus intéressant : en visio et en individuel, <strong>le temps de parole explose</strong>. Et vous l'avez peut-être déjà compris : l'interaction et l'expression orale sont essentielles pour progresser vraiment dans une langue étrangère.</p>
 
 <h2>Alors, cours de coréen en ligne ou en présentiel : que choisir ?</h2>
 <p>Ma réponse honnête : si vous avez accès à un bon cours en présentiel, compatible avec votre vie, en petit groupe, avec un professeur natif, c'est une belle option.</p>
 <p>Pour tous les autres cas, c'est-à-dire la grande majorité des situations, le format en ligne n'est pas un choix par défaut : c'est le format qui vous donne accès à un professeur natif, à du temps de parole, à de la régularité, et à une organisation adaptée à vos contraintes personnelles.</p>
-<p>Si vous voulez voir comment se passent nos cours, en <a href="{{ '/nos-cours-de-coren/' | relative_url }}">cours individuels</a> ou en <a href="{{ '/cours-collectifs/' | relative_url }}">petit groupe</a>, n'hésitez pas à consulter les pages dédiées. Et si vous hésitez encore sur votre niveau ou sur le format, écrivez-nous : on vous répondra franchement, comme dans cet article. Vous pouvez aussi commencer par <a href="{{ '/test-coreen/' | relative_url }}">tester votre niveau gratuitement</a>, pour réfléchir à vos objectifs et définir le plan le plus adapté.</p>
+<p>Si vous voulez voir comment se passent nos <a href="{{ '/nos-cours-de-coren/' | relative_url }}">cours individuels</a>, n'hésitez pas à consulter la page dédiée. Et si vous hésitez encore sur votre niveau ou sur le format, écrivez-nous : on vous répondra franchement, comme dans cet article. Vous pouvez aussi commencer par <a href="{{ '/test-coreen/' | relative_url }}">tester votre niveau gratuitement</a>, pour réfléchir à vos objectifs et définir le plan le plus adapté.</p>
 
 <div class="bka-faq">
   <h2>Questions fréquentes</h2>
   <h3>Peut-on vraiment apprendre le coréen en ligne ?</h3>
-  <p>Oui. En petit groupe ou en individuel, vous parlez même davantage qu'en présentiel, à condition que le cours soit construit autour de la conversation.</p>
+  <p>Oui. En individuel, vous parlez même davantage qu'en présentiel, à condition que le cours soit construit autour de la conversation.</p>
   <h3>Quel outil faut-il pour suivre un cours de coréen en ligne ?</h3>
   <p>Un ordinateur ou une tablette et une connexion internet suffisent. Le lien de la visio vous est envoyé avant le cours.</p>
-  <h3>Cours individuels ou collectifs en ligne : lequel choisir ?</h3>
-  <p>Les cours individuels s'adaptent entièrement à vos objectifs et à votre emploi du temps. Les cours collectifs sont plus abordables et permettent d'échanger avec d'autres élèves du même niveau.</p>
 </div>

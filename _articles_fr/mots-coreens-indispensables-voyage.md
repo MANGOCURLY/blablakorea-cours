@@ -100,7 +100,7 @@ description: "Bonjour, merci, combien, où sont les toilettes : les 10 mots cor�
 
 <h2>Vous voulez aller plus loin ?</h2>
 <p>Ces dix mots, c'est le début. Si vous partez en Corée et voulez vous sentir vraiment à l'aise (commander sans stress, comprendre les panneaux, dire merci à une grand-mère dans le métro), c'est exactement ce que nous travaillons ensemble en cours.</p>
-<p>Je propose des <a href="{{ '/nos-cours-de-coren/' | relative_url }}">cours de coréen en ligne</a>, en individuel ou <a href="{{ '/cours-collectifs/' | relative_url }}">en petit groupe</a> : l'alphabet, les phrases pratiques du quotidien, la prononciation, la culture. On avance à votre rythme, en français, et je vous promets que c'est moins difficile qu'on ne le croit.</p>
+<p>Je propose des <a href="{{ '/nos-cours-de-coren/' | relative_url }}">cours de coréen en ligne</a>, en individuel : l'alphabet, les phrases pratiques du quotidien, la prononciation, la culture. On avance à votre rythme, en français, et je vous promets que c'est moins difficile qu'on ne le croit.</p>
 <p>Pour la suite de votre préparation, voyez aussi nos guides sur <a href="{{ '/notre-blog/se-deplacer-coree-du-sud-sans-parler-coreen/' | relative_url }}">se déplacer en Corée sans parler coréen</a> et <a href="{{ '/notre-blog/kakao-taxi-sans-numero-coreen/' | relative_url }}">Kakao Taxi</a>.</p>
 
 <div class="bka-faq">
